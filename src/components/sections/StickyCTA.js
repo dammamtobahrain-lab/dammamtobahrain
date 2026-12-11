@@ -18,7 +18,7 @@ export default function StickyCTA() {
                 data-track-label="Sticky WhatsApp Quote"
                 style={{ background: '#25D366', color: 'white' }}
             >
-                <MessageCircle size={16} /> <span className="desktop-only">WhatsApp Quote</span>
+                <MessageCircle size={18} /> <span>WhatsApp Quote</span>
             </Link>
         </div>
     );

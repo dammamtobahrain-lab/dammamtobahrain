@@ -27,7 +27,7 @@ const routes = [
 export default function GetQuotePage() {
     return (
         <>
-            <div style={{ background: '#0a0a0a', color: 'white', padding: '4rem 0 3rem' }}>
+            <div style={{ background: '#0b2545', color: 'white', padding: '4rem 0 3rem' }}>
                 <div className="container" style={{ maxWidth: '800px' }}>
                     <span style={{ color: 'var(--color-accent)', fontSize: '0.7rem', fontWeight: '800', letterSpacing: '2px', textTransform: 'uppercase' }}>INSTANT PRICING</span>
                     <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.8rem)', fontWeight: '800', margin: '0.5rem 0 1rem', color: 'white' }}>Get a Quote</h1>
@@ -93,7 +93,7 @@ export default function GetQuotePage() {
                                 { num: '4', label: 'Travel Date', example: 'Date & preferred time' },
                             ].map(item => (
                                 <div key={item.num} style={{ background: '#f9f9f9', borderRadius: '12px', padding: '1.25rem' }}>
-                                    <div style={{ width: '28px', height: '28px', borderRadius: '50%', background: '#0a0a0a', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: '800', fontSize: '0.8rem', marginBottom: '0.75rem' }}>{item.num}</div>
+                                    <div style={{ width: '28px', height: '28px', borderRadius: '50%', background: '#0b2545', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: '800', fontSize: '0.8rem', marginBottom: '0.75rem' }}>{item.num}</div>
                                     <div style={{ fontWeight: '700', fontSize: '0.875rem', marginBottom: '0.25rem' }}>{item.label}</div>
                                     <div style={{ fontSize: '0.75rem', color: '#777' }}>{item.example}</div>
                                 </div>
@@ -123,7 +123,7 @@ export default function GetQuotePage() {
                         <div style={{ overflowX: 'auto' }}>
                             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.875rem' }}>
                                 <thead>
-                                    <tr style={{ borderBottom: '2px solid #0a0a0a' }}>
+                                    <tr style={{ borderBottom: '2px solid #0b2545' }}>
                                         <th style={{ textAlign: 'left', padding: '10px 12px', fontWeight: '800', fontSize: '0.7rem', textTransform: 'uppercase' }}>From → Bahrain</th>
                                         <th style={{ textAlign: 'center', padding: '10px 12px', fontWeight: '800', fontSize: '0.7rem', textTransform: 'uppercase' }}>Est. Duration</th>
                                         <th style={{ textAlign: 'center', padding: '10px 12px', fontWeight: '800', fontSize: '0.7rem', textTransform: 'uppercase' }}>Price</th>
@@ -151,7 +151,7 @@ export default function GetQuotePage() {
                         </div>
                     </div>
 
-                    <div style={{ background: '#0a0a0a', color: 'white', borderRadius: '16px', padding: '2rem', textAlign: 'center' }}>
+                    <div style={{ background: '#0b2545', color: 'white', borderRadius: '16px', padding: '2rem', textAlign: 'center' }}>
                         <h3 style={{ color: 'white', marginBottom: '0.5rem' }}>Don't See Your City?</h3>
                         <p style={{ color: 'rgba(255,255,255,0.7)', marginBottom: '1rem', fontSize: '0.875rem' }}>We cover 47+ locations. Send us a message for a custom quote on any route.</p>
                         <Link href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block', background: '#25D366', color: 'white', padding: '12px 28px', borderRadius: '8px', fontWeight: '800', textDecoration: 'none' }}>

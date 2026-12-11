@@ -149,15 +149,15 @@ export default function HotelGuidePage() {
                     <div style={{ display: 'grid', gap: '1.75rem', marginBottom: '3rem' }}>
                         {hotels.map((hotel) => (
                             <div key={hotel.rank} style={{ border: '1px solid #e5e7eb', borderRadius: '16px', overflow: 'hidden', background: 'white' }}>
-                                <div style={{ background: hotel.rank === 1 ? '#0a0a0a' : '#f9f9f9', padding: '1rem 1.5rem', display: 'flex', alignItems: 'center', gap: '0.75rem', borderBottom: '1px solid #e5e7eb' }}>
-                                    <span style={{ background: hotel.rank === 1 ? 'var(--color-accent)' : '#0a0a0a', color: 'white', width: '28px', height: '28px', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.8rem', fontWeight: '800', flexShrink: 0 }}>
+                                <div style={{ background: hotel.rank === 1 ? '#0b2545' : '#f9f9f9', padding: '1rem 1.5rem', display: 'flex', alignItems: 'center', gap: '0.75rem', borderBottom: '1px solid #e5e7eb' }}>
+                                    <span style={{ background: hotel.rank === 1 ? 'var(--color-accent)' : '#0b2545', color: 'white', width: '28px', height: '28px', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.8rem', fontWeight: '800', flexShrink: 0 }}>
                                         {hotel.rank}
                                     </span>
                                     <div style={{ flex: 1 }}>
-                                        <h2 style={{ fontSize: '1rem', fontWeight: '800', margin: 0, color: hotel.rank === 1 ? 'white' : '#0a0a0a' }}>{hotel.name}</h2>
+                                        <h2 style={{ fontSize: '1rem', fontWeight: '800', margin: 0, color: hotel.rank === 1 ? 'white' : '#0b2545' }}>{hotel.name}</h2>
                                         <span style={{ fontSize: '0.75rem', color: hotel.rank === 1 ? 'rgba(255,255,255,0.7)' : '#666' }}>{hotel.area} · {'★'.repeat(hotel.stars)} · {hotel.priceRange}</span>
                                     </div>
-                                    <span style={{ fontSize: '0.7rem', fontWeight: '700', background: hotel.rank === 1 ? 'rgba(255,255,255,0.15)' : '#0a0a0a', color: 'white', padding: '4px 10px', borderRadius: '20px', whiteSpace: 'nowrap' }}>{hotel.badge}</span>
+                                    <span style={{ fontSize: '0.7rem', fontWeight: '700', background: hotel.rank === 1 ? 'rgba(255,255,255,0.15)' : '#0b2545', color: 'white', padding: '4px 10px', borderRadius: '20px', whiteSpace: 'nowrap' }}>{hotel.badge}</span>
                                 </div>
                                 <div style={{ padding: '1.5rem' }}>
                                     <p style={{ fontSize: '0.85rem', color: '#444', lineHeight: 1.7, fontStyle: 'italic', marginBottom: '1rem', borderLeft: '3px solid var(--color-accent)', paddingLeft: '0.75rem' }}>
@@ -169,8 +169,8 @@ export default function HotelGuidePage() {
                                         ))}
                                     </div>
                                     <div style={{ display: 'flex', gap: '1.5rem', fontSize: '0.82rem', color: '#666', flexWrap: 'wrap' }}>
-                                        <span><strong style={{ color: '#0a0a0a' }}>Best for:</strong> {hotel.bestFor}</span>
-                                        <span><strong style={{ color: '#0a0a0a' }}>From causeway:</strong> {hotel.distanceFromCauseway}</span>
+                                        <span><strong style={{ color: '#0b2545' }}>Best for:</strong> {hotel.bestFor}</span>
+                                        <span><strong style={{ color: '#0b2545' }}>From causeway:</strong> {hotel.distanceFromCauseway}</span>
                                     </div>
                                 </div>
                             </div>
@@ -183,7 +183,7 @@ export default function HotelGuidePage() {
                         <div style={{ overflowX: 'auto' }}>
                             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.85rem' }}>
                                 <thead>
-                                    <tr style={{ background: '#0a0a0a', color: 'white' }}>
+                                    <tr style={{ background: '#0b2545', color: 'white' }}>
                                         <th style={{ padding: '10px 12px', textAlign: 'left', fontWeight: '700', fontSize: '0.7rem', textTransform: 'uppercase' }}>District</th>
                                         <th style={{ padding: '10px 12px', textAlign: 'left', fontWeight: '700', fontSize: '0.7rem', textTransform: 'uppercase' }}>Vibe</th>
                                         <th style={{ padding: '10px 12px', textAlign: 'left', fontWeight: '700', fontSize: '0.7rem', textTransform: 'uppercase' }}>Best For</th>

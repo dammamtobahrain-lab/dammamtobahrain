@@ -67,7 +67,7 @@ export default function DestinationsPage() {
     return (
         <>
             {/* Hero */}
-            <div style={{ background: '#0a0a0a', color: 'white', padding: '4rem 0 3rem' }}>
+            <div style={{ background: '#0b2545', color: 'white', padding: '4rem 0 3rem' }}>
                 <div className="container" style={{ maxWidth: '900px' }}>
                     <span style={{ color: 'var(--color-accent)', fontSize: '0.7rem', fontWeight: '800', letterSpacing: '2px', textTransform: 'uppercase' }}>BAHRAIN DESTINATIONS</span>
                     <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.8rem)', fontWeight: '800', margin: '0.5rem 0 1rem', color: 'white' }}>
@@ -91,7 +91,7 @@ export default function DestinationsPage() {
                                         <div>
                                             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
                                                 <h2 style={{ fontSize: '1.1rem', fontWeight: '800', margin: 0 }}>{dest.name}</h2>
-                                                <span style={{ background: '#0a0a0a', color: 'white', fontSize: '0.65rem', fontWeight: '700', padding: '2px 8px', borderRadius: '20px', letterSpacing: '0.5px', whiteSpace: 'nowrap' }}>{dest.badge}</span>
+                                                <span style={{ background: '#0b2545', color: 'white', fontSize: '0.65rem', fontWeight: '700', padding: '2px 8px', borderRadius: '20px', letterSpacing: '0.5px', whiteSpace: 'nowrap' }}>{dest.badge}</span>
                                             </div>
                                             <p style={{ color: 'var(--color-accent)', fontSize: '0.8rem', fontWeight: '600', margin: '2px 0 0' }}>{dest.tagline}</p>
                                         </div>
@@ -109,7 +109,7 @@ export default function DestinationsPage() {
                                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', minWidth: '140px' }}>
                                     <Link
                                         href={`/destinations/${dest.slug}/`}
-                                        style={{ background: '#0a0a0a', color: 'white', padding: '10px 18px', borderRadius: '8px', fontSize: '0.8rem', fontWeight: '700', textDecoration: 'none', textAlign: 'center', whiteSpace: 'nowrap' }}
+                                        style={{ background: '#0b2545', color: 'white', padding: '10px 18px', borderRadius: '8px', fontSize: '0.8rem', fontWeight: '700', textDecoration: 'none', textAlign: 'center', whiteSpace: 'nowrap' }}
                                     >
                                         View Details →
                                     </Link>
@@ -132,7 +132,7 @@ export default function DestinationsPage() {
                         <div style={{ overflowX: 'auto' }}>
                             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.875rem' }}>
                                 <thead>
-                                    <tr style={{ borderBottom: '2px solid #0a0a0a' }}>
+                                    <tr style={{ borderBottom: '2px solid #0b2545' }}>
                                         <th style={{ textAlign: 'left', padding: '8px 12px', fontWeight: '800', fontSize: '0.7rem', textTransform: 'uppercase' }}>From</th>
                                         <th style={{ textAlign: 'left', padding: '8px 12px', fontWeight: '800', fontSize: '0.7rem', textTransform: 'uppercase' }}>To (Bahrain)</th>
                                         <th style={{ textAlign: 'center', padding: '8px 12px', fontWeight: '800', fontSize: '0.7rem', textTransform: 'uppercase' }}>Time</th>
@@ -163,7 +163,7 @@ export default function DestinationsPage() {
                     </div>
 
                     {/* Don't see your destination CTA */}
-                    <div style={{ background: '#0a0a0a', color: 'white', borderRadius: '16px', padding: '2rem', marginTop: '2rem', textAlign: 'center' }}>
+                    <div style={{ background: '#0b2545', color: 'white', borderRadius: '16px', padding: '2rem', marginTop: '2rem', textAlign: 'center' }}>
                         <h3 style={{ color: 'white', marginBottom: '0.5rem' }}>Going Somewhere Else in Bahrain?</h3>
                         <p style={{ color: 'rgba(255,255,255,0.7)', marginBottom: '1.25rem', fontSize: '0.875rem' }}>
                             We drop off anywhere in Bahrain — hotels, compounds, hospitals, universities, restaurants. Send us your destination and we'll confirm the price instantly.

@@ -4,19 +4,19 @@
      ========================================= */
 
   /* Colors */
-  --color-primary: #0a0a0a;
+  --color-primary: #0b2545;
   /* Deep Obsidian Black */
-  --color-primary-light: #2d2d2d;
+  --color-primary-light: #13315c;
   /* Charcoal */
-  --color-accent: #d4af37;
+  --color-accent: #0d9488;
   /* Metallic Gold */
-  --color-accent-hover: #b5952f;
+  --color-accent-hover: #0f766e;
   /* Darker Gold */
 
   --color-background: #ffffff;
   --color-background-alt: #f8f9fa;
   /* Light Grey for sections */
-  --color-text-main: #1a1a1a;
+  --color-text-main: #0f172a;
   --color-text-muted: #666666;
   --color-border: #e5e7eb;
 
@@ -276,7 +276,7 @@ section:nth-of-type(even):not(.hero):not(.section-alt) {
   color: var(--color-primary);
   /* Gold background, black text on hover - LUXURY */
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+  box-shadow: 0 4px 12px rgba(13, 148, 136, 0.3);
   /* Gold glow */
 }
 
@@ -826,7 +826,7 @@ section:nth-of-type(even):not(.hero):not(.section-alt) {
   margin: 0;
   font-size: 2rem;
   font-weight: 700;
-  color: #1a1a1a;
+  color: #0f172a;
   letter-spacing: -1px;
   line-height: 1;
 }
@@ -962,7 +962,7 @@ section:nth-of-type(even):not(.hero):not(.section-alt) {
 
 /* Luxury Text Gradient - Gold/Metallic Shine */
 .text-gradient-gold {
-  background: linear-gradient(135deg, #d4af37 0%, #f3e5ab 50%, #b5952f 100%);
+  background: linear-gradient(135deg, #0d9488 0%, #5eead4 50%, #0f766e 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -981,7 +981,7 @@ section:nth-of-type(even):not(.hero):not(.section-alt) {
 
 .section-alt .card {
   /* Rest of existing .section-alt .card styles... */
-  background: #1a1a1a;
+  background: #0f172a;
   border-color: #333;
 }
 
@@ -1143,7 +1143,7 @@ footer a:hover {
 
 
 .text-gradient-gold {
-  background: linear-gradient(135deg, #d4af37 0%, #f3e5ab 50%, #b5952f 100%);
+  background: linear-gradient(135deg, #0d9488 0%, #5eead4 50%, #0f766e 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -1156,7 +1156,7 @@ section:nth-of-type(even):not(.hero):not(.section-alt) {
 }
 
 .section-alt {
-  background-color: #0a0a0a;
+  background-color: #0b2545;
   color: #ffffff;
 }
 
@@ -1341,7 +1341,7 @@ section:nth-of-type(even):not(.hero):not(.section-alt) {
 }
 
 .comparison-table .highlight-row {
-  background: rgba(212, 175, 55, 0.08);
+  background: rgba(13, 148, 136, 0.08);
   font-weight: 600;
 }
 
@@ -1423,7 +1423,7 @@ section:nth-of-type(even):not(.hero):not(.section-alt) {
 /* Expert Insight Box */
 .expert-box {
   border-left: 4px solid var(--color-accent);
-  background: linear-gradient(135deg, rgba(212, 175, 55, 0.05), transparent);
+  background: linear-gradient(135deg, rgba(13, 148, 136, 0.05), transparent);
   padding: 1.5rem 2rem;
   margin: 2.5rem 0;
   border-radius: 0 12px 12px 0;
@@ -1486,7 +1486,7 @@ section:nth-of-type(even):not(.hero):not(.section-alt) {
 
 /* Urgency Banner */
 .urgency-banner {
-  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  background: linear-gradient(135deg, #0f172a 0%, #13315c 100%);
   color: white;
   padding: 1.25rem 2rem;
   border-radius: 8px;
@@ -1960,7 +1960,7 @@ section:nth-of-type(even):not(.hero):not(.section-alt) {
 
   /* Text Gradient Readability */
   .text-gradient-gold {
-    background: linear-gradient(135deg, #d4af37 0%, #e8c843 50%, #d4af37 100%);
+    background: linear-gradient(135deg, #0d9488 0%, #e8c843 50%, #0d9488 100%);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -2042,7 +2042,7 @@ section:nth-of-type(even):not(.hero):not(.section-alt) {
   font-family: var(--font-heading, sans-serif);
   margin-top: 2.5rem;
   margin-bottom: 1.2rem;
-  color: #111;
+  color: #0b2545;
   letter-spacing: -0.5px;
 }
 
@@ -2372,7 +2372,7 @@ section:nth-of-type(even):not(.hero):not(.section-alt) {
 .lead-form-field textarea:focus {
   outline: none;
   border-color: var(--color-accent);
-  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.15);
 }
 .lead-form-checkbox label {
   display: flex;

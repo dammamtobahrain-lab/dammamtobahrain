@@ -147,7 +147,7 @@ export default function TransportComparisonPage() {
 
                     <div style={{
                         marginTop: '3rem',
-                        background: '#1a1a1a',
+                        background: '#0f172a',
                         color: 'white',
                         padding: '3rem',
                         borderRadius: '12px',
@@ -161,7 +161,7 @@ export default function TransportComparisonPage() {
                         <Link href="/booking" className="btn btn-primary" style={{
                             padding: '1rem 3rem',
                             fontSize: '1.2rem',
-                            background: '#d4af37',
+                            background: '#0d9488',
                             color: '#000',
                             border: 'none',
                             fontWeight: 'bold'

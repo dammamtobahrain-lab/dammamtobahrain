@@ -21,7 +21,7 @@ export default function ExpatGuidePage() {
                 ],
             }} />
 
-            <div style={{ background: '#0a0a0a', color: 'white', padding: '4rem 0 3rem' }}>
+            <div style={{ background: '#0b2545', color: 'white', padding: '4rem 0 3rem' }}>
                 <div className="container" style={{ maxWidth: '800px' }}>
                     <span style={{ color: 'var(--color-accent)', fontSize: '0.7rem', fontWeight: '800', letterSpacing: '2px', textTransform: 'uppercase' }}>EXPAT RESOURCE</span>
                     <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.6rem)', fontWeight: '800', margin: '0.75rem 0 1rem', color: 'white', lineHeight: 1.2 }}>
@@ -53,7 +53,7 @@ export default function ExpatGuidePage() {
                         <div style={{ overflowX: 'auto', marginBottom: '1.5rem' }}>
                             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.875rem' }}>
                                 <thead>
-                                    <tr style={{ background: '#0a0a0a', color: 'white' }}>
+                                    <tr style={{ background: '#0b2545', color: 'white' }}>
                                         <th style={{ padding: '10px 12px', textAlign: 'left' }}>Nationality</th>
                                         <th style={{ padding: '10px 12px', textAlign: 'left' }}>Bahrain Entry</th>
                                         <th style={{ padding: '10px 12px', textAlign: 'left' }}>Saudi Exit</th>
@@ -124,7 +124,7 @@ export default function ExpatGuidePage() {
                         <div style={{ overflowX: 'auto', marginBottom: '1.5rem' }}>
                             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.875rem' }}>
                                 <thead>
-                                    <tr style={{ background: '#0a0a0a', color: 'white' }}>
+                                    <tr style={{ background: '#0b2545', color: 'white' }}>
                                         <th style={{ padding: '10px 12px', textAlign: 'left' }}>Item</th>
                                         <th style={{ padding: '10px 12px', textAlign: 'center' }}>Budget</th>
                                         <th style={{ padding: '10px 12px', textAlign: 'center' }}>Mid-range</th>
@@ -150,13 +150,13 @@ export default function ExpatGuidePage() {
                             </table>
                         </div>
 
-                        <div style={{ background: '#0a0a0a', color: 'white', borderRadius: '12px', padding: '2rem', marginTop: '2rem', textAlign: 'center' }}>
+                        <div style={{ background: '#0b2545', color: 'white', borderRadius: '12px', padding: '2rem', marginTop: '2rem', textAlign: 'center' }}>
                             <h3 style={{ color: 'white', marginBottom: '0.5rem' }}>Book Your Next Bahrain Trip</h3>
                             <p style={{ color: 'rgba(255,255,255,0.7)', marginBottom: '1.5rem', fontSize: '0.875rem' }}>
                                 From Dhahran, Khobar, Jubail, and beyond. Fixed prices, verified drivers.
                             </p>
                             <div style={{ display: 'flex', gap: '0.75rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-                                <Link href="/fare-calculator/" style={{ background: 'white', color: '#0a0a0a', padding: '11px 24px', borderRadius: '8px', fontWeight: '800', textDecoration: 'none', fontSize: '0.875rem' }}>
+                                <Link href="/fare-calculator/" style={{ background: 'white', color: '#0b2545', padding: '11px 24px', borderRadius: '8px', fontWeight: '800', textDecoration: 'none', fontSize: '0.875rem' }}>
                                     Check Fares
                                 </Link>
                                 <Link href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ background: '#25D366', color: 'white', padding: '11px 24px', borderRadius: '8px', fontWeight: '800', textDecoration: 'none', fontSize: '0.875rem' }}>

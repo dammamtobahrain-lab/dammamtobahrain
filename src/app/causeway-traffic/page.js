@@ -57,7 +57,7 @@ export default function CausewayTrafficPage() {
             }} />
 
             {/* Hero */}
-            <div style={{ background: '#0a0a0a', color: 'white', padding: '4rem 0 3rem' }}>
+            <div style={{ background: '#0b2545', color: 'white', padding: '4rem 0 3rem' }}>
                 <div className="container" style={{ maxWidth: '900px' }}>
                     <span style={{ color: 'var(--color-accent)', fontSize: '0.7rem', fontWeight: '800', letterSpacing: '2px', textTransform: 'uppercase' }}>TRAFFIC INTELLIGENCE</span>
                     <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.8rem)', fontWeight: '800', margin: '0.5rem 0 1rem', color: 'white', lineHeight: 1.2 }}>
@@ -139,7 +139,7 @@ export default function CausewayTrafficPage() {
                             {hourlyData.map(h => (
                                 <div key={h.hour} style={{ flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '4px' }}>
                                     <div style={{ display: 'flex', gap: '2px', alignItems: 'flex-end', height: '90px' }}>
-                                        <div style={{ width: '12px', height: `${(h.sa_to_bh / maxVal) * 90}px`, background: '#0a0a0a', borderRadius: '3px 3px 0 0', transition: 'height 0.3s' }} title={`SA→BH: ${h.sa_to_bh}/10`} />
+                                        <div style={{ width: '12px', height: `${(h.sa_to_bh / maxVal) * 90}px`, background: '#0b2545', borderRadius: '3px 3px 0 0', transition: 'height 0.3s' }} title={`SA→BH: ${h.sa_to_bh}/10`} />
                                         <div style={{ width: '12px', height: `${(h.bh_to_sa / maxVal) * 90}px`, background: 'var(--color-accent)', borderRadius: '3px 3px 0 0', transition: 'height 0.3s' }} title={`BH→SA: ${h.bh_to_sa}/10`} />
                                     </div>
                                     <div style={{ fontSize: '0.6rem', color: '#888', textAlign: 'center' }}>{h.hour}</div>
@@ -147,7 +147,7 @@ export default function CausewayTrafficPage() {
                             ))}
                         </div>
                         <div style={{ display: 'flex', gap: '1.5rem', marginTop: '1rem', fontSize: '0.75rem' }}>
-                            <span><span style={{ display: 'inline-block', width: '12px', height: '12px', background: '#0a0a0a', borderRadius: '2px', marginRight: '4px', verticalAlign: 'middle' }} />SA → Bahrain</span>
+                            <span><span style={{ display: 'inline-block', width: '12px', height: '12px', background: '#0b2545', borderRadius: '2px', marginRight: '4px', verticalAlign: 'middle' }} />SA → Bahrain</span>
                             <span><span style={{ display: 'inline-block', width: '12px', height: '12px', background: 'var(--color-accent)', borderRadius: '2px', marginRight: '4px', verticalAlign: 'middle' }} />Bahrain → SA</span>
                         </div>
                     </div>
@@ -195,11 +195,11 @@ export default function CausewayTrafficPage() {
                     </div>
 
                     {/* CTA */}
-                    <div style={{ background: '#0a0a0a', color: 'white', borderRadius: '16px', padding: '2.5rem', textAlign: 'center' }}>
+                    <div style={{ background: '#0b2545', color: 'white', borderRadius: '16px', padding: '2.5rem', textAlign: 'center' }}>
                         <h3 style={{ color: 'white', fontSize: '1.3rem', fontWeight: '800', marginBottom: '0.5rem' }}>Ready to Cross? Book Your Transfer</h3>
                         <p style={{ color: 'rgba(255,255,255,0.7)', marginBottom: '1.5rem', fontSize: '0.9rem' }}>Our drivers know every causeway pattern. We time your pickup to avoid peak traffic.</p>
                         <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-                            <Link href="/fare-calculator/" style={{ background: 'white', color: '#0a0a0a', padding: '12px 28px', borderRadius: '8px', fontWeight: '800', textDecoration: 'none', fontSize: '0.9rem' }}>
+                            <Link href="/fare-calculator/" style={{ background: 'white', color: '#0b2545', padding: '12px 28px', borderRadius: '8px', fontWeight: '800', textDecoration: 'none', fontSize: '0.9rem' }}>
                                 CHECK PRICES
                             </Link>
                             <Link href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ background: '#25D366', color: 'white', padding: '12px 28px', borderRadius: '8px', fontWeight: '800', textDecoration: 'none', fontSize: '0.9rem' }} data-track="quote_start" data-track-label="Causeway Bottom CTA">

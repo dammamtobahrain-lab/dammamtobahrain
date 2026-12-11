@@ -20,7 +20,7 @@ export default function EidTravelPage() {
                 ],
             }} />
 
-            <div style={{ background: '#0a0a0a', color: 'white', padding: '4rem 0 3rem' }}>
+            <div style={{ background: '#0b2545', color: 'white', padding: '4rem 0 3rem' }}>
                 <div className="container" style={{ maxWidth: '800px' }}>
                     <span style={{ color: 'var(--color-accent)', fontSize: '0.7rem', fontWeight: '800', letterSpacing: '2px', textTransform: 'uppercase' }}>TRAVEL GUIDE</span>
                     <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.6rem)', fontWeight: '800', margin: '0.75rem 0 1rem', color: 'white', lineHeight: 1.2 }}>
@@ -53,7 +53,7 @@ export default function EidTravelPage() {
                             <div style={{ overflowX: 'auto', marginBottom: '1.5rem' }}>
                                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.875rem' }}>
                                     <thead>
-                                        <tr style={{ background: '#0a0a0a', color: 'white' }}>
+                                        <tr style={{ background: '#0b2545', color: 'white' }}>
                                             <th style={{ padding: '10px 12px', textAlign: 'left' }}>Time Slot</th>
                                             <th style={{ padding: '10px 12px', textAlign: 'center' }}>SA → BH Wait</th>
                                             <th style={{ padding: '10px 12px', textAlign: 'center' }}>BH → SA Wait</th>
@@ -115,7 +115,7 @@ export default function EidTravelPage() {
                                 <li style={{ marginBottom: '0.5rem' }}>Choose the GMC Yukon or Staria for families — worth the extra cost for luggage and comfort on a potentially long crossing</li>
                             </ul>
 
-                            <div style={{ background: '#0a0a0a', color: 'white', borderRadius: '12px', padding: '2rem', marginTop: '2rem', textAlign: 'center' }}>
+                            <div style={{ background: '#0b2545', color: 'white', borderRadius: '12px', padding: '2rem', marginTop: '2rem', textAlign: 'center' }}>
                                 <h3 style={{ color: 'white', marginBottom: '0.5rem' }}>Book Your Eid Transfer Now</h3>
                                 <p style={{ color: 'rgba(255,255,255,0.7)', marginBottom: '1.5rem', fontSize: '0.875rem' }}>Slots fill up 2 weeks before Eid. Don't miss out.</p>
                                 <Link href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block', background: '#25D366', color: 'white', padding: '12px 28px', borderRadius: '8px', fontWeight: '800', textDecoration: 'none' }}>
@@ -148,9 +148,9 @@ export default function EidTravelPage() {
                                     </div>
                                 ))}
                             </div>
-                            <div style={{ background: '#0a0a0a', borderRadius: '12px', padding: '1.25rem', textAlign: 'center' }}>
+                            <div style={{ background: '#0b2545', borderRadius: '12px', padding: '1.25rem', textAlign: 'center' }}>
                                 <div style={{ color: 'var(--color-accent)', fontWeight: '800', fontSize: '0.7rem', textTransform: 'uppercase', marginBottom: '0.5rem' }}>Check Prices</div>
-                                <Link href="/fare-calculator/" style={{ display: 'block', background: 'white', color: '#0a0a0a', padding: '10px', borderRadius: '8px', fontWeight: '700', textDecoration: 'none', fontSize: '0.85rem', marginBottom: '0.5rem' }}>
+                                <Link href="/fare-calculator/" style={{ display: 'block', background: 'white', color: '#0b2545', padding: '10px', borderRadius: '8px', fontWeight: '700', textDecoration: 'none', fontSize: '0.85rem', marginBottom: '0.5rem' }}>
                                     Fare Calculator →
                                 </Link>
                                 <Link href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ display: 'block', background: '#25D366', color: 'white', padding: '10px', borderRadius: '8px', fontWeight: '700', textDecoration: 'none', fontSize: '0.85rem' }}>

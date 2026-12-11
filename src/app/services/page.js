@@ -114,7 +114,7 @@ export default function Services() {
                 <div className="container" style={{ maxWidth: '800px' }}>
 
                     {/* Main CTA */}
-                    <div style={{ background: '#0a0a0a', color: 'white', borderRadius: '16px', padding: '2.5rem', textAlign: 'center', marginBottom: '2.5rem' }}>
+                    <div style={{ background: '#0b2545', color: 'white', borderRadius: '16px', padding: '2.5rem', textAlign: 'center', marginBottom: '2.5rem' }}>
                         <h2 style={{ color: 'white', fontSize: '1.4rem', fontWeight: '800', marginBottom: '0.75rem' }}>Get Your Saudi–Bahrain Taxi Quote</h2>
                         <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '0.95rem', lineHeight: 1.6, maxWidth: '500px', margin: '0 auto 1.5rem' }}>
                             Send us your pickup location, destination, travel date, passengers and preferred vehicle. We'll confirm the available option and price on WhatsApp, usually within a few minutes.
@@ -142,7 +142,7 @@ export default function Services() {
                                 { num: '4', label: 'Travel Date & Time', example: 'Date & preferred pickup time' },
                             ].map(item => (
                                 <div key={item.num} style={{ background: '#f9f9f9', borderRadius: '12px', padding: '1.25rem' }}>
-                                    <div style={{ width: '28px', height: '28px', borderRadius: '50%', background: '#0a0a0a', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: '800', fontSize: '0.8rem', marginBottom: '0.75rem' }}>{item.num}</div>
+                                    <div style={{ width: '28px', height: '28px', borderRadius: '50%', background: '#0b2545', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: '800', fontSize: '0.8rem', marginBottom: '0.75rem' }}>{item.num}</div>
                                     <div style={{ fontWeight: '700', fontSize: '0.875rem', marginBottom: '0.25rem' }}>{item.label}</div>
                                     <div style={{ fontSize: '0.75rem', color: '#777' }}>{item.example}</div>
                                 </div>

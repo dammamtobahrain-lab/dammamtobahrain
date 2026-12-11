@@ -107,7 +107,7 @@ export default function DriversPage() {
             }} />
 
             {/* Hero */}
-            <div style={{ background: '#0a0a0a', color: 'white', padding: '4rem 0 3rem' }}>
+            <div style={{ background: '#0b2545', color: 'white', padding: '4rem 0 3rem' }}>
                 <div className="container" style={{ maxWidth: '900px' }}>
                     <span style={{ color: 'var(--color-accent)', fontSize: '0.7rem', fontWeight: '800', letterSpacing: '2px', textTransform: 'uppercase' }}>THE TEAM</span>
                     <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.8rem)', fontWeight: '800', margin: '0.5rem 0 1rem', color: 'white' }}>Meet Our Drivers</h1>
@@ -124,7 +124,7 @@ export default function DriversPage() {
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: '1rem', marginBottom: '3rem' }}>
                         {stats.map(s => (
                             <div key={s.label} style={{ background: 'white', border: '1px solid #eee', borderRadius: '12px', padding: '1.5rem', textAlign: 'center' }}>
-                                <div style={{ fontSize: '1.8rem', fontWeight: '900', color: '#0a0a0a' }}>{s.value}</div>
+                                <div style={{ fontSize: '1.8rem', fontWeight: '900', color: '#0b2545' }}>{s.value}</div>
                                 <div style={{ fontSize: '0.8rem', color: '#666', marginTop: '0.25rem' }}>{s.label}</div>
                             </div>
                         ))}
@@ -135,18 +135,18 @@ export default function DriversPage() {
                         {drivers.map(d => (
                             <div key={d.name} style={{ background: 'white', border: '1px solid #eee', borderRadius: '16px', overflow: 'hidden', boxShadow: '0 2px 15px rgba(0,0,0,0.05)' }}>
                                 {/* Card Header */}
-                                <div style={{ background: '#0a0a0a', padding: '1.5rem', display: 'flex', alignItems: 'center', gap: '1rem' }}>
+                                <div style={{ background: '#0b2545', padding: '1.5rem', display: 'flex', alignItems: 'center', gap: '1rem' }}>
                                     <div style={{
                                         width: '60px', height: '60px', borderRadius: '50%', background: 'var(--color-accent)',
                                         display: 'flex', alignItems: 'center', justifyContent: 'center',
-                                        fontSize: '1.5rem', fontWeight: '900', color: '#0a0a0a', flexShrink: 0
+                                        fontSize: '1.5rem', fontWeight: '900', color: '#0b2545', flexShrink: 0
                                     }}>
                                         {d.initial}
                                     </div>
                                     <div>
                                         <div style={{ color: 'white', fontWeight: '800', fontSize: '1rem' }}>{d.name}</div>
                                         <div style={{ color: 'rgba(255,255,255,0.6)', fontSize: '0.75rem', marginTop: '2px' }}>Driver since {d.since}</div>
-                                        <span style={{ display: 'inline-block', background: 'var(--color-accent)', color: '#0a0a0a', borderRadius: '10px', padding: '2px 8px', fontSize: '0.65rem', fontWeight: '800', marginTop: '4px' }}>
+                                        <span style={{ display: 'inline-block', background: 'var(--color-accent)', color: '#0b2545', borderRadius: '10px', padding: '2px 8px', fontSize: '0.65rem', fontWeight: '800', marginTop: '4px' }}>
                                             {d.badge}
                                         </span>
                                     </div>
@@ -208,7 +208,7 @@ export default function DriversPage() {
                     </div>
 
                     {/* CTA */}
-                    <div style={{ background: '#0a0a0a', color: 'white', borderRadius: '16px', padding: '2.5rem', textAlign: 'center' }}>
+                    <div style={{ background: '#0b2545', color: 'white', borderRadius: '16px', padding: '2.5rem', textAlign: 'center' }}>
                         <h3 style={{ color: 'white', fontWeight: '800', marginBottom: '0.5rem' }}>Book Your Verified Driver Today</h3>
                         <p style={{ color: 'rgba(255,255,255,0.7)', marginBottom: '1.5rem', fontSize: '0.9rem' }}>Tell us your route and preferred vehicle. We assign the best available driver.</p>
                         <Link href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block', background: '#25D366', color: 'white', padding: '14px 36px', borderRadius: '8px', fontWeight: '800', textDecoration: 'none' }}>

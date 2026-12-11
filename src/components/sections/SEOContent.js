@@ -11,7 +11,7 @@ const RiskRemovalBlock = () => (
             <h3 style={{ fontSize: '1rem', color: '#856404', fontWeight: '800', margin: 0, letterSpacing: '-0.3px' }}>PAY UPON ARRIVAL — ZERO PREPAYMENT</h3>
         </div>
         <p style={{ fontSize: '0.85rem', color: '#856404', fontWeight: '600', lineHeight: '1.6', margin: 0 }}>
-             Forget hidden causeway bridge fees or cash negotiation. Our pricing is fixed, all-inclusive, and **we do not ask for a single riyal until you are safely at your final drop-off point**.
+             Forget hidden causeway bridge fees or cash negotiation. Our pricing is fixed, all-inclusive, and <strong>we do not ask for a single riyal until you are safely at your final drop-off point</strong>.
         </p>
      </div>
 );
@@ -109,7 +109,7 @@ export default function SEOContent() {
                         </h2>
 
                         <p style={{ fontSize: '0.95rem', color: '#4b5563', lineHeight: '1.7', margin: '1.5rem 0', fontWeight: '500' }}>
-                             Find the most reliable cross-border taxi prices for your next journey — see the full <Link href="/locations/dammam/" style={{ color: 'var(--color-primary)', fontWeight: '700', textDecoration: 'underline' }}>Dammam to Bahrain taxi guide</Link> for route-by-route pricing. Whether you are traveling from **DMM Airport** or **Al Khobar**, join 5,000+ travelers who choose us for stress-free Saudi-Bahrain transfers every year.
+                             Find the most reliable cross-border taxi prices for your next journey — see the full <Link href="/locations/dammam/" style={{ color: 'var(--color-primary)', fontWeight: '700', textDecoration: 'underline' }}>Dammam to Bahrain taxi guide</Link> for route-by-route pricing. Whether you are traveling from <strong>DMM Airport</strong> or <strong>Al Khobar</strong>, join 5,000+ travelers who choose us for stress-free Saudi-Bahrain transfers every year.
                         </p>
 
                         <div style={{ display: 'grid', gap: '3rem' }}>

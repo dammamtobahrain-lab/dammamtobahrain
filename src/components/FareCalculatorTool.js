@@ -58,8 +58,8 @@ export default function FareCalculatorTool() {
                                 onClick={() => setVehicle(v.key)}
                                 style={{
                                     padding: '1rem 0.75rem', borderRadius: '10px', cursor: 'pointer', textAlign: 'center',
-                                    border: vehicle === v.key ? '2px solid #0a0a0a' : '2px solid #e5e7eb',
-                                    background: vehicle === v.key ? '#0a0a0a' : 'white',
+                                    border: vehicle === v.key ? '2px solid #0b2545' : '2px solid #e5e7eb',
+                                    background: vehicle === v.key ? '#0b2545' : 'white',
                                     color: vehicle === v.key ? 'white' : '#333',
                                     transition: 'all 0.2s'
                                 }}

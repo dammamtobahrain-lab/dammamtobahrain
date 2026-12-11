@@ -153,7 +153,7 @@ export default function ReviewsPage() {
     return (
         <>
             {/* Hero */}
-            <div style={{ background: '#0a0a0a', color: 'white', padding: '4rem 0 3rem' }}>
+            <div style={{ background: '#0b2545', color: 'white', padding: '4rem 0 3rem' }}>
                 <div className="container" style={{ maxWidth: '900px' }}>
                     <span style={{ color: 'var(--color-accent)', fontSize: '0.7rem', fontWeight: '800', letterSpacing: '2px', textTransform: 'uppercase' }}>VERIFIED REVIEWS</span>
                     <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.8rem)', fontWeight: '800', margin: '0.5rem 0 1rem', color: 'white' }}>
@@ -183,7 +183,7 @@ export default function ReviewsPage() {
                             <div key={i} style={{ background: 'white', border: '1px solid #e5e7eb', borderRadius: '16px', padding: '1.5rem' }}>
                                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.75rem' }}>
                                     <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'center' }}>
-                                        <div style={{ width: '42px', height: '42px', borderRadius: '50%', background: '#0a0a0a', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: '800', fontSize: '1rem', flexShrink: 0 }}>
+                                        <div style={{ width: '42px', height: '42px', borderRadius: '50%', background: '#0b2545', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: '800', fontSize: '1rem', flexShrink: 0 }}>
                                             {review.name.charAt(0)}
                                         </div>
                                         <div>
@@ -204,7 +204,7 @@ export default function ReviewsPage() {
                     </div>
 
                     {/* Write a Review CTA */}
-                    <div style={{ background: '#0a0a0a', color: 'white', borderRadius: '16px', padding: '2.5rem', textAlign: 'center', marginBottom: '2.5rem' }}>
+                    <div style={{ background: '#0b2545', color: 'white', borderRadius: '16px', padding: '2.5rem', textAlign: 'center', marginBottom: '2.5rem' }}>
                         <h2 style={{ color: 'white', fontSize: '1.3rem', fontWeight: '800', marginBottom: '0.5rem' }}>Traveled With Us?</h2>
                         <p style={{ color: 'rgba(255,255,255,0.7)', marginBottom: '1.5rem', fontSize: '0.9rem' }}>
                             We'd love to hear how your journey went. Share your experience and help other travelers make an informed choice.

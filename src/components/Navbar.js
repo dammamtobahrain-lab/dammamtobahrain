@@ -1,115 +1,82 @@
 'use client';
 
 import Link from 'next/link';
-import Image from 'next/image';
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { usePathname } from 'next/navigation';
-import { Menu, X, Car, MapPin, Phone } from 'lucide-react';
+import { Menu, X, Car, MessageCircle } from 'lucide-react';
 import { WHATSAPP_URL } from '@/config/contact';
+
+const NAV_LINKS = [
+  { href: '/services/', label: 'Services' },
+  { href: '/locations/', label: 'Routes' },
+  { href: '/fleet/', label: 'Fleet' },
+  { href: '/fare-calculator/', label: 'Prices' },
+  { href: '/causeway-traffic/', label: 'Causeway Traffic' },
+  { href: '/services/bahrain-to-dammam/', label: 'Bahrain → Dammam' },
+];
+
+const MOBILE_EXTRA = [
+  { href: '/drivers/', label: 'Our Drivers' },
+  { href: '/reviews/', label: 'Reviews' },
+  { href: '/blog/', label: 'Travel Guides' },
+  { href: '/contact-us/', label: 'Contact' },
+];
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 20);
-    };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
-
-  const isActive = (path) => pathname === path ? 'active' : '';
+  const current = (href) => (pathname === href || pathname === href.replace(/\/$/, '') ? 'page' : undefined);
+  const close = () => setIsOpen(false);
 
   return (
-    <>
-      <header
-        className={`navbar ${scrolled ? 'scrolled glass-panel' : ''}`}
-        style={{
-          position: 'sticky',
-          top: 0,
-          zIndex: 1000,
-          background: scrolled ? 'rgba(255, 255, 255, 0.85)' : 'white', // Fallback/Base
-          backdropFilter: 'blur(12px)',
-          borderBottom: '1px solid rgba(0,0,0,0.05)',
-          transition: 'all 0.3s ease'
-        }}
-      >
-        <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '1rem 0' }}>
+    <header className="site-header">
+      <div className="container site-header-inner">
+        <Link href="/" className="site-logo" onClick={close} aria-label="Dammam to Bahrain Taxi, home">
+          <span className="site-logo-mark" aria-hidden="true"><Car size={20} strokeWidth={2.25} /></span>
+          <span>
+            Dammam to Bahrain
+            <small>Private Taxi · 24/7</small>
+          </span>
+        </Link>
 
-          {/* Logo */}
-          <Link href="/" className="logo" onClick={() => setIsOpen(false)}>
-            <span style={{ fontSize: '1.5rem', fontWeight: 'bold', letterSpacing: '-0.5px' }}>
-              DAMMAM<span style={{ color: 'var(--color-accent)' }}>TAXI</span>
-            </span>
-          </Link>
+        <nav className="site-nav" aria-label="Main">
+          {NAV_LINKS.map((l) => (
+            <Link key={l.href} href={l.href} aria-current={current(l.href)}>{l.label}</Link>
+          ))}
+        </nav>
 
-          {/* Desktop Nav */}
-          <nav className="desktop-only" style={{ display: 'flex', gap: '1.5rem', alignItems: 'center' }}>
-            <Link href="/" style={{ color: 'var(--color-text-main)', textDecoration: 'none', fontWeight: 500 }}>Home</Link>
-            <Link href="/services" style={{ color: 'var(--color-text-main)', textDecoration: 'none', fontWeight: 500 }}>Services</Link>
-            <Link href="/services/bahrain-to-dammam" style={{ color: 'var(--color-text-main)', textDecoration: 'none', fontWeight: 500 }}>Bahrain → Dammam</Link>
-            <Link href="/fare-calculator" style={{ color: 'var(--color-text-main)', textDecoration: 'none', fontWeight: 500 }}>Prices</Link>
-            <Link href="/causeway-traffic" style={{ color: 'var(--color-text-main)', textDecoration: 'none', fontWeight: 500 }}>Traffic</Link>
-            <Link href="/locations" style={{ color: 'var(--color-text-main)', textDecoration: 'none', fontWeight: 500 }}>Locations</Link>
-            <Link href={WHATSAPP_URL} style={{ color: 'var(--color-text-main)', textDecoration: 'none', fontWeight: 500 }}>Contact</Link>
-            <Link href={WHATSAPP_URL} className="btn btn-primary" style={{ padding: '0.6rem 1.25rem' }} data-track="quote_start" data-track-label="Navbar Book Now">
-              Book Now
-            </Link>
-          </nav>
-
-          {/* Mobile Toggle */}
-          <button
-            className="mobile-only"
-            onClick={() => setIsOpen(!isOpen)}
-            aria-label="Toggle Menu"
-            style={{ background: 'none', border: 'none', cursor: 'pointer', display: 'flex', alignItems: 'center' }}
+        <div className="site-header-cta">
+          <Link
+            href={WHATSAPP_URL}
+            className="btn btn-whatsapp"
+            data-track="quote_start"
+            data-track-label="Navbar Book Now"
           >
-            {isOpen ? <X size={24} /> : <Menu size={24} />}
+            <MessageCircle size={18} /> <span className="btn-label">WhatsApp Quote</span>
+          </Link>
+          <button
+            type="button"
+            className="site-menu-btn"
+            onClick={() => setIsOpen((v) => !v)}
+            aria-label={isOpen ? 'Close menu' : 'Open menu'}
+            aria-expanded={isOpen}
+          >
+            {isOpen ? <X size={22} /> : <Menu size={22} />}
           </button>
         </div>
-
-        {/* Mobile Menu Overlay */}
-        {isOpen && (
-          <div className="mobile-menu glass-panel" style={{
-            position: 'absolute',
-            top: '100%',
-            left: 0,
-            right: 0,
-            background: 'white',
-            borderBottom: '1px solid var(--color-border)',
-            padding: '2rem',
-            display: 'flex',
-            flexDirection: 'column',
-            gap: '1.5rem',
-            boxShadow: '0 10px 30px rgba(0,0,0,0.1)',
-            animation: 'fadeInUp 0.3s ease-out'
-          }}>
-            <Link href="/" onClick={() => setIsOpen(false)} style={{ fontSize: '1.1rem', fontWeight: 600 }}>Home</Link>
-            <Link href="/services" onClick={() => setIsOpen(false)} style={{ fontSize: '1.1rem', fontWeight: 600 }}>Services</Link>
-            <Link href="/services/bahrain-to-dammam" onClick={() => setIsOpen(false)} style={{ fontSize: '1.1rem', fontWeight: 600 }}>Bahrain → Dammam</Link>
-            <Link href="/fare-calculator" onClick={() => setIsOpen(false)} style={{ fontSize: '1.1rem', fontWeight: 600 }}>Prices</Link>
-            <Link href="/causeway-traffic" onClick={() => setIsOpen(false)} style={{ fontSize: '1.1rem', fontWeight: 600 }}>Traffic Guide</Link>
-            <Link href="/fleet" onClick={() => setIsOpen(false)} style={{ fontSize: '1.1rem', fontWeight: 600 }}>Fleet</Link>
-            <Link href="/locations" onClick={() => setIsOpen(false)} style={{ fontSize: '1.1rem', fontWeight: 600 }}>Locations</Link>
-            <Link href="/drivers" onClick={() => setIsOpen(false)} style={{ fontSize: '1.1rem', fontWeight: 600 }}>Our Drivers</Link>
-            <Link href={WHATSAPP_URL} onClick={() => setIsOpen(false)} style={{ fontSize: '1.1rem', fontWeight: 600 }}>Contact</Link>
-            <Link href={WHATSAPP_URL} className="btn btn-primary" onClick={() => setIsOpen(false)} style={{ textAlign: 'center' }}>
-              Book Now
-            </Link>
-          </div>
-        )}
-      </header>
-
-      {/* Secondary Info Bar - Elegant & Minimal */}
-      <div style={{ background: '#111', color: 'rgba(255,255,255,0.8)', padding: '0.4rem 0', fontSize: '0.75rem', letterSpacing: '0.5px' }}>
-        <div className="container" style={{ display: 'flex', justifyContent: 'center', gap: '2rem', textAlign: 'center' }}>
-          <span><MapPin size={12} style={{ display: 'inline', marginRight: '4px', color: 'var(--color-accent)' }} /> Serving Dammam, Khobar, Jubail & Bahrain</span>
-          <span className="desktop-only"><Phone size={12} style={{ display: 'inline', marginRight: '4px', color: 'var(--color-accent)' }} /> 24/7 Support</span>
-        </div>
       </div>
-    </>
+
+      {isOpen && (
+        <nav className="site-mobile-menu" aria-label="Mobile">
+          <Link href="/" onClick={close}>Home</Link>
+          {[...NAV_LINKS, ...MOBILE_EXTRA].map((l) => (
+            <Link key={l.href} href={l.href} onClick={close} aria-current={current(l.href)}>{l.label}</Link>
+          ))}
+          <Link href={WHATSAPP_URL} className="btn btn-whatsapp" onClick={close}>
+            <MessageCircle size={18} /> Get a Quote on WhatsApp
+          </Link>
+        </nav>
+      )}
+    </header>
   );
 }
-

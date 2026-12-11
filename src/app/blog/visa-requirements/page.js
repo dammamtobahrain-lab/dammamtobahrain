@@ -92,7 +92,7 @@ export default function VisaGuidePage() {
                         <div style={{ overflowX: 'auto' }}>
                             <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.85rem' }}>
                                 <thead>
-                                    <tr style={{ background: '#0a0a0a', color: 'white' }}>
+                                    <tr style={{ background: '#0b2545', color: 'white' }}>
                                         <th style={{ padding: '10px 12px', textAlign: 'left', fontWeight: '700', fontSize: '0.7rem', textTransform: 'uppercase' }}>Traveler Type</th>
                                         <th style={{ padding: '10px 12px', textAlign: 'left', fontWeight: '700', fontSize: '0.7rem', textTransform: 'uppercase' }}>Required Documents</th>
                                         <th style={{ padding: '10px 12px', textAlign: 'center', fontWeight: '700', fontSize: '0.7rem', textTransform: 'uppercase' }}>Cost</th>

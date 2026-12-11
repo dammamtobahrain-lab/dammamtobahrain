@@ -1,97 +1,89 @@
 import Link from 'next/link';
-import { Phone, Mail, Clock } from 'lucide-react';
+import { MessageCircle, Mail, Clock, Car } from 'lucide-react';
 import { WHATSAPP_DISPLAY, WHATSAPP_URL } from '@/config/contact';
+
+const QUICK_LINKS = [
+    ['/fare-calculator/', 'Fare Calculator'],
+    ['/booking/', 'Book a Ride'],
+    ['/services/', 'Our Services'],
+    ['/fleet/', 'Our Fleet'],
+    ['/locations/', 'All Service Areas'],
+    ['/causeway-traffic/', 'Causeway Traffic'],
+    ['/drivers/', 'Our Drivers'],
+    ['/about-us/', 'About Us'],
+    ['/blog/', 'Blog & Guides'],
+    ['/destinations/', 'Bahrain Destinations'],
+    ['/reviews/', 'Customer Reviews'],
+    ['/contact-us/', 'Contact'],
+];
+
+const POPULAR_ROUTES = [
+    ['/locations/al-khobar/', 'Al Khobar → Bahrain'],
+    ['/locations/dammam/', 'Dammam → Bahrain'],
+    ['/locations/jubail/', 'Jubail → Bahrain'],
+    ['/locations/dhahran/', 'Dhahran → Bahrain'],
+    ['/locations/riyadh/', 'Riyadh → Bahrain'],
+    ['/locations/dammam-airport/', 'DMM Airport Pickup'],
+    ['/locations/qatif/', 'Qatif → Bahrain'],
+    ['/locations/hofuf/', 'Hofuf → Bahrain'],
+    ['/services/bahrain-to-dammam/', 'Bahrain → Dammam'],
+    ['/routes/riyadh-to-bahrain-airport/', 'Riyadh → Bahrain Airport'],
+];
 
 export default function Footer() {
     return (
-        <footer>
+        <footer className="site-footer">
             <div className="container">
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '3rem', marginBottom: '4rem' }}>
-
-                    {/* Brand Column */}
+                <div className="site-footer-grid">
                     <div>
-                        <h3>DAMMAM TO BAHRAIN</h3>
-                        <p style={{ color: '#ccc', fontSize: '0.9rem', lineHeight: '1.65' }}>
-                            The trusted choice for cross-border executive travel. Connecting Saudi Arabia and Bahrain with safety, luxury, and punctuality since 2018.
+                        <Link href="/" className="site-footer-logo">
+                            <span className="site-logo-mark" aria-hidden="true"><Car size={20} /></span>
+                            Dammam to Bahrain
+                        </Link>
+                        <p className="site-footer-about">
+                            Private, door-to-door taxi between Saudi Arabia and Bahrain over the King Fahd Causeway. Fixed quotes, causeway tolls included, pay after you arrive.
                         </p>
-                        <div style={{ display: 'flex', gap: '1rem', marginTop: '1.5rem' }}>
-                            <Link href="https://www.facebook.com/dammamtobahrain" target="_blank" rel="noopener noreferrer" aria-label="Facebook" style={{ color: '#ccc', fontSize: '0.85rem', textDecoration: 'none' }}>Facebook</Link>
-                            <Link href="https://www.instagram.com/dammamtobahrain" target="_blank" rel="noopener noreferrer" aria-label="Instagram" style={{ color: '#ccc', fontSize: '0.85rem', textDecoration: 'none' }}>Instagram</Link>
-                        </div>
-                    </div>
-
-                    {/* Quick Links */}
-                    <div>
-                        <h3>QUICK LINKS</h3>
-                        <ul style={{ listStyle: 'none', padding: 0 }}>
-                            <li><Link href="/fare-calculator/">Fare Calculator</Link></li>
-                            <li><Link href="/booking/">Book a Ride</Link></li>
-                            <li><Link href="/services/">Our Services</Link></li>
-                            <li><Link href="/fleet/">Luxury Fleet</Link></li>
-                            <li><Link href="/locations/">All Service Areas</Link></li>
-                            <li><Link href="/causeway-traffic/">Causeway Traffic</Link></li>
-                            <li><Link href="/drivers/">Our Drivers</Link></li>
-                            <li><Link href="/about-us/">About Us</Link></li>
-                            <li><Link href="/faq/">FAQ</Link></li>
-                            <li><Link href="/blog/">Blog & Guides</Link></li>
-                            <li><Link href="/destinations/">Bahrain Destinations</Link></li>
-                            <li><Link href="/reviews/">Customer Reviews</Link></li>
-                            <li><Link href="/contact-us/">Contact</Link></li>
-                        </ul>
-                    </div>
-
-                    {/* Popular Routes */}
-                    <div>
-                        <h3>POPULAR ROUTES</h3>
-                        <ul style={{ listStyle: 'none', padding: 0 }}>
-                            <li><Link href="/locations/al-khobar/">Al Khobar → Bahrain</Link></li>
-                            <li><Link href="/locations/dammam/">Dammam → Bahrain</Link></li>
-                            <li><Link href="/locations/jubail/">Jubail → Bahrain</Link></li>
-                            <li><Link href="/locations/dhahran/">Dhahran → Bahrain</Link></li>
-                            <li><Link href="/locations/riyadh/">Riyadh → Bahrain</Link></li>
-                            <li><Link href="/locations/dammam-airport/">DMM Airport Pickup</Link></li>
-                            <li><Link href="/locations/qatif/">Qatif → Bahrain</Link></li>
-                            <li><Link href="/locations/hofuf/">Hofuf → Bahrain</Link></li>
-                            <li><Link href="/routes/riyadh-to-bahrain-airport/">Riyadh → Bahrain Airport</Link></li>
-                        </ul>
-                    </div>
-
-                    {/* Contact Info */}
-                    <div>
-                        <h3>CONTACT US</h3>
-                        <ul style={{ listStyle: 'none', padding: 0 }}>
-                            <li style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '1rem', color: '#ccc' }}>
-                                <Phone size={18} color="var(--color-accent)" />
-                                <span>{WHATSAPP_DISPLAY}</span>
-                            </li>
-                            <li style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '1rem', color: '#ccc' }}>
-                                <Mail size={18} color="var(--color-accent)" />
-                                <span>booking@dammamtobahrain.com</span>
-                            </li>
-                            <li style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '1rem', color: '#ccc' }}>
-                                <Clock size={18} color="var(--color-accent)" />
-                                <span>24/7 Operations</span>
-                            </li>
-                        </ul>
-                        <Link href={WHATSAPP_URL} className="btn btn-primary" style={{ marginTop: '1rem', display: 'inline-block', border: '1px solid var(--color-accent)', color: 'white' }}>
-                            Book via WhatsApp
+                        <Link href={WHATSAPP_URL} className="btn btn-whatsapp site-footer-cta">
+                            <MessageCircle size={18} /> Book on WhatsApp
                         </Link>
                     </div>
 
+                    <div>
+                        <h3>Quick Links</h3>
+                        <ul className="site-footer-list">
+                            {QUICK_LINKS.map(([href, label]) => <li key={href}><Link href={href}>{label}</Link></li>)}
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3>Popular Routes</h3>
+                        <ul className="site-footer-list">
+                            {POPULAR_ROUTES.map(([href, label]) => <li key={href}><Link href={href}>{label}</Link></li>)}
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3>Contact</h3>
+                        <ul className="site-footer-contact">
+                            <li><MessageCircle size={18} /> <span>WhatsApp: {WHATSAPP_DISPLAY}</span></li>
+                            <li><Mail size={18} /> <span>booking@dammamtobahrain.com</span></li>
+                            <li><Clock size={18} /> <span>Open 24/7</span></li>
+                        </ul>
+                        <div className="site-footer-social">
+                            <Link href="https://www.facebook.com/dammamtobahrain" target="_blank" rel="noopener noreferrer">Facebook</Link>
+                            <Link href="https://www.instagram.com/dammamtobahrain" target="_blank" rel="noopener noreferrer">Instagram</Link>
+                        </div>
+                    </div>
                 </div>
 
-                {/* Bottom Bar */}
-                <div style={{ borderTop: '1px solid #333', paddingTop: '2rem', display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '1rem', alignItems: 'center', fontSize: '0.85rem', color: '#888', textAlign: 'center' }}>
-                    <div style={{ width: '100%' }}>
-                        &copy; {new Date().getFullYear()} Dammam to Bahrain Taxi. All Rights Reserved.
-                    </div>
-                    <div style={{ display: 'flex', gap: '1.5rem', marginTop: '10px', flexWrap: 'wrap', justifyContent: 'center' }}>
+                <div className="site-footer-bottom">
+                    <span>&copy; {new Date().getFullYear()} Dammam to Bahrain Taxi. All rights reserved.</span>
+                    <nav aria-label="Legal">
                         <Link href="/privacy-policy/">Privacy Policy</Link>
                         <Link href="/terms-conditions/">Terms of Service</Link>
                         <Link href="/faq/">FAQ</Link>
-                        <Link href="/about-us/">About Us</Link>
                         <Link href="/sitemap.xml">Sitemap</Link>
-                    </div>
+                    </nav>
                 </div>
             </div>
         </footer>

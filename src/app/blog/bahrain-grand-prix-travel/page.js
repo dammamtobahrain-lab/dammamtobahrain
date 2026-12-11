@@ -20,7 +20,7 @@ export default function GrandPrixTravelPage() {
                 ],
             }} />
 
-            <div style={{ background: '#0a0a0a', color: 'white', padding: '4rem 0 3rem' }}>
+            <div style={{ background: '#0b2545', color: 'white', padding: '4rem 0 3rem' }}>
                 <div className="container" style={{ maxWidth: '800px' }}>
                     <span style={{ color: 'var(--color-accent)', fontSize: '0.7rem', fontWeight: '800', letterSpacing: '2px', textTransform: 'uppercase' }}>F1 TRAVEL GUIDE</span>
                     <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.6rem)', fontWeight: '800', margin: '0.75rem 0 1rem', color: 'white', lineHeight: 1.2 }}>
@@ -53,7 +53,7 @@ export default function GrandPrixTravelPage() {
                             <div style={{ overflowX: 'auto', marginBottom: '1.5rem' }}>
                                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.875rem' }}>
                                     <thead>
-                                        <tr style={{ background: '#0a0a0a', color: 'white' }}>
+                                        <tr style={{ background: '#0b2545', color: 'white' }}>
                                             <th style={{ padding: '10px 12px', textAlign: 'left' }}>Day</th>
                                             <th style={{ padding: '10px 12px', textAlign: 'left' }}>Session</th>
                                             <th style={{ padding: '10px 12px', textAlign: 'center' }}>Best Crossing Time</th>
@@ -105,11 +105,11 @@ export default function GrandPrixTravelPage() {
                                 <li style={{ marginBottom: '0.5rem' }}>Specify your hotel name in Bahrain — we know which roads are closed on race days</li>
                             </ul>
 
-                            <div style={{ background: '#0a0a0a', color: 'white', borderRadius: '12px', padding: '2rem', marginTop: '2rem', textAlign: 'center' }}>
+                            <div style={{ background: '#0b2545', color: 'white', borderRadius: '12px', padding: '2rem', marginTop: '2rem', textAlign: 'center' }}>
                                 <h3 style={{ color: 'white', marginBottom: '0.5rem' }}>Book Your F1 Transfer</h3>
                                 <p style={{ color: 'rgba(255,255,255,0.7)', marginBottom: '1.5rem', fontSize: '0.875rem' }}>Fixed price · No surge on race weekend · Toll included</p>
                                 <div style={{ display: 'flex', gap: '0.75rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-                                    <Link href="/fare-calculator/" style={{ background: 'white', color: '#0a0a0a', padding: '11px 24px', borderRadius: '8px', fontWeight: '800', textDecoration: 'none', fontSize: '0.875rem' }}>
+                                    <Link href="/fare-calculator/" style={{ background: 'white', color: '#0b2545', padding: '11px 24px', borderRadius: '8px', fontWeight: '800', textDecoration: 'none', fontSize: '0.875rem' }}>
                                         Get a Quote
                                     </Link>
                                     <Link href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ background: '#25D366', color: 'white', padding: '11px 24px', borderRadius: '8px', fontWeight: '800', textDecoration: 'none', fontSize: '0.875rem' }}>
@@ -142,7 +142,7 @@ export default function GrandPrixTravelPage() {
                                     </div>
                                 ))}
                             </div>
-                            <Link href="/causeway-traffic/" style={{ display: 'block', background: '#0a0a0a', color: 'white', borderRadius: '12px', padding: '1.25rem', textDecoration: 'none', textAlign: 'center', fontSize: '0.85rem', fontWeight: '700' }}>
+                            <Link href="/causeway-traffic/" style={{ display: 'block', background: '#0b2545', color: 'white', borderRadius: '12px', padding: '1.25rem', textDecoration: 'none', textAlign: 'center', fontSize: '0.85rem', fontWeight: '700' }}>
                                 🚦 Causeway Traffic Guide →
                             </Link>
                         </div>

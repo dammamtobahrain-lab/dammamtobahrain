@@ -28,7 +28,7 @@ export default function BlogHub() {
 
                         {/* Article New - Ultimate Guide */}
                         <div style={{ border: '1px solid #ddd', padding: '0' }}>
-                            <div style={{ height: '200px', background: '#111', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                            <div style={{ height: '200px', background: '#0b2545', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                                 THE ULTIMATE GUIDE
                             </div>
                             <div style={{ padding: '1.5rem' }}>

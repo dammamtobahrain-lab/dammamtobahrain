@@ -1,0 +1,346 @@
+/* =========================================================
+   THEME — Clean & modern (navy + teal)
+   Loaded after globals.css, so these rules win. Change the
+   tokens here to re-skin the whole site.
+   ========================================================= */
+
+:root {
+  --color-primary: #0b2545;        /* navy */
+  --color-primary-light: #13315c;
+  --color-accent: #0d9488;         /* teal 600: readable on white and on navy */
+  --color-accent-hover: #0f766e;
+  --color-accent-soft: #e6f6f4;
+  --color-whatsapp: #25d366;
+  --color-whatsapp-dark: #1da851;
+
+  --color-background: #ffffff;
+  --color-background-alt: #f5f7fa;
+  --color-text-main: #0f172a;
+  --color-text-muted: #5b6577;
+  --color-border: #e3e8ef;
+
+  --font-heading: var(--font-jakarta), 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --font-body: var(--font-inter), 'Helvetica Neue', Arial, sans-serif;
+
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 22px;
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.07);
+  --shadow-lg: 0 18px 48px rgba(11, 37, 69, 0.14);
+
+  --spacing-container: 1200px;
+  --section-padding: 5rem 0;
+}
+
+body {
+  font-size: 16px;
+  color: var(--color-text-main);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+  letter-spacing: -0.025em;
+  font-weight: 800;
+}
+h2 { font-weight: 800; }
+h3, h4 { font-weight: 700; }
+
+p { color: var(--color-text-muted); }
+
+/* Section rhythm: soft grey alternation instead of near-white */
+section:nth-of-type(even):not(.hero):not(.section-alt):not(.h-section) {
+  background-color: var(--color-background-alt);
+}
+
+.section-alt {
+  background-color: var(--color-primary);
+}
+
+.section-title span {
+  color: var(--color-accent);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+/* Former gold gradient: solid teal, works on light and dark */
+.text-gradient-gold {
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  color: var(--color-accent);
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  border-radius: 12px;
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.85rem 1.5rem;
+  gap: 0.5rem;
+}
+.btn:hover { transform: translateY(-1px); box-shadow: var(--shadow-md); }
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: #fff;
+}
+.btn-primary:hover {
+  background-color: var(--color-primary-light);
+  color: #fff;
+  box-shadow: 0 8px 22px rgba(11, 37, 69, 0.25);
+}
+
+.btn-outline {
+  border: 1.5px solid var(--color-border);
+  color: var(--color-primary);
+  background: #fff;
+}
+.btn-outline:hover {
+  border-color: var(--color-primary);
+  background: #fff;
+  color: var(--color-primary);
+}
+
+.btn-whatsapp {
+  background: var(--color-whatsapp);
+  color: #fff;
+  border-color: var(--color-whatsapp);
+}
+.btn-whatsapp:hover {
+  background: var(--color-whatsapp-dark);
+  color: #fff;
+  box-shadow: 0 8px 22px rgba(37, 211, 102, 0.3);
+}
+
+.btn-light {
+  background: #fff;
+  color: var(--color-primary);
+}
+.btn-light:hover { background: #f1f5f9; color: var(--color-primary); }
+
+/* ---------- Cards ---------- */
+.card {
+  border-radius: var(--radius);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+.card:hover { box-shadow: var(--shadow-md); }
+
+.route-card {
+  border-radius: var(--radius);
+  border-color: var(--color-border);
+}
+.route-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-accent);
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: saturate(180%) blur(12px);
+  -webkit-backdrop-filter: saturate(180%) blur(12px);
+  border-bottom: 1px solid var(--color-border);
+}
+.site-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  height: 72px;
+}
+.site-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.15rem;
+  color: var(--color-primary);
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.site-logo-mark {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--color-primary);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.site-logo small {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  letter-spacing: 0.02em;
+  margin-top: 1px;
+}
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+.site-nav a {
+  padding: 0.55rem 0.8rem;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--color-text-main);
+}
+.site-nav a:hover { background: var(--color-background-alt); color: var(--color-primary); }
+.site-nav a[aria-current="page"] { color: var(--color-accent); }
+.site-header-cta { display: flex; align-items: center; gap: 0.6rem; }
+.site-header-cta .btn { padding: 0.65rem 1.1rem; font-size: 0.9rem; }
+.site-menu-btn {
+  display: none;
+  background: none;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--color-primary);
+}
+.site-mobile-menu {
+  border-top: 1px solid var(--color-border);
+  background: #fff;
+  padding: 1rem 1.5rem 1.5rem;
+  display: grid;
+  gap: 0.25rem;
+  box-shadow: var(--shadow-lg);
+}
+.site-mobile-menu a {
+  padding: 0.85rem 0.5rem;
+  font-weight: 600;
+  font-size: 1.05rem;
+  border-bottom: 1px solid var(--color-background-alt);
+}
+.site-mobile-menu .btn { margin-top: 0.75rem; border-bottom: none; justify-content: center; }
+
+@media (max-width: 1080px) {
+  .site-nav { display: none; }
+  .site-menu-btn { display: inline-flex; }
+}
+@media (max-width: 520px) {
+  .site-header-cta .btn-label { display: none; }
+  .site-logo small { display: none; }
+  .site-header-inner { height: 64px; }
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background-color: #081a33;
+  padding-top: 4.5rem;
+}
+footer h3 {
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+}
+footer a { color: #b8c4d6; }
+footer a:hover { color: #fff; transform: none; }
+footer p { color: #b8c4d6 !important; }
+
+/* ---------- Lead form ---------- */
+.lead-form {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-lg);
+}
+.lead-form-title {
+  font-size: 1.25rem;
+}
+.lead-form-field input,
+.lead-form-field select,
+.lead-form-field textarea {
+  border-radius: 10px;
+  border-color: var(--color-border);
+}
+.lead-form-field input:focus,
+.lead-form-field select:focus,
+.lead-form-field textarea:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.15);
+  outline: none;
+}
+.lead-form-submit { width: 100%; }
+
+.site-footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1.1fr;
+  gap: 3rem;
+  margin-bottom: 3.5rem;
+}
+@media (max-width: 900px) { .site-footer-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .site-footer-grid { grid-template-columns: 1fr; gap: 2.25rem; } }
+.site-footer-logo {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 0.6rem;
+  color: #fff !important;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.15rem;
+  margin-bottom: 1rem;
+}
+.site-footer-logo .site-logo-mark { background: var(--color-accent); }
+.site-footer-about { font-size: 0.92rem; line-height: 1.7; max-width: 340px; }
+.site-footer-cta { display: inline-flex !important; color: #fff !important; margin-top: 0.5rem; }
+.site-footer-list { list-style: none; padding: 0; }
+.site-footer-list a { margin-bottom: 0.6rem; font-size: 0.92rem; }
+.site-footer-contact { list-style: none; padding: 0; }
+.site-footer-contact li {
+  display: flex; align-items: center; gap: 0.6rem;
+  color: #b8c4d6; font-size: 0.92rem; margin-bottom: 0.9rem;
+}
+.site-footer-contact svg { color: #5eead4; flex-shrink: 0; }
+.site-footer-social { display: flex; gap: 1.25rem; margin-top: 1.25rem; }
+.site-footer-social a { display: inline; font-size: 0.88rem; }
+.site-footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 1.75rem;
+  display: flex; flex-wrap: wrap; gap: 1rem;
+  justify-content: space-between; align-items: center;
+  font-size: 0.85rem; color: #8494ab;
+}
+.site-footer-bottom nav { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+.site-footer-bottom a { display: inline; margin: 0; font-size: 0.85rem; }
+
+/* ---------- Inner pages ---------- */
+/* Dark trust bar must not be repainted by the alternating section background */
+.trust-bar { background: var(--color-primary) !important; }
+
+/* Softer content boxes (were 2px black borders) */
+.content-main,
+.content-main-col {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  background: #fff;
+}
+.content-sidebar > div {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-background-alt);
+}
+@media (max-width: 768px) {
+  .content-main { padding: 1.5rem; }
+}
