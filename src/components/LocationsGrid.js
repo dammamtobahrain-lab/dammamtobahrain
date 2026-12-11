@@ -69,7 +69,7 @@ const industrialSites = [
 
 export default function LocationsGrid() {
     return (
-        <section className="section" style={{ background: '#f9f9f9', borderTop: '2px solid #000' }}>
+        <section className="section" style={{ background: '#f9f9f9', borderTop: '1px solid var(--color-border)' }}>
             <div className="container">
                 <h3 className="section-title" style={{ fontSize: '1.15rem', marginBottom: '2.5rem', textAlign: 'center' }}>SAUDI CITIES WE SERVE</h3>
 

@@ -1,3 +1,4 @@
+import PageHero from '@/components/ui/PageHero';
 import Link from 'next/link';
 import serviceData from '@/data/serviceData';
 import PageFAQ from '@/components/sections/PageFAQ';
@@ -19,9 +20,10 @@ export const metadata = {
 
 export default function BusinessMeetingPage() {
     return (
+        <>
+        <PageHero title={data.title} label="Service" />
         <div className="section">
             <div className="container">
-                <h1 className="section-title">SERVICE: {data.title}</h1>
 
                 <div className="responsive-grid-2-1">
 
@@ -99,5 +101,6 @@ export default function BusinessMeetingPage() {
                 />
             </div>
         </div>
+        </>
     );
 }

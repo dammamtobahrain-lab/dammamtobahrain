@@ -10,6 +10,7 @@ import LocalMarketData from '@/components/sections/LocalMarketData';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import RelatedGuide from '@/components/sections/RelatedGuide';
 import { WHATSAPP_URL } from '@/config/contact';
+import PageHero from '@/components/ui/PageHero';
 
 const data = serviceData['pet-transport'];
 
@@ -20,9 +21,10 @@ export const metadata = {
 
 export default function PetTransportPage() {
     return (
+        <>
+        <PageHero title={data.title} label="Service" />
         <div className="section">
             <div className="container">
-                <h1 className="section-title">SERVICE: {data.title}</h1>
 
                 <div className="content-grid-responsive">
 
@@ -99,5 +101,6 @@ export default function PetTransportPage() {
                 />
             </div>
         </div>
+        </>
     );
 }

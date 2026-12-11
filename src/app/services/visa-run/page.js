@@ -11,6 +11,7 @@ import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import RelatedGuide from '@/components/sections/RelatedGuide';
 import LeadForm from '@/components/LeadForm';
 import { WHATSAPP_URL } from '@/config/contact';
+import PageHero from '@/components/ui/PageHero';
 
 const data = serviceData['visa-run'];
 
@@ -21,9 +22,10 @@ export const metadata = {
 
 export default function VisaRunPage() {
     return (
+        <>
+        <PageHero title={data.title} label="Service" />
         <div className="section">
             <div className="container">
-                <h1 className="section-title">SERVICE: {data.title}</h1>
 
                 <div className="content-grid-responsive">
 
@@ -118,5 +120,6 @@ export default function VisaRunPage() {
                 />
             </div>
         </div>
+        </>
     );
 }

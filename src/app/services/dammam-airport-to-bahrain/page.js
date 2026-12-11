@@ -11,6 +11,7 @@ import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import RelatedGuide from '@/components/sections/RelatedGuide';
 import LeadForm from '@/components/LeadForm';
 import { WHATSAPP_URL } from '@/config/contact';
+import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
     title: serviceData['dammam-airport-to-bahrain'].metaTitle,
@@ -22,9 +23,10 @@ export default function DammamAirportToBahrainPage() {
     const data = serviceData['dammam-airport-to-bahrain'];
 
     return (
+        <>
+        <PageHero title="Dammam Airport to Bahrain Taxi – Private Airport Transfer" label="Service" />
         <div className="section">
             <div className="container">
-                <h1 className="section-title">Dammam Airport to Bahrain Taxi – Private Airport Transfer</h1>
 
                 <div className="content-grid-responsive">
 
@@ -120,5 +122,6 @@ export default function DammamAirportToBahrainPage() {
                 />
             </div>
         </div>
+        </>
     );
 }

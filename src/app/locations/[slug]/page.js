@@ -87,8 +87,9 @@ export default async function LocationPage({ params }) {
                 title={location.title}
                 subtitle={location.description}
                 label="SERVICE AREA"
-                ctaText="Book This Route"
-                ctaLink="/booking/"
+                ctaText="Get a Quote on WhatsApp"
+                ctaLink={`${WHATSAPP_URL}?text=${encodeURIComponent(`Hi, I'd like a quote for a taxi from ${location.sidebarStats?.origin || displayCity} to Bahrain.`)}`}
+                facts={location.sidebarStats}
             />
 
             {/* Trust Bar */}

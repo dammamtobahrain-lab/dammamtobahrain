@@ -1,3 +1,4 @@
+import PageHero from '@/components/ui/PageHero';
 import Link from 'next/link';
 import destinationData from '@/data/destinationData';
 import PageFAQ from '@/components/sections/PageFAQ';
@@ -21,14 +22,10 @@ export const metadata = {
 
 export default function AmwajPage() {
     return (
+        <>
+        <PageHero title={data.title} subtitle={data.description} label="Bahrain Destination" />
         <div className="section">
             <div className="container">
-
-                {/* Hero Section */}
-                <div className="destination-hero">
-                    <h1 className="section-title">{data.title}</h1>
-                    <p className="destination-description">{data.description}</p>
-                </div>
 
                 {/* Main 2-Column Layout */}
                 <div className="content-layout">
@@ -58,7 +55,7 @@ export default function AmwajPage() {
                     </div>
 
                     <div className="content-sidebar">
-                        <div style={{ border: '2px solid #000', padding: '2rem', background: '#f9f9f9', position: 'sticky', top: '20px' }}>
+                        <div style={{ border: '1px solid var(--color-border)', borderRadius: '16px', padding: '2rem', background: '#f9f9f9', position: 'sticky', top: '20px' }}>
                             <h3 style={{ borderBottom: '1px solid #000', paddingBottom: '10px', marginBottom: '1rem' }}>AREA INTEL</h3>
                             <ul style={{ listStyle: 'none', lineHeight: '2' }}>
                                 <li><strong>Zone:</strong> Muharraq Governorate</li>
@@ -94,5 +91,6 @@ export default function AmwajPage() {
 
             </div>
         </div>
+        </>
     );
 }

@@ -88,7 +88,7 @@ export default function BlogHub() {
 
                     </div>
 
-                    <div style={{ marginTop: '4rem', padding: '2rem', border: '2px solid #000', background: '#f9f9f9' }}>
+                    <div style={{ marginTop: '4rem', padding: '2rem', border: '1px solid var(--color-border)', borderRadius: '16px', background: '#f9f9f9' }}>
                         <h3 style={{ textTransform: 'uppercase', marginBottom: '1.5rem', fontFamily: 'Arial, sans-serif' }}>Related Services</h3>
                         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '1rem' }}>
                             <Link href="/locations/al-khobar/" style={{ textDecoration: 'underline' }}>Al Khobar to Bahrain</Link>

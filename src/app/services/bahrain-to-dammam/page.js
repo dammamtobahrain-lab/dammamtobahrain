@@ -11,6 +11,7 @@ import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import RelatedGuide from '@/components/sections/RelatedGuide';
 import LeadForm from '@/components/LeadForm';
 import { WHATSAPP_URL } from '@/config/contact';
+import PageHero from '@/components/ui/PageHero';
 
 const data = serviceData['bahrain-to-dammam'];
 
@@ -22,9 +23,10 @@ export const metadata = {
 
 export default function BahrainToDammamPage() {
     return (
+        <>
+        <PageHero title="Bahrain to Dammam Taxi – Private Cross-Border Transfer" label="Service" />
         <div className="section">
             <div className="container">
-                <h1 className="section-title">Bahrain to Dammam Taxi – Private Cross-Border Transfer</h1>
 
                 <div className="content-grid-responsive">
 
@@ -128,5 +130,6 @@ export default function BahrainToDammamPage() {
                 />
             </div>
         </div>
+        </>
     );
 }
