@@ -5,10 +5,11 @@ import LastUpdated from '@/components/sections/LastUpdated';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import PageFAQ from '@/components/sections/PageFAQ';
 import { WHATSAPP_URL } from '@/config/contact';
+import { CURRENT_YEAR } from '@/config/site';
 
 export const metadata = {
-    title: "Top Hotels in Bahrain 2026 | Driver-Recommended Stays for Saudi Visitors",
-    description: "Best hotels in Bahrain for Saudi families and weekend visitors. Our drivers have dropped off at thousands of hotels — here are the honest top picks by district: Seef, Juffair, Amwaj, Bahrain Bay.",
+    title: `Top Hotels in Bahrain ${CURRENT_YEAR} | Driver-Recommended Stays`,
+    description: "Best hotels in Bahrain for Saudi families and weekend visitors, picked by our drivers district by district: Seef, Juffair, Amwaj and Bahrain Bay.",
     alternates: { canonical: '/blog/top-hotels-bahrain/' },
 };
 

@@ -8,8 +8,8 @@ import { Car, Plane, Crown, Users, Building2, RefreshCw, FileCheck } from 'lucid
 import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
-    title: "Saudi to Bahrain Taxi Services | Private Transfers & Chauffeur",
-    description: "Book a private taxi from Saudi Arabia to Bahrain. Dammam, Khobar, Jubail, Riyadh and airport transfers with fixed quotes, private vehicles and door-to-door service.",
+    title: 'Saudi to Bahrain Taxi Services | Private Transfers',
+    description: "Private taxi from Saudi Arabia to Bahrain. Dammam, Khobar, Jubail, Riyadh and airport transfers with fixed quotes and door-to-door service.",
     alternates: { canonical: '/services/' },
 };
 

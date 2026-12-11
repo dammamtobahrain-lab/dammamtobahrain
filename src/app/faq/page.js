@@ -6,8 +6,8 @@ import Link from 'next/link';
 import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
-    title: "Frequently Asked Questions | Dammam to Bahrain Taxi 2026",
-    description: "Get answers to common questions about our taxi service between Saudi Arabia and Bahrain. Visa requirements, pricing, border crossing procedures, payment methods, and more.",
+    title: 'Dammam to Bahrain Taxi FAQ | Prices, Visa & Causeway',
+    description: "Answers to common questions about our Saudi Arabia to Bahrain taxi service: visa requirements, pricing, border crossing and payment methods.",
 };
 
 const allFaqs = [

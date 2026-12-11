@@ -5,10 +5,11 @@ import LastUpdated from '@/components/sections/LastUpdated';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import PageFAQ from '@/components/sections/PageFAQ';
 import { WHATSAPP_URL } from '@/config/contact';
+import { CURRENT_YEAR } from '@/config/site';
 
 export const metadata = {
-    title: "Saudi to Bahrain Visa Requirements 2026 | Iqama, E-Visa & GCC Rules | Dammam to Bahrain Taxi",
-    description: "Can you enter Bahrain with a Saudi Iqama? Complete 2026 guide to visa on arrival eligibility, profession restrictions, e-visa process, and exit/re-entry requirements.",
+    title: `Saudi to Bahrain Visa Requirements ${CURRENT_YEAR} | Iqama & E-Visa`,
+    description: "Can you enter Bahrain with a Saudi Iqama? Visa on arrival eligibility, profession restrictions, the e-visa process and exit/re-entry rules.",
     alternates: { canonical: '/blog/visa-requirements/' },
 };
 

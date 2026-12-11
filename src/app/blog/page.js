@@ -4,8 +4,8 @@ import LastUpdated from '@/components/sections/LastUpdated';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 
 export const metadata = {
-    title: "Bahrain Travel Blog | Causeway Tips, Visa Rules & Traffic Updates | Dammam to Bahrain Taxi",
-    description: "Expert advice on crossing the King Fahd Causeway. Traffic patterns, 2026 visa requirements for Iqama holders, best Bahrain hotels, and insider tips from our drivers.",
+    title: 'Bahrain Travel Blog | Causeway, Visa & Traffic Tips',
+    description: "Expert advice on crossing the King Fahd Causeway: traffic patterns, visa rules for Iqama holders, the best Bahrain hotels and tips from our drivers.",
 };
 
 export default function BlogHub() {

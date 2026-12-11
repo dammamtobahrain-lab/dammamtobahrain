@@ -3,8 +3,8 @@ import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
-    title: 'Meet Our Drivers | Professional Chauffeurs Saudi Arabia to Bahrain',
-    description: 'Meet the professional drivers behind Dammam to Bahrain Taxi. Verified, experienced, multilingual chauffeurs with 500+ trips each. Serving the causeway since 2018.',
+    title: 'Meet Our Drivers | Professional Saudi-Bahrain Chauffeurs',
+    description: 'Meet the professional drivers behind Dammam to Bahrain Taxi. Verified, experienced, multilingual chauffeurs with 500+ trips each.',
     alternates: { canonical: '/drivers/' },
 };
 

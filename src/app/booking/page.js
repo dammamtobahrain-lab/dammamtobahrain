@@ -5,8 +5,8 @@ import PageHero from '@/components/ui/PageHero';
 import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
-    title: "Book Your Ride | Saudi Arabia to Bahrain Taxi | Instant Confirmation",
-    description: "Book a private taxi from Dammam, Al Khobar, Jubail, or Riyadh to Bahrain. Instant confirmation, no hidden fees, free cancellation up to 24 hours. Choose from Camry, Lexus ES, GMC Yukon, or Hyundai Staria.",
+    title: 'Book Your Ride | Saudi Arabia to Bahrain Taxi',
+    description: "Book a private taxi from Dammam, Al Khobar, Jubail, or Riyadh to Bahrain. Instant confirmation, no hidden fees, free cancellation up to 24 hours.",
 };
 
 export default function BookingPage() {

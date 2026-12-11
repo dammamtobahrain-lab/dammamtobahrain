@@ -5,10 +5,11 @@ import LastUpdated from '@/components/sections/LastUpdated';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import ComparisonTable from '@/components/sections/ComparisonTable';
 import PageFAQ from '@/components/sections/PageFAQ';
+import { CURRENT_YEAR } from '@/config/site';
 
 export const metadata = {
-    title: "Dammam to Bahrain Transport Guide 2026: Bus vs. Taxi vs. Uber vs. Train",
-    description: "The honest 2026 comparison of all ways to get from Dammam to Bahrain. SAPTCO bus, Uber/Careem, Blacklane, driving yourself, or private limo. Prices, hidden costs, and speed.",
+    title: `Dammam to Bahrain ${CURRENT_YEAR}: Bus vs Taxi vs Uber vs Train`,
+    description: "The honest 2026 comparison of all ways to get from Dammam to Bahrain. SAPTCO bus, Uber/Careem, Blacklane, driving yourself, or private limo.",
     keywords: ["saptco dammam to bahrain", "uber saudi to bahrain", "careem dammam to bahrain", "blacklane bahrain price", "dammam to bahrain train", "taxi vs bus bahrain"],
 };
 

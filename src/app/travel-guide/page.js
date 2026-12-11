@@ -7,8 +7,8 @@ import PageFAQ from '@/components/sections/PageFAQ';
 import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
-    title: "Comprehensive Travel Guide: Saudi Arabia to Bahrain via King Fahd Causeway | Dammam to Bahrain Taxi",
-    description: "The ultimate 2026 guide to crossing the King Fahd Causeway. Visa rules for Iqama holders, customs regulations, best times to travel, toll fees, and cultural etiquette. Updated February 2026.",
+    title: 'Saudi to Bahrain Travel Guide: King Fahd Causeway Tips',
+    description: "Guide to crossing the King Fahd Causeway: visa rules for Iqama holders, customs regulations, best times to travel, toll fees and etiquette.",
 };
 
 const faqs = [

@@ -7,8 +7,8 @@ import PageFAQ from '@/components/sections/PageFAQ';
 import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
-    title: "Riyadh to Bahrain Airport Transfer | Direct Chauffeur Service | Dammam to Bahrain Taxi",
-    description: "Direct executive car service from Riyadh to Bahrain Airport (BAH). Skip connecting flights. 4.5-hour door-to-terminal service in Lexus ES or GMC Yukon XL. Unlimited luggage.",
+    title: 'Riyadh to Bahrain Airport Transfer | Private Chauffeur',
+    description: "Direct executive car service from Riyadh to Bahrain Airport (BAH). Skip connecting flights. 4.5-hour door-to-terminal service in Lexus ES or GMC Yukon XL.",
 };
 
 const routeFaqs = [
@@ -32,7 +32,6 @@ export default function RiyadhAirportRoutePage() {
             <SchemaMarkup type="home" data={{
                 breadcrumbs: [
                     { name: 'Home', href: '/' },
-                    { name: 'Routes', href: '/routes/' },
                     { name: 'Riyadh to Bahrain Airport', href: '/routes/riyadh-to-bahrain-airport/' },
                 ],
                 faqs: routeFaqs,

@@ -2,8 +2,8 @@ import Link from 'next/link';
 import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
-    title: 'Customer Reviews 2026 | Dammam to Bahrain Taxi — 500+ Verified Trips',
-    description: 'Real reviews from passengers who traveled with Dammam to Bahrain Taxi. 500+ completed transfers, 4.9/5 average rating. Read what expats, families, and executives say about our service.',
+    title: 'Customer Reviews | Dammam to Bahrain Taxi',
+    description: 'Real reviews from passengers who traveled with Dammam to Bahrain Taxi. 500+ completed transfers, 4.9/5 average rating.',
     alternates: { canonical: '/reviews/' },
 };
 

@@ -5,8 +5,8 @@ import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import LastUpdated from '@/components/sections/LastUpdated';
 
 export const metadata = {
-    title: "All Service Locations | 47+ Pickup Points | Dammam to Bahrain Taxi",
-    description: "Complete list of 47+ pickup locations across Saudi Arabia. Al Khobar, Dammam, Jubail, Riyadh, Dhahran, Qatif, Hofuf, and remote oil field locations. All routes to Bahrain.",
+    title: 'All Service Locations | 47+ Pickup Points',
+    description: "Complete list of 47+ pickup locations across Saudi Arabia. Al Khobar, Dammam, Jubail, Riyadh, Dhahran, Qatif, Hofuf, and remote oil field locations.",
 };
 
 export default function LocationsIndex() {

@@ -2,10 +2,11 @@ import Link from 'next/link';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import LastUpdated from '@/components/sections/LastUpdated';
 import { WHATSAPP_URL } from '@/config/contact';
+import { CURRENT_YEAR } from '@/config/site';
 
 export const metadata = {
-    title: 'Expat Guide: Living in Eastern Province & Traveling to Bahrain 2026',
-    description: 'Complete expat guide for Saudi Aramco, SABIC, and international company employees living in the Eastern Province. How to travel to Bahrain, visa info, weekend tips.',
+    title: `Expat Guide ${CURRENT_YEAR}: Eastern Province & Travel to Bahrain`,
+    description: 'Complete expat guide for Saudi Aramco, SABIC, and international company employees living in the Eastern Province.',
     alternates: { canonical: '/blog/expat-guide-bahrain/' },
 };
 

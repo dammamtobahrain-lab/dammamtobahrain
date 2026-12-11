@@ -2,7 +2,7 @@ export default function sitemap() {
     const baseUrl = 'https://dammamtobahrain.com';
     const now = new Date();
 
-    return [
+    const entries = [
         { url: baseUrl, lastModified: now, changeFrequency: 'daily', priority: 1.0 },
         { url: `${baseUrl}/booking`, lastModified: now, changeFrequency: 'daily', priority: 1.0 },
         { url: `${baseUrl}/fare-calculator`, lastModified: now, changeFrequency: 'weekly', priority: 1.0 },
@@ -119,4 +119,8 @@ export default function sitemap() {
         { url: `${baseUrl}/privacy-policy`, lastModified: now, changeFrequency: 'monthly', priority: 0.4 },
         { url: `${baseUrl}/terms-conditions`, lastModified: now, changeFrequency: 'monthly', priority: 0.4 },
     ];
+
+    // next.config.mjs sets trailingSlash: true, so every URL must end in '/'
+    // or Google gets a redirect for each sitemap entry.
+    return entries.map(e => ({ ...e, url: e.url.endsWith('/') ? e.url : `${e.url}/` }));
 }

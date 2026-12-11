@@ -22,7 +22,7 @@ export const metadata = {
   metadataBase: new URL('https://dammamtobahrain.com'),
   title: {
     default: "Dammam to Bahrain Taxi | Luxury Transport & Airport Transfers",
-    template: "%s | Dammam into Bahrain Taxi"
+    template: "%s"
   },
   description: "Reliable executive taxi service connecting Saudi Arabia (Dammam, Khobar, Jubail) and Bahrain. 24/7 airport transfers, business travel, and family transport.",
   keywords: ["taxi dammam to bahrain", "khobar to bahrain taxi", "bahrain airport transfer", "saudi bahrain causeway taxi", "vip taxi saudi arabia", "jubail to bahrain"],

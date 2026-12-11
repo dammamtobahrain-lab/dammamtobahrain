@@ -2,8 +2,8 @@ import Link from 'next/link';
 import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
-    title: 'Bahrain Destinations | Where We Drop You Off | Dammam to Bahrain Taxi',
-    description: 'Taxi to any destination in Bahrain — Bahrain International Airport (BAH), Manama City Centre Mall, Juffair entertainment district, and Amwaj Islands. Fixed prices, door-to-door from Saudi Arabia.',
+    title: 'Bahrain Destinations | Where We Drop You Off',
+    description: 'Taxi to any destination in Bahrain — Bahrain International Airport (BAH), Manama City Centre Mall, Juffair entertainment district, and Amwaj Islands.',
     alternates: { canonical: '/destinations/' },
 };
 

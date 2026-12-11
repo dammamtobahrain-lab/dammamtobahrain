@@ -3,7 +3,7 @@ import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
     title: 'Get a Quote | Dammam to Bahrain Taxi Price',
-    description: 'Get a personalised quote for your Saudi Arabia to Bahrain transfer. Al Khobar, Dammam, Jubail, Riyadh and 40+ cities. No hidden fees, causeway toll included. Contact us on WhatsApp for an instant price.',
+    description: 'Get a personalised quote for your Saudi Arabia to Bahrain transfer. Al Khobar, Dammam, Jubail, Riyadh and 40+ cities. No hidden fees, causeway toll included.',
     alternates: { canonical: '/fare-calculator/' },
 };
 

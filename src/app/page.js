@@ -18,7 +18,7 @@ import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
   title: "Saudi Arabia to Bahrain Taxi | Dammam, Khobar & Dhahran Transfers",
-  description: "Private cross-border taxi from Dammam, Al Khobar or Dhahran to Bahrain via King Fahd Causeway. Compare routes, check prices, and book on WhatsApp — door-to-door, fixed fares, 24/7.",
+  description: "Private taxi from Dammam, Al Khobar or Dhahran to Bahrain via King Fahd Causeway. Door-to-door, fixed fares, 24/7. Book on WhatsApp.",
   keywords: ["saudi arabia to bahrain taxi", "dammam to bahrain taxi", "khobar to bahrain taxi", "bahrain to dammam taxi", "dammam taxi bahrain bridge", "dammam airport to bahrain taxi", "saudi bahrain causeway taxi"],
   alternates: { canonical: '/' },
 };

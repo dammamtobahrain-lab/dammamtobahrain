@@ -6,7 +6,7 @@
 const locationData = {
     'al-khobar': {
         title: 'AL KHOBAR TO BAHRAIN TAXI',
-        metaTitle: 'Al Khobar to Bahrain Taxi | #1 Causeway Transfer Service 2026',
+        metaTitle: 'Al Khobar to Bahrain Taxi | #1 Causeway Transfer Service',
         metaDescription: 'Book a premium taxi from Al Khobar to Bahrain. Door-to-door private transfers via King Fahd Causeway. 24/7 service, fixed rates. Trusted by 500+ executives.',
         description: 'The preferred choice for residents and business travelers. Our Al Khobar to Bahrain taxi service offers doorstep pickup from all major districts including Rakkah, Al Ulaya, Corniche, and Dhahran.',
         longText: `<p>The journey from Al Khobar to Bahrain is one of the most frequent cross-border commutes in the Gulf region. Situated just minutes away from the King Fahd Causeway, Al Khobar serves as the primary gateway to the island nation of Bahrain. Whether you are traveling for a weekend getaway, a business meeting in Manama's financial district, or catching a flight from Bahrain International Airport (BAH), our taxi service provides the most convenient solution.</p>
@@ -177,7 +177,7 @@ const locationData = {
     'riyadh': {
         title: 'RIYADH TO BAHRAIN TAXI',
         metaTitle: 'Riyadh to Bahrain Taxi | Long-Distance Luxury Transfer',
-        metaDescription: 'Premium taxi from Riyadh to Bahrain. 400km luxury ride as an alternative to flying. Rest stops included. Flat rates available from 1,contact us for exact pricing.',
+        metaDescription: 'Premium taxi from Riyadh to Bahrain. 400km luxury ride as an alternative to flying. Rest stops included.',
         description: 'Travel from the capital to Bahrain in complete comfort. Our long-distance fleet ensures a relaxing 4-hour journey across the Kingdom\'s highways.',
         longText: `<p>The drive from Riyadh to Bahrain is a significant journey, spanning approximately 400 kilometers through the desert landscape of Saudi Arabia's Eastern Province. For those who prefer not to fly or cannot find a suitable flight, our luxury taxi service offers a viable and comfortable alternative.</p>
 <h3>The Alternative to Flying</h3>
@@ -496,7 +496,7 @@ const locationData = {
 
     'ras-tanura': {
         title: 'RAS TANURA TO BAHRAIN TAXI',
-        metaTitle: 'Ras Tanura to Bahrain Taxi | Refinery & Beach Community Transfers',
+        metaTitle: 'Ras Tanura to Bahrain Taxi | Refinery Community Transfers',
         metaDescription: 'Taxi from Ras Tanura to Bahrain. Serving Aramco refinery workers and residential community. Reliable transfers.',
         description: 'Reliable transport from Saudi Aramco\'s coastal refinery town to Bahrain. Serving Ras Tanura residential community and contractor camps.',
         longText: `<p>Ras Tanura is a small but significant coastal city in the Eastern Province, best known for housing Saudi Aramco's largest oil refinery and export terminal. The tight-knit community of Aramco employees, their families, and contractors frequently needs reliable transport to Bahrain for recreation, dining, and international flights.</p>
@@ -588,7 +588,7 @@ const locationData = {
 
     'dammam-airport': {
         title: 'DAMMAM AIRPORT (DMM) SERVICE AREA',
-        metaTitle: 'Dammam Airport Taxi (DMM) | Bahrain & Eastern Province Transfers',
+        metaTitle: 'Dammam Airport Taxi (DMM) | Bahrain & Eastern Province',
         metaDescription: 'Dammam Airport (DMM) taxi and private transfer service for Bahrain, Dammam, Al Khobar and Dhahran. Learn about airport pickup, luggage and routes.',
         description: "Private airport transfers to Bahrain and destinations across Saudi Arabia's Eastern Province.",
         longText: `<p>King Fahd International Airport (IATA: DMM) is the main international airport serving Dammam and the Eastern Province of Saudi Arabia. Many international travelers fly into DMM and take a ground transfer to Bahrain, often saving on airfare compared to a direct flight to BAH.</p>
@@ -747,7 +747,7 @@ const locationData = {
 
     'najan': {
         title: 'NAJAN TO BAHRAIN TAXI',
-        metaTitle: 'Najan to Bahrain Taxi | Eastern Province Oil Community Transfer',
+        metaTitle: 'Najan to Bahrain Taxi | Oil Community Transfer',
         metaDescription: 'Taxi from Najan to Bahrain. Serving Aramco Najan field operations and nearby communities.',
         description: 'Transport from the Najan Aramco operations area to Bahrain for workers and families.',
         longText: `<p>Najan is a Saudi Aramco operations area in the Eastern Province, situated south of Abqaiq near the Ghawar field infrastructure. While small and remote, it is a real community of engineers, operators, and support staff who need reliable transport to Bahrain for their time off. Our taxi service serves Najan with advance-booking pickups that rival the reliability of city-center service.</p>
@@ -1163,7 +1163,7 @@ const locationData = {
     'gazal': {
         title: 'GAZAL TO BAHRAIN TAXI',
         metaTitle: 'Gazal to Bahrain Taxi | Eastern Province Transfer',
-        metaDescription: 'Taxi from Gazal to Bahrain. Remote community transfer service.',
+        metaDescription: 'Private taxi from Gazal to Bahrain via King Fahd Causeway. Door-to-door transfer for remote Eastern Province communities, with a fixed quote on WhatsApp.',
         description: 'Transport from the Gazal area to Bahrain.',
         longText: `<p>Gazal is a small but well-connected community in Saudi Arabia's Eastern Province, situated in the Abqaiq–Dhahran corridor. Residents and workers here regularly travel to Bahrain for weekend leisure, shopping, and business — and our private taxi service provides the most comfortable, direct option for that journey.</p>
 <h3>Why a Private Taxi from Gazal?</h3>
@@ -1318,7 +1318,7 @@ const locationData = {
 
     'al-kharj': {
         title: 'AL KHARJ TO BAHRAIN TAXI',
-        metaTitle: 'Al Kharj to Bahrain Taxi | Central Region Long-Distance Transfer',
+        metaTitle: 'Al Kharj to Bahrain Taxi | Long-Distance Transfer',
         metaDescription: 'Taxi from Al Kharj to Bahrain. Military base transfers and city service via Riyadh-Dammam highway.',
         description: 'Long-distance transport from Al Kharj (south of Riyadh) to Bahrain. Serving the military and agricultural community.',
         longText: `<p>Al Kharj is a significant city south of Riyadh, known for its military air base (Prince Sultan Air Base) and agricultural industry. The 450+ km journey to Bahrain follows the highway through Riyadh and eastward to the causeway.</p>`,
@@ -1364,7 +1364,7 @@ const locationData = {
 
     'yanbu': {
         title: 'YANBU TO BAHRAIN TAXI',
-        metaTitle: 'Yanbu to Bahrain Taxi | Western Province Long-Distance Transfer',
+        metaTitle: 'Yanbu to Bahrain Taxi | Long-Distance Transfer',
         metaDescription: 'Long-distance taxi from Yanbu to Bahrain. Cross-kingdom premium transfer service.',
         description: 'Cross-kingdom transfer from Yanbu Industrial City on the Red Sea to Bahrain.',
         longText: `<p>Yanbu is a major industrial city on Saudi Arabia's Red Sea coast, home to petrochemical plants and a Royal Commission industrial zone similar to Jubail. Workers needing to reach Bahrain face a long cross-kingdom journey that our premium service handles with care.</p>`,
@@ -1479,7 +1479,7 @@ const locationData = {
 
     'hofuf-airport': {
         title: 'HOFUF AIRPORT TO BAHRAIN',
-        metaTitle: 'Hofuf Airport (HOF) to Bahrain Taxi | Al-Ahsa Airport Transfer',
+        metaTitle: 'Hofuf Airport (HOF) to Bahrain Taxi | Al-Ahsa Transfer',
         metaDescription: 'Taxi from Hofuf Airport (HOF) to Bahrain. Connecting Al-Ahsa domestic flights with Bahrain international travel..',
         description: 'Transfer from Al-Ahsa Domestic Airport (HOF) to Bahrain for connecting international flights or leisure trips.',
         longText: `<p>Al-Ahsa Domestic Airport (IATA: HOF), located near Hofuf, serves limited domestic routes within Saudi Arabia. For international travelers based in the Al-Ahsa region, connecting through Bahrain International Airport (BAH) is often the most convenient option. Our transfer service bridges this gap.</p>

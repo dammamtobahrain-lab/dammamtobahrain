@@ -4,10 +4,11 @@ import TrustBar from '@/components/sections/TrustBar';
 import LastUpdated from '@/components/sections/LastUpdated';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import { WHATSAPP_URL } from '@/config/contact';
+import { CURRENT_YEAR } from '@/config/site';
 
 export const metadata = {
-    title: "Dammam to Bahrain Taxi | Your Guide to Getting a Quote (2026)",
-    description: "How to get a fixed price for your taxi from Dammam, Khobar, Jubail, or Riyadh to Bahrain. Understand what's included, how the causeway toll works, and how to book.",
+    title: `Dammam to Bahrain Taxi Price Guide ${CURRENT_YEAR} | Get a Quote`,
+    description: "How to get a fixed taxi price from Dammam, Khobar, Jubail or Riyadh to Bahrain: what's included, how the causeway toll works and how to book.",
 };
 
 const routes = [

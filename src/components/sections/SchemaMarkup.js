@@ -32,12 +32,6 @@ export default function SchemaMarkup({ type, data }) {
                 opens: '00:00',
                 closes: '23:59',
             },
-            aggregateRating: {
-                '@type': 'AggregateRating',
-                ratingValue: '4.95',
-                reviewCount: '520',
-                bestRating: '5',
-            },
             areaServed: [
                 { '@type': 'City', name: 'Dammam' },
                 { '@type': 'City', name: 'Al Khobar' },
@@ -49,7 +43,7 @@ export default function SchemaMarkup({ type, data }) {
             provider: {
                 '@type': 'Organization',
                 name: 'Dammam to Bahrain Taxi',
-                logo: 'https://dammamtobahrain.com/logo.png'
+                logo: 'https://dammamtobahrain.com/logo.svg'
             }
         });
 

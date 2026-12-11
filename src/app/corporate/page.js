@@ -7,8 +7,8 @@ import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
-    title: "Corporate Taxi Accounts | Business Transport Saudi-Bahrain 2026",
-    description: "Corporate transport solutions for companies in KSA and Bahrain. Monthly invoicing, priority causeway dispatch, executive chauffeur fleet. Serving Aramco, SABIC, and 50+ corporate clients.",
+    title: 'Corporate Taxi Accounts | Saudi-Bahrain Business Transport',
+    description: "Corporate transport solutions for companies in KSA and Bahrain. Monthly invoicing, priority causeway dispatch, executive chauffeur fleet.",
 };
 
 export default function CorporatePage() {

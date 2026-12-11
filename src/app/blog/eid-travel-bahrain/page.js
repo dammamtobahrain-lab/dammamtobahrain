@@ -4,8 +4,8 @@ import LastUpdated from '@/components/sections/LastUpdated';
 import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
-    title: 'Eid Travel to Bahrain from Saudi Arabia 2026 | Complete Guide',
-    description: 'Planning Eid travel from Saudi Arabia to Bahrain? Causeway wait times, best crossing hours, what to expect at the border, and how to book your taxi. Updated for Eid 2026.',
+    title: 'Eid Travel to Bahrain from Saudi Arabia | Complete Guide',
+    description: 'Planning Eid travel from Saudi Arabia to Bahrain? Causeway wait times, best crossing hours, what to expect at the border, and how to book your taxi.',
     alternates: { canonical: '/blog/eid-travel-bahrain/' },
 };
 

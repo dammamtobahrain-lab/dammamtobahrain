@@ -4,9 +4,10 @@ import TrustBar from '@/components/sections/TrustBar';
 import LastUpdated from '@/components/sections/LastUpdated';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import { WHATSAPP_URL } from '@/config/contact';
+import { CURRENT_YEAR } from '@/config/site';
 
 export const metadata = {
-    title: "Dammam to Bahrain Taxi Service | Ultimate Premier Guide 2026",
+    title: `Dammam to Bahrain Taxi Guide ${CURRENT_YEAR} | Prices & Booking`,
     description: "Your complete guide to premium chauffeur services from Dammam and Khobar to Bahrain. Discover reliable private car options via the King Fahd Causeway.",
     keywords: ["dammam to bahrain taxi", "khobar chauffeur service", "bahrain airport transfer", "king fahd causeway taxi", "private car dammam to manama"],
 };

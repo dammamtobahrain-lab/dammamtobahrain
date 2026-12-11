@@ -7,8 +7,8 @@ const serviceData = {
     'visa-run': {
         slug: 'visa-run',
         title: 'SAUDI VISA RUN TO BAHRAIN',
-        metaTitle: 'Saudi Visa Run to Bahrain | Same-Day Turnaround Service | 2026',
-        metaDescription: 'Complete Saudi visa run to Bahrain via King Fahd Causeway. Same-day turnaround trip from Khobar available on request. Immigration assistance, border expertise, and guaranteed re-entry.',
+        metaTitle: 'Saudi Visa Run to Bahrain | Same-Day Turnaround Service',
+        metaDescription: 'Complete Saudi visa run to Bahrain via King Fahd Causeway. Same-day turnaround trip from Khobar available on request.',
         description: 'The fastest and most reliable visa run service from Saudi Arabia to Bahrain. We handle the entire turnaround trip — drive you across the King Fahd Causeway, wait while you complete Bahrain immigration, and bring you back to Saudi Arabia with a fresh entry stamp.',
         longText: `<h2>Saudi Visa Run to Bahrain: The Complete Service</h2>
 <p>A visa run — also known as a border run or exit-reentry trip — is a common requirement for expatriates living in Saudi Arabia. Whether you need to reset your tourist eVisa, activate a new work permit, or fulfill an exit-reentry requirement, crossing into Bahrain via the King Fahd Causeway is the quickest and most convenient option available from the Eastern Province.</p>
@@ -97,8 +97,8 @@ const serviceData = {
     'family-taxi': {
         slug: 'family-taxi',
         title: 'FAMILY TAXI TO BAHRAIN',
-        metaTitle: 'Family Taxi to Bahrain | Child Seats, Spacious SUVs | Safe & Comfortable',
-        metaDescription: 'Kid-friendly family taxi from Saudi Arabia to Bahrain. Spacious GMC Yukons with child seats, privacy tinting, and patient drivers. Door-to-door family transport via King Fahd Causeway.',
+        metaTitle: 'Family Taxi to Bahrain | Child Seats & Spacious SUVs',
+        metaDescription: 'Kid-friendly family taxi from Saudi Arabia to Bahrain. Spacious GMC Yukons with child seats, privacy tinting, and patient drivers.',
         description: 'A family-first transport service designed for parents traveling with children across the King Fahd Causeway. Spacious SUVs, available car seats, patient and professional drivers, and a stress-free border crossing experience for the whole family.',
         longText: `<h2>Family-Friendly Taxi Service: Saudi Arabia to Bahrain</h2>
 <p>Traveling with children across the King Fahd Causeway presents unique challenges. Long queues at immigration, limited restroom facilities on the causeway, and the general unpredictability of traveling with young ones can turn a simple border crossing into a stressful ordeal. Our family taxi service is specifically designed to eliminate these pain points.</p>
@@ -188,8 +188,8 @@ const serviceData = {
     'business-meetings': {
         slug: 'business-meetings',
         title: 'CORPORATE TRAVEL TO BAHRAIN',
-        metaTitle: 'Corporate Taxi to Bahrain | Executive Transfers & Business Travel 2026',
-        metaDescription: 'Executive corporate travel from Saudi Arabia to Bahrain. Professional chauffeurs, Lexus fleet, itemized receipts, and punctual service for business meetings in Manama\'s financial district.',
+        metaTitle: 'Corporate Taxi to Bahrain | Executive Business Transfers',
+        metaDescription: 'Executive travel from Saudi Arabia to Bahrain: professional chauffeurs, Lexus fleet, itemized receipts and on-time service for Manama business meetings.',
         description: 'A corporate-grade transport service engineered for business professionals. Punctual pickups, executive Lexus sedans, itemized receipts for expense reporting, and drivers who understand the rhythm of corporate travel between Saudi Arabia and Bahrain.',
         longText: `<h2>Executive Corporate Travel: Saudi Arabia to Bahrain</h2>
 <p>The Saudi-Bahrain corridor is one of the busiest business routes in the GCC. Thousands of professionals cross the King Fahd Causeway weekly for meetings at Bahrain Financial Harbour, conferences at the Bahrain World Trade Center, banking appointments in the Diplomatic Area, and corporate events across Manama. Our corporate travel service is built to match the standards these professionals expect.</p>
@@ -278,8 +278,8 @@ const serviceData = {
     'hotel-transfers': {
         slug: 'hotel-transfers',
         title: 'HOTEL TRANSFERS TO BAHRAIN',
-        metaTitle: 'Hotel Transfer to Bahrain | Door-to-Lobby Pickup & Dropoff Service',
-        metaDescription: 'Hotel transfer service from Saudi Arabia to Bahrain hotels. Direct lobby pickup and dropoff at Four Seasons, Ritz-Carlton, Gulf Hotel, and all Bahrain hotels. Luggage assistance included.',
+        metaTitle: 'Hotel Transfer to Bahrain | Door-to-Lobby Pickup',
+        metaDescription: 'Hotel transfer service from Saudi Arabia to Bahrain hotels. Direct lobby pickup and dropoff at Four Seasons, Ritz-Carlton, Gulf Hotel, and all Bahrain hotels.',
         description: 'Seamless hotel transfer service connecting Saudi Arabia to Bahrain\'s finest hotels. We pick you up from your Saudi hotel lobby and deliver you directly to your Bahrain hotel entrance — or vice versa. Full luggage assistance, flight coordination, and concierge-level service.',
         longText: `<h2>Hotel Transfer Service: Saudi Arabia to Bahrain Hotels</h2>
 <p>Whether you are checking into a beachfront resort in Bahrain for a leisure stay or transferring between business hotels for a conference, our hotel transfer service provides the seamless connection between your Saudi Arabia accommodation and your Bahrain hotel. No navigating unfamiliar roads, no haggling with unlicensed drivers at the border — just a professional, door-to-lobby experience.</p>
@@ -370,8 +370,8 @@ const serviceData = {
     'weekend-getaway': {
         slug: 'weekend-getaway',
         title: 'WEEKEND GETAWAY TO BAHRAIN',
-        metaTitle: 'Weekend Getaway to Bahrain | Leisure Transfers from Saudi Arabia 2026',
-        metaDescription: 'Plan your perfect weekend in Bahrain with our leisure transfer service. Comfortable rides from Dammam, Khobar, and Jubail to Bahrain\'s best restaurants, malls, beaches, and nightlife.',
+        metaTitle: 'Weekend Getaway to Bahrain | Leisure Transfers from Saudi',
+        metaDescription: 'Weekend transfers to Bahrain: comfortable rides from Dammam, Khobar and Jubail to Bahrain\'s best restaurants, malls, beaches and nightlife.',
         description: 'Your weekend in Bahrain starts the moment you step into our vehicle. We provide relaxed, comfortable transfers from Saudi Arabia to Bahrain\'s top leisure destinations — shopping malls, restaurants, beach resorts, and entertainment districts. Round-trip packages available.',
         longText: `<h2>Weekend Getaway Transfers: Saudi Arabia to Bahrain</h2>
 <p>Every Thursday evening, thousands of residents from the Eastern Province of Saudi Arabia cross the King Fahd Causeway for a weekend of leisure in Bahrain. The island kingdom offers a vibrant mix of dining, shopping, beach resorts, cultural attractions, and entertainment that makes it the premier weekend destination for residents of Dammam, Al Khobar, Dhahran, and Jubail. Our weekend getaway transfer service is designed to make that experience effortless from start to finish.</p>
@@ -461,7 +461,7 @@ const serviceData = {
     'airport-transfers': {
         slug: 'airport-transfers',
         title: 'AIRPORT TRANSFERS TO BAHRAIN',
-        metaTitle: 'Airport Transfer to Bahrain | DMM & BAH Pickup | Flight Tracking',
+        metaTitle: 'Airport Transfer to Bahrain | DMM & BAH Flight Tracking',
         metaDescription: 'Airport transfer between Dammam Airport (DMM) and Bahrain Airport (BAH). Real-time flight tracking, meet & greet service, and luxury vehicles..',
         description: 'Direct airport transfer service connecting King Fahd International Airport (DMM) and Bahrain International Airport (BAH) with any address in Saudi Arabia or Bahrain. Real-time flight monitoring, arrivals hall meet and greet, and full luggage handling.',
         longText: `<h2>Airport Transfer Service: DMM and BAH Connections</h2>
@@ -555,7 +555,7 @@ const serviceData = {
         slug: 'khobar-to-bahrain',
         title: 'KHOBAR TO BAHRAIN TAXI',
         metaTitle: 'Khobar to Bahrain Taxi | Premium Causeway Transfer Service',
-        metaDescription: 'Book a premium taxi from Khobar to Bahrain, or a return trip from Bahrain to Khobar. Door-to-door service, luxury fleet (Lexus/GMC), and experienced drivers. Fixed rates.',
+        metaDescription: 'Book a premium taxi from Khobar to Bahrain, or a return trip from Bahrain to Khobar. Door-to-door service, luxury fleet (Lexus/GMC), and experienced drivers.',
         description: 'The most convenient way to travel from Al Khobar to Bahrain. Private, door-to-door taxi service with professional drivers who navigate the King Fahd Causeway efficiently.',
         longText: `<h2>Premium Taxi Service: Al Khobar to Bahrain</h2>
 <p>For residents of Al Khobar and Dhahran, a trip to Bahrain is a regular occurrence — whether for weekend leisure, shopping, or business. Our dedicated Khobar to Bahrain taxi service transforms this routine journey into a premium experience. Forget about driving yourself, finding parking, or dealing with causeway insurance. We handle everything.</p>
@@ -647,7 +647,7 @@ const serviceData = {
         slug: 'dammam-airport-to-bahrain',
         title: 'DAMMAM AIRPORT (DMM) TO BAHRAIN',
         metaTitle: 'Dammam Airport to Bahrain Taxi – Price & Private Transfer',
-        metaDescription: 'Book a private taxi from Dammam Airport (DMM) to Bahrain. Door-to-door airport transfers, flight coordination, private vehicles and fixed quotes. Get your fare on WhatsApp.',
+        metaDescription: 'Book a private taxi from Dammam Airport (DMM) to Bahrain. Door-to-door airport transfers, flight coordination, private vehicles and fixed quotes.',
         description: "Book a private taxi from King Fahd International Airport (DMM) to Bahrain with door-to-door service. Provide your flight number when booking and we'll coordinate your pickup at the airport before driving you across the King Fahd Causeway to your Bahrain destination.",
         longText: `<h2>Dammam Airport to Bahrain Taxi Price</h2>
 <p>Fares depend on your destination in Bahrain, vehicle type, passenger count and luggage. Message us on WhatsApp with your flight and trip details for a fixed quote before pickup — the causeway toll is included. Fares are quoted per private vehicle, not per passenger. Want to compare vehicle and route prices first? Use our <a href="/fare-calculator/" style="color:var(--color-primary);font-weight:700;text-decoration:underline;">Taxi Fare Calculator →</a></p>
@@ -771,7 +771,7 @@ const serviceData = {
         slug: 'bahrain-to-dammam',
         title: 'BAHRAIN TO DAMMAM TAXI',
         metaTitle: 'Bahrain to Dammam Taxi – Price, Airport & Private Transfer',
-        metaDescription: 'Book a private Bahrain to Dammam taxi with door-to-door pickup from Manama, Juffair, Seef or Bahrain Airport. Fixed quotes, private vehicles and direct Dammam, Khobar or Dhahran drop-off.',
+        metaDescription: 'Book a private Bahrain to Dammam taxi with door-to-door pickup from Manama, Juffair, Seef or Bahrain Airport.',
         description: "Book a private Bahrain to Dammam taxi with door-to-door pickup anywhere in Bahrain and direct drop-off in Dammam, Al Khobar, Dhahran or Dammam Airport. Your driver handles the cross-border journey via King Fahd Causeway, in a vehicle matched to your group and luggage. Request a fixed quote before booking.",
         longText: `<h2>Bahrain to Dammam Taxi Service</h2>
 <p>Heading back to the Eastern Province from Bahrain? Our Bahrain to Dammam taxi service is built specifically for the return leg of the crossing — private, door-to-door, and priced before you travel.</p>
@@ -978,7 +978,7 @@ const serviceData = {
     'student-transport': {
         slug: 'student-transport',
         title: 'STUDENT TRANSPORT SERVICES',
-        metaTitle: 'Student Transport Dammam to Bahrain | Safe & Reliable | KFUPM & UoB',
+        metaTitle: 'Student Transport Dammam to Bahrain | KFUPM & UoB',
         metaDescription: 'Safe and reliable student transport between Dammam/Khobar and Bahrain universities. Special rates for students, group bookings, and weekend commute packages.',
         description: 'Reliable and safe transportation for university students commuting between Saudi Arabia and Bahrain. We serve KFUPM, Imam Abdulrahman Bin Faisal University, and University of Bahrain students with special semester rates and group packages.',
         longText: `<h2>Student Transport: Connecting Education Across Borders</h2>
@@ -1063,8 +1063,8 @@ const serviceData = {
     'pet-transport': {
         slug: 'pet-transport',
         title: 'PET TAXI SAUDI TO BAHRAIN',
-        metaTitle: 'Pet Transport Saudi to Bahrain | Vet-Approved Pet Taxi Service 2026',
-        metaDescription: 'Specialized pet transport service between Saudi Arabia and Bahrain. We handle ministry permits, vet certificates, and safe door-to-door transfer for cats and dogs.',
+        metaTitle: 'Pet Transport Saudi to Bahrain | Vet-Approved Pet Taxi',
+        metaDescription: 'Pet transport between Saudi Arabia and Bahrain. We handle ministry permits and vet certificates, with safe door-to-door transfer for cats and dogs.',
         description: 'The rigid regulations for moving pets across the King Fahd Causeway can be overwhelming. Our pet taxi service handles the logistics, ensuring your furry friends travel safely with all necessary Ministry of Agriculture permits.',
         longText: `<h2>Pet Transport Service: Crossing Borders with Furry Friends</h2>
 <p>Moving a pet between Saudi Arabia and Bahrain is ensuring they are comfortable and meets strict government regulations. Most regular taxis will refuse pets, and missing a single document can turn you back at the border. Our specialized Pet Taxi service is designed to navigate these complexities.</p>

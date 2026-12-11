@@ -7,8 +7,7 @@ const testimonials = [
         company: "Aramco Hub",
         text: "The most reliable cross-border service I've used. The VIP lane access saved me 90 minutes on a busy Thursday evening. The Lexus was spotless and the driver was extremely professional.",
         stars: 5,
-        date: "March 24, 2026",
-        image: "/executive_testimonial_1_1775232929785.png"
+        date: "March 24, 2026"
     },
     {
         name: "Sarah Jenkins",
@@ -16,8 +15,7 @@ const testimonials = [
         company: "Bahrain Financial Harbour",
         text: "Moving to Dammam meant weekly travel to Bahrain. This service has been a lifesaver. Fixed pricing means no surprises, and booking through WhatsApp is incredibly convenient.",
         stars: 5,
-        date: "April 1, 2026",
-        image: "/executive_testimonial_2_1775233060238.png"
+        date: "April 1, 2026"
     }
 ];
 
@@ -46,8 +44,8 @@ export default function Testimonials() {
                             </div>
                             
                             <div style={{ display: 'flex', gap: '1.25rem', marginBottom: '1.5rem', alignItems: 'center' }}>
-                                <div style={{ width: '70px', height: '70px', borderRadius: '50%', overflow: 'hidden', border: '2px solid var(--color-background-alt)', boxShadow: '0 8px 15px rgba(0,0,0,0.08)' }}>
-                                    <img src={t.image} alt={t.name} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                                <div aria-hidden="true" style={{ width: '70px', height: '70px', borderRadius: '50%', overflow: 'hidden', border: '2px solid var(--color-background-alt)', boxShadow: '0 8px 15px rgba(0,0,0,0.08)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, background: 'var(--color-primary)', color: '#fff', fontWeight: '800', fontSize: '1.4rem' }}>
+                                    {t.name.split(' ').map(w => w[0]).slice(0, 2).join('')}
                                 </div>
                                 <div>
                                     <h4 style={{ margin: 0, fontSize: '1rem', fontWeight: '700' }}>{t.name}</h4>

@@ -11,8 +11,8 @@ const destinationData = {
     'juffair': {
         slug: 'juffair',
         title: 'TAXI TO JUFFAIR BAHRAIN',
-        metaTitle: 'Taxi to Juffair Bahrain | NSA Bahrain & American Alley Transfers 2026',
-        metaDescription: 'Premium taxi service to Juffair, Bahrain. Direct transfers to NSA Bahrain (US Navy Base), American Alley, Marriott, Wyndham & nightlife district. Fixed rates, 24/7 availability.',
+        metaTitle: 'Taxi to Juffair Bahrain | NSA Bahrain & American Alley',
+        metaDescription: 'Premium taxi service to Juffair, Bahrain. Direct transfers to NSA Bahrain (US Navy Base), American Alley, Marriott, Wyndham & nightlife district.',
         description: 'Al Juffair is the heartbeat of expatriate life in Bahrain, home to the US Naval Support Activity (NSA Bahrain), the vibrant American Alley dining strip, and some of the island\'s finest hotels and nightlife venues. Our taxi service delivers you directly to any address in Juffair from Dammam, Al Khobar, Dhahran, or anywhere in Saudi Arabia\'s Eastern Province.',
         longText: `<h2>Premium Taxi Service to Juffair, Bahrain</h2>
 <p>Al Juffair stands as Bahrain's most internationally recognized neighborhood, attracting US military personnel, Western expatriates, business travelers, and weekend visitors from Saudi Arabia alike. Nestled along the northeastern coast of Manama, Juffair combines the energy of a cosmopolitan nightlife district with the convenience of world-class hotels and waterfront dining.</p>
@@ -127,7 +127,7 @@ const destinationData = {
     'bahrain-airport': {
         slug: 'bahrain-airport',
         title: 'TAXI TO BAHRAIN AIRPORT (BAH)',
-        metaTitle: 'Taxi to Bahrain Airport | BAH Airport Transfers from Saudi Arabia 2026',
+        metaTitle: 'Taxi to Bahrain Airport (BAH) | Transfers from Saudi Arabia',
         metaDescription: 'Book a premium taxi to Bahrain International Airport (BAH). Direct transfers from Dammam, Al Khobar & Dhahran. Flight tracking, meet & greet, fixed rates.',
         description: 'Bahrain International Airport (BAH) is the island kingdom\'s sole international gateway, serving millions of passengers annually with connections to Europe, Asia, Africa, and the Americas. Our airport transfer service provides stress-free, timed pickups and drop-offs coordinated with your flight schedule.',
         longText: `<h2>Reliable Taxi Transfers to Bahrain International Airport</h2>
@@ -248,8 +248,8 @@ const destinationData = {
     'city-centre-mall': {
         slug: 'city-centre-mall',
         title: 'TAXI TO CITY CENTRE MALL BAHRAIN',
-        metaTitle: 'Taxi to City Centre Bahrain | Mall & Bahrain Bay Shopping Transfers 2026',
-        metaDescription: 'Premium taxi to City Centre Bahrain mall from Saudi Arabia. Direct transfers to Bahrain\'s largest shopping destination near Bahrain Bay. Fixed rates, door-to-door service.',
+        metaTitle: 'Taxi to City Centre Bahrain | Mall & Bahrain Bay Transfers',
+        metaDescription: 'Premium taxi to City Centre Bahrain mall from Saudi Arabia. Direct transfers to Bahrain\'s largest shopping destination near Bahrain Bay.',
         description: 'City Centre Bahrain is the kingdom\'s flagship shopping and entertainment destination, featuring over 340 stores, a Cineco multiplex, Magic Planet family entertainment, and a Wahooo! waterpark. Connected to the prestigious Bahrain Bay development, it is the ultimate retail experience for visitors crossing from Saudi Arabia.',
         longText: `<h2>Direct Taxi Service to City Centre Bahrain</h2>
 <p>City Centre Bahrain, managed by Majid Al Futtaim, is the largest and most prestigious shopping mall in the Kingdom of Bahrain. Located in the Seef district along the northern coastline, this sprawling retail and entertainment complex attracts over 15 million visitors annually, with a significant portion crossing the King Fahd Causeway from Saudi Arabia for weekend shopping trips.</p>
@@ -365,8 +365,8 @@ const destinationData = {
     'amwaj-islands': {
         slug: 'amwaj-islands',
         title: 'TAXI TO AMWAJ ISLANDS BAHRAIN',
-        metaTitle: 'Taxi to Amwaj Islands Bahrain | Luxury Resort & Lagoon Transfers 2026',
-        metaDescription: 'Premium taxi to Amwaj Islands, Bahrain. Direct transfers to The Lagoon, Dragon Resort, ART Rotana & luxury residences. Fixed rates from Saudi Arabia, 24/7 service.',
+        metaTitle: 'Taxi to Amwaj Islands Bahrain | Resort & Lagoon Transfers',
+        metaDescription: 'Premium taxi to Amwaj Islands, Bahrain. Direct transfers to The Lagoon, Dragon Resort, ART Rotana & luxury residences.',
         description: 'Amwaj Islands is Bahrain\'s premier man-made archipelago, a stunning collection of six interconnected islands offering luxury living, resort experiences, private beaches, and waterfront dining. Located off the northeast coast of Muharraq, Amwaj is the ultimate weekend escape for residents of Saudi Arabia\'s Eastern Province.',
         longText: `<h2>Luxury Taxi Transfers to Amwaj Islands, Bahrain</h2>
 <p>Amwaj Islands represents the pinnacle of resort-style living in the Kingdom of Bahrain. This meticulously planned archipelago, spanning over 2.79 million square meters of reclaimed land, has transformed the waters northeast of Muharraq into an exclusive destination featuring residential towers, boutique hotels, pristine beaches, and a vibrant marina community.</p>

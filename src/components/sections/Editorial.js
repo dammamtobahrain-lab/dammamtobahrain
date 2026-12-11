@@ -39,8 +39,8 @@ export default function Editorial() {
                             boxShadow: '0 20px 40px rgba(0,0,0,0.1)'
                         }}>
                             <img 
-                                src="/causeway-view.jpg" 
-                                alt="Aerial view of King Fahd Causeway connecting Saudi Arabia and Bahrain" 
+                                src="/images/hero.png" 
+                                alt="Private taxi driving on the King Fahd Causeway between Saudi Arabia and Bahrain" 
                                 style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                                 loading="lazy"
                             />

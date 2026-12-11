@@ -4,8 +4,8 @@ import LastUpdated from '@/components/sections/LastUpdated';
 import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
-    title: 'Bahrain Grand Prix Travel Guide 2026 | Getting There from Saudi Arabia',
-    description: 'Traveling to the Bahrain F1 Grand Prix from Saudi Arabia? Complete guide: causeway crossing times, taxi from Dammam/Khobar, what to expect, and booking tips for race weekend.',
+    title: 'Bahrain Grand Prix Travel Guide | Getting There from Saudi',
+    description: 'Going to the Bahrain F1 Grand Prix from Saudi Arabia? Causeway crossing times, taxi from Dammam/Khobar and booking tips for race weekend.',
     alternates: { canonical: '/blog/bahrain-grand-prix-travel/' },
 };
 

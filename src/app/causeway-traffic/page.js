@@ -1,9 +1,10 @@
 import Link from 'next/link';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import { WHATSAPP_URL } from '@/config/contact';
+import { CURRENT_YEAR } from '@/config/site';
 
 export const metadata = {
-    title: 'Best Time to Cross King Fahd Causeway | Traffic Guide 2026',
+    title: `Best Time to Cross King Fahd Causeway | Traffic Guide ${CURRENT_YEAR}`,
     description: 'When is the best time to cross King Fahd Causeway? Hourly traffic patterns, weekly wait times, peak seasons, and insider tips. Updated 2026 data.',
     alternates: { canonical: '/causeway-traffic/' },
 };

@@ -6,10 +6,11 @@ import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import PageFAQ from '@/components/sections/PageFAQ';
 import Image from 'next/image';
 import { WHATSAPP_URL } from '@/config/contact';
+import { CURRENT_YEAR } from '@/config/site';
 
 export const metadata = {
-    title: "King Fahd Causeway Guide 2026 | Traffic, Fees, Requirements & Insurance",
-    description: "The complete 2026 guide to crossing the King Fahd Causeway. Real-time traffic tips, toll fees (25 SAR), insurance requirements, visa rules, and best times to travel from Saudi Arabia to Bahrain.",
+    title: `King Fahd Causeway Guide ${CURRENT_YEAR} | Traffic, Fees & Rules`,
+    description: "Complete guide to crossing the King Fahd Causeway: traffic tips, toll fees (25 SAR), insurance, visa rules and the best times to travel to Bahrain.",
     keywords: ["King Fahd Causeway traffic", "Saudi Bahrain Causeway fees", "Causeway insurance 2026", "Bahrain visa on arrival", "crossing King Fahd Causeway rules"],
     alternates: {
         canonical: 'https://dammamtobahrain.com/blog/causeway-traffic-guide',
