@@ -118,6 +118,9 @@ export default function LeadForm({ defaultPickup = '', defaultDestination = '', 
             if (res.ok && payload.success) {
                 setStatus('success');
                 track('quote_submit', `Lead Form — ${pathname}`);
+                if (typeof window.gtag === 'function') {
+                    window.gtag('event', 'generate_lead', { lead_method: 'quote_form', lead_page: pathname });
+                }
                 return;
             }
 

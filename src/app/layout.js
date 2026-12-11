@@ -94,6 +94,11 @@ export default function RootLayout({ children }) {
                   event_label: wa.textContent.trim().slice(0, 50) || 'WhatsApp Button',
                   page_location: page
                 });
+                // GA4 recommended lead event: mark "generate_lead" as a key event in GA4
+                gtag('event', 'generate_lead', {
+                  lead_method: 'whatsapp_click',
+                  lead_page: page
+                });
               }
 
               var tel = e.target.closest('a[href^="tel:"]');
