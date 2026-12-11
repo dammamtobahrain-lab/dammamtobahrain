@@ -78,9 +78,9 @@ export default function StudentTransportPage() {
 
                 <RelatedGuide />
 
-                <UrgencyBanner message={data.urgency.message} slots={data.urgency.slots} />
+                <UrgencyBanner message={data.urgency.message} />
 
-                <TrustBar clientsServed={data.socialProof.clientsServed} />
+                <TrustBar />
 
                 <LastUpdated date={data.lastUpdated} />
 

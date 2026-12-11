@@ -101,7 +101,7 @@ export default function BlogHub() {
                     </div>
                 </div>
             </div>
-            <TrustBar clientsServed="500+" />
+            <TrustBar />
             <LastUpdated date="February 19, 2026" />
         </>
     );

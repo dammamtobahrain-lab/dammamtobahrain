@@ -45,7 +45,7 @@ export default function BookingPage() {
                     </div>
                 </div>
             </section>
-            <TrustBar clientsServed="500+" />
+            <TrustBar />
         </>
     );
 }

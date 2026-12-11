@@ -4,7 +4,7 @@ import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
     title: 'Meet Our Drivers | Professional Saudi-Bahrain Chauffeurs',
-    description: 'Meet the professional drivers behind Dammam to Bahrain Taxi. Verified, experienced, multilingual chauffeurs with 500+ trips each.',
+    description: 'Meet the professional drivers behind Dammam to Bahrain Taxi. Experienced, multilingual chauffeurs who know the King Fahd Causeway.',
     alternates: { canonical: '/drivers/' },
 };
 

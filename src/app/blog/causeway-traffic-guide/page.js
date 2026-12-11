@@ -187,7 +187,7 @@ export default function CausewayGuidePage() {
                         <div>
                             <p style={{ fontWeight: 'bold', margin: 0 }}>Written by the Operations Team</p>
                             <p style={{ fontSize: '0.9rem', margin: 0, color: '#666' }}>
-                                Dammam to Bahrain Taxi | Specialized in cross-border logistics since 2018.
+                                Dammam to Bahrain Taxi | Specialized in Saudi-Bahrain causeway transfers.
                             </p>
                         </div>
                     </div>
@@ -201,7 +201,7 @@ export default function CausewayGuidePage() {
             />
 
             <PageFAQ faqs={guideFAQs} cityName="King Fahd Causeway" />
-            <TrustBar clientsServed="5,000+" />
+            <TrustBar />
             <LastUpdated date="February 20, 2026" />
         </>
     );

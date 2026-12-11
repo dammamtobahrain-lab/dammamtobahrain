@@ -7,7 +7,7 @@ const locationData = {
     'al-khobar': {
         title: 'AL KHOBAR TO BAHRAIN TAXI',
         metaTitle: 'Al Khobar to Bahrain Taxi | #1 Causeway Transfer Service',
-        metaDescription: 'Book a premium taxi from Al Khobar to Bahrain. Door-to-door private transfers via King Fahd Causeway. 24/7 service, fixed rates. Trusted by 500+ executives.',
+        metaDescription: 'Book a premium taxi from Al Khobar to Bahrain. Door-to-door private transfers via King Fahd Causeway. 24/7 service, fixed rates.',
         description: 'The preferred choice for residents and business travelers. Our Al Khobar to Bahrain taxi service offers doorstep pickup from all major districts including Rakkah, Al Ulaya, Corniche, and Dhahran.',
         longText: `<p>The journey from Al Khobar to Bahrain is one of the most frequent cross-border commutes in the Gulf region. Situated just minutes away from the King Fahd Causeway, Al Khobar serves as the primary gateway to the island nation of Bahrain. Whether you are traveling for a weekend getaway, a business meeting in Manama's financial district, or catching a flight from Bahrain International Airport (BAH), our taxi service provides the most convenient solution.</p>
 <h3>Why Choose a Private Taxi from Al Khobar?</h3>

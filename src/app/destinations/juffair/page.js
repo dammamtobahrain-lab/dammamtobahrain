@@ -81,14 +81,14 @@ export default function JuffairPage() {
                 </div>
 
                 {/* SEO Authority Sections */}
-                <TrustBar clientsServed={data.socialProof.clientsServed} cityName="Juffair" />
+                <TrustBar />
                 <LocalMarketData data={data.marketData} cityName="Juffair" />
                 <NearbyAreas areas={data.nearbyAreas} cityName="Juffair" />
                 <LocalGuide landmarks={data.landmarks} neighborhoods={data.neighborhoods} cityName="Juffair" />
                 <CityReviews reviews={data.reviews} cityName="Juffair" />
                 <ExpertInsight text={data.expertOpinion} cityName="Juffair" />
                 <PageFAQ faqs={data.faqs} cityName="Juffair" />
-                <UrgencyBanner message={data.urgency.message} slots={data.urgency.slots} cityName="Juffair" />
+                <UrgencyBanner message={data.urgency.message} cityName="Juffair" />
                 <LastUpdated date={data.lastUpdated} />
                 <SchemaMarkup type="location" data={{ coordinates: data.coordinates, faqs: data.faqs }} />
 

@@ -114,7 +114,7 @@ const destinationData = {
         lastUpdated: 'February 19, 2026',
         urgency: {
             slots: '3 slots',
-            message: 'Weekend Juffair transfers fill fast — book early for Thursday/Friday availability'
+            message: 'Weekends are busiest — book Juffair transfers early for Thursday/Friday'
         },
         socialProof: {
             clientsServed: '380+'
@@ -235,7 +235,7 @@ const destinationData = {
         lastUpdated: 'February 19, 2026',
         urgency: {
             slots: '5 slots',
-            message: 'Airport transfers book out quickly during peak travel season — reserve your slot now'
+            message: 'Peak travel season is busy — book your airport transfer early'
         },
         socialProof: {
             clientsServed: '520+'
@@ -468,7 +468,7 @@ const destinationData = {
         lastUpdated: 'February 19, 2026',
         urgency: {
             slots: '4 slots',
-            message: 'Amwaj weekend transfers are in high demand during resort season — secure your booking'
+            message: 'Resort-season weekends are busy — book Amwaj transfers early'
         },
         socialProof: {
             clientsServed: '180+'

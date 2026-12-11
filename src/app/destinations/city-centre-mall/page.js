@@ -81,14 +81,14 @@ export default function CityCentrePage() {
                 </div>
 
                 {/* SEO Authority Sections */}
-                <TrustBar clientsServed={data.socialProof.clientsServed} cityName="City Centre Bahrain" />
+                <TrustBar />
                 <LocalMarketData data={data.marketData} cityName="City Centre Bahrain" />
                 <NearbyAreas areas={data.nearbyAreas} cityName="City Centre Bahrain" />
                 <LocalGuide landmarks={data.landmarks} neighborhoods={data.neighborhoods} cityName="City Centre Bahrain" />
                 <CityReviews reviews={data.reviews} cityName="City Centre Bahrain" />
                 <ExpertInsight text={data.expertOpinion} cityName="City Centre Bahrain" />
                 <PageFAQ faqs={data.faqs} cityName="City Centre Bahrain" />
-                <UrgencyBanner message={data.urgency.message} slots={data.urgency.slots} cityName="City Centre Bahrain" />
+                <UrgencyBanner message={data.urgency.message} cityName="City Centre Bahrain" />
                 <LastUpdated date={data.lastUpdated} />
                 <SchemaMarkup type="location" data={{ coordinates: data.coordinates, faqs: data.faqs }} />
 

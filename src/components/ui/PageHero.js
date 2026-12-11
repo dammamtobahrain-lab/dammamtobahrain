@@ -53,18 +53,6 @@ export default function PageHero({
 
                             {/* Optional: Add Secondary Button if needed later */}
                         </div>
-
-                        {/* Social Proof - Consistent with Home */}
-                        <div className="animate-fade-up delay-300" style={{ marginTop: '2.5rem', display: 'flex', alignItems: 'center', gap: '1rem' }}>
-                            <div style={{ display: 'flex' }}>
-                                {[1, 2, 3, 4, 5].map((star) => (
-                                    <span key={star} style={{ color: '#FFD700', fontSize: '1.2rem' }}>★</span>
-                                ))}
-                            </div>
-                            <p style={{ margin: 0, fontSize: '0.9rem', color: 'var(--color-text-muted)', fontWeight: '600' }}>
-                                4.9/5 Customer Rating
-                            </p>
-                        </div>
                     </div>
 
                     {/* Right Image */}

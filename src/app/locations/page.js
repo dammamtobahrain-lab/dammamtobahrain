@@ -30,7 +30,7 @@ export default function LocationsIndex() {
                 </div>
             </div>
 
-            <TrustBar clientsServed="500+" />
+            <TrustBar />
 
             <div className="container">
                 <LastUpdated date="February 19, 2026" />

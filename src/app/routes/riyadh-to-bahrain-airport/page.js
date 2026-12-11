@@ -92,9 +92,6 @@ export default function RiyadhAirportRoutePage() {
                                         BOOK ON WHATSAPP
                                     </Link>
                                 </div>
-                                <p style={{ fontSize: '0.7rem', textAlign: 'center', marginTop: '0.75rem', color: 'var(--color-text-muted)' }}>
-                                    Trusted by 500+ passengers
-                                </p>
                             </div>
                         </div>
 
@@ -121,7 +118,7 @@ export default function RiyadhAirportRoutePage() {
             </div>
 
             {/* Trust Bar */}
-            <TrustBar clientsServed="500+" />
+            <TrustBar />
 
             {/* Last Updated */}
             <div className="container">

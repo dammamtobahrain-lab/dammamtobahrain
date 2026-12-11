@@ -1,5 +1,5 @@
-export default function UrgencyBanner({ message, slots, cityName }) {
-    if (!message && !slots) return null;
+// Booking tip. Never shows invented scarcity ("only N slots left").
+export default function UrgencyBanner({ message, cityName }) {
 
     return (
         <div className="urgency-banner">
@@ -7,7 +7,7 @@ export default function UrgencyBanner({ message, slots, cityName }) {
             <span>
                 {message || (
                     <>
-                        <strong>High demand</strong> for {cityName || 'this route'} — Only <strong>{slots || '3 slots'}</strong> remaining this weekend. Book now to secure your ride.
+                        <strong>Booking tip:</strong> Thursday to Saturday is the busiest time on the causeway{cityName ? ` for ${cityName} trips` : ''}. Book a few hours ahead for weekend travel.
                     </>
                 )}
             </span>

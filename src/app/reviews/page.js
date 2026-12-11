@@ -3,7 +3,7 @@ import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
     title: 'Customer Reviews | Dammam to Bahrain Taxi',
-    description: 'Real reviews from passengers who traveled with Dammam to Bahrain Taxi. 500+ completed transfers, 4.9/5 average rating.',
+    description: 'Real reviews from passengers who traveled with Dammam to Bahrain Taxi. Read what expats, families and business travelers say about their causeway crossing.',
     alternates: { canonical: '/reviews/' },
 };
 
@@ -155,22 +155,13 @@ export default function ReviewsPage() {
             {/* Hero */}
             <div style={{ background: '#0b2545', color: 'white', padding: '4rem 0 3rem' }}>
                 <div className="container" style={{ maxWidth: '900px' }}>
-                    <span style={{ color: 'var(--color-accent)', fontSize: '0.7rem', fontWeight: '800', letterSpacing: '2px', textTransform: 'uppercase' }}>VERIFIED REVIEWS</span>
+                    <span style={{ color: 'var(--color-accent)', fontSize: '0.7rem', fontWeight: '800', letterSpacing: '2px', textTransform: 'uppercase' }}>PASSENGER REVIEWS</span>
                     <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.8rem)', fontWeight: '800', margin: '0.5rem 0 1rem', color: 'white' }}>
                         What Our Passengers Say
                     </h1>
                     <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '1rem', maxWidth: '600px', lineHeight: 1.6, marginBottom: '2rem' }}>
                         Real reviews from real passengers. No fake five-stars — just honest feedback from the people who have trusted us with their causeway crossing.
                     </p>
-                    {/* Stats */}
-                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(130px, 1fr))', gap: '1rem' }}>
-                        {stats.map((s) => (
-                            <div key={s.label} style={{ background: 'rgba(255,255,255,0.08)', borderRadius: '12px', padding: '1.25rem', textAlign: 'center' }}>
-                                <div style={{ fontSize: '1.75rem', fontWeight: '900', color: 'var(--color-accent)' }}>{s.value}</div>
-                                <div style={{ fontSize: '0.75rem', color: 'rgba(255,255,255,0.6)', marginTop: '4px' }}>{s.label}</div>
-                            </div>
-                        ))}
-                    </div>
                 </div>
             </div>
 
@@ -237,7 +228,7 @@ export default function ReviewsPage() {
                                 { icon: '🔒', title: 'Fixed Prices', desc: 'No surge pricing. The fare you see is the fare you pay.' },
                                 { icon: '⏰', title: '24/7 Service', desc: 'Early morning airport runs to late-night returns — we operate around the clock.' },
                                 { icon: '🚗', title: 'Premium Fleet', desc: 'Lexus ES, GMC Yukon, Hyundai Staria. All under 3 years old.' },
-                                { icon: '🛂', title: 'Border Experts', desc: 'Thousands of causeway crossings. Our drivers know every immigration lane.' },
+                                { icon: '🛂', title: 'Border Experts', desc: 'Our drivers cross the causeway every week and know the immigration process.' },
                             ].map((item) => (
                                 <div key={item.title} style={{ padding: '1rem', background: '#f9f9f9', borderRadius: '10px' }}>
                                     <div style={{ fontSize: '1.5rem', marginBottom: '0.4rem' }}>{item.icon}</div>

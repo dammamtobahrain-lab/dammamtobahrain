@@ -92,7 +92,7 @@ export default async function LocationPage({ params }) {
             />
 
             {/* Trust Bar */}
-            <TrustBar clientsServed={location.socialProof?.clientsServed} cityName={displayCity} />
+            <TrustBar />
 
             {/* Main Content Section */}
             <div className="section">
@@ -131,7 +131,6 @@ export default async function LocationPage({ params }) {
                                 {/* Urgency Banner */}
                                 <UrgencyBanner
                                     cityName={displayCity}
-                                    slots={location.urgency?.slots}
                                     message={location.urgency?.message}
                                 />
 
@@ -175,9 +174,6 @@ export default async function LocationPage({ params }) {
                                         BOOK ON WHATSAPP
                                     </Link>
                                 </div>
-                                <p style={{ fontSize: '0.75rem', textAlign: 'center', marginTop: '0.75rem', color: 'var(--color-text-muted)' }}>
-                                    Trusted by {location.socialProof?.clientsServed || '50+'} passengers
-                                </p>
                             </div>
                         </div>
                     </div>

@@ -93,7 +93,7 @@ export default function CorporatePage() {
                 </div>
             </div>
 
-            <TrustBar clientsServed="50+ companies" />
+            <TrustBar />
 
             <LocationsGrid />
 

@@ -161,7 +161,7 @@ export default function Services() {
 
             <LocationsGrid />
 
-            <TrustBar clientsServed="10,000+" />
+            <TrustBar />
 
             <div className="section">
                 <div className="container">

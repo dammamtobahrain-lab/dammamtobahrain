@@ -123,7 +123,7 @@ export default function TravelGuide() {
                 </div>
             </div>
 
-            <TrustBar clientsServed="500+" />
+            <TrustBar />
         </>
     );
 }

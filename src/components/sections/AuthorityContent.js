@@ -128,7 +128,7 @@ export default function AuthorityContent() {
                             <div className="urgency-banner" style={{ marginTop: '2rem', fontSize: '0.85rem' }}>
                                 <span className="urgency-dot"></span>
                                 <div>
-                                    <strong>High Demand:</strong><br />Limited slots for upcoming Eid holidays.
+                                    <strong>Planning tip:</strong><br />Eid holidays are the busiest time to cross. Book early.
                                 </div>
                             </div>
                         </div>

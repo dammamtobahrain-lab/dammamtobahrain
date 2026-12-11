@@ -231,7 +231,7 @@ export default function VisaGuidePage() {
                 cityName="Saudi-Bahrain"
             />
             <PageFAQ faqs={faqs} cityName="Saudi-Bahrain" />
-            <TrustBar clientsServed="500+" />
+            <TrustBar />
             <LastUpdated date="February 19, 2026" />
         </>
     );

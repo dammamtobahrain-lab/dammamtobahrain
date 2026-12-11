@@ -244,7 +244,7 @@ export default function HotelGuidePage() {
                 cityName="Bahrain"
             />
             <PageFAQ faqs={faqs} cityName="Bahrain Hotels" />
-            <TrustBar clientsServed="500+" />
+            <TrustBar />
             <LastUpdated date="February 19, 2026" />
         </>
     );

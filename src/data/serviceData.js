@@ -87,7 +87,7 @@ const serviceData = {
         lastUpdated: 'February 19, 2026',
         urgency: {
             slots: '6 slots',
-            message: 'Visa run slots fill quickly on weekday mornings'
+            message: 'Weekday mornings are busiest for visa runs — book a day ahead'
         },
         socialProof: {
             clientsServed: '3,200+'
@@ -268,7 +268,7 @@ const serviceData = {
         lastUpdated: 'February 19, 2026',
         urgency: {
             slots: '5 slots',
-            message: 'Sunday and Monday morning slots book out 48 hours in advance'
+            message: 'Sunday and Monday mornings are busy — book 48 hours ahead'
         },
         socialProof: {
             clientsServed: '2,400+'
@@ -360,7 +360,7 @@ const serviceData = {
         lastUpdated: 'February 19, 2026',
         urgency: {
             slots: '4 slots',
-            message: 'Weekend hotel transfers book out fast — reserve 24 hours ahead'
+            message: 'Weekends are busiest — reserve hotel transfers 24 hours ahead'
         },
         socialProof: {
             clientsServed: '1,500+'
@@ -451,7 +451,7 @@ const serviceData = {
         lastUpdated: 'February 19, 2026',
         urgency: {
             slots: '3 slots',
-            message: 'Thursday evening slots sell out by Wednesday — book ahead'
+            message: 'Thursday evenings are the busiest — book ahead'
         },
         socialProof: {
             clientsServed: '2,800+'
@@ -544,7 +544,7 @@ const serviceData = {
         lastUpdated: 'February 19, 2026',
         urgency: {
             slots: '5 slots',
-            message: 'Airport transfers during peak flight hours fill quickly'
+            message: 'Peak flight hours are busy — book your airport transfer early'
         },
         socialProof: {
             clientsServed: '2,100+'

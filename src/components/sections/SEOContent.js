@@ -109,7 +109,7 @@ export default function SEOContent() {
                         </h2>
 
                         <p style={{ fontSize: '0.95rem', color: '#4b5563', lineHeight: '1.7', margin: '1.5rem 0', fontWeight: '500' }}>
-                             Find the most reliable cross-border taxi prices for your next journey — see the full <Link href="/locations/dammam/" style={{ color: 'var(--color-primary)', fontWeight: '700', textDecoration: 'underline' }}>Dammam to Bahrain taxi guide</Link> for route-by-route pricing. Whether you are traveling from <strong>DMM Airport</strong> or <strong>Al Khobar</strong>, join 5,000+ travelers who choose us for stress-free Saudi-Bahrain transfers every year.
+                             Find the most reliable cross-border taxi prices for your next journey — see the full <Link href="/locations/dammam/" style={{ color: 'var(--color-primary)', fontWeight: '700', textDecoration: 'underline' }}>Dammam to Bahrain taxi guide</Link> for route-by-route pricing. Whether you are traveling from <strong>DMM Airport</strong> or <strong>Al Khobar</strong> for stress-free Saudi-Bahrain transfers every year.
                         </p>
 
                         <div style={{ display: 'grid', gap: '3rem' }}>
@@ -150,10 +150,10 @@ export default function SEOContent() {
                         <div style={{ marginTop: '2.5rem', padding: '1.5rem', border: '2px solid #f8f9fa', borderRadius: '16px' }}>
                              <div style={{ display: 'flex', gap: '12px', color: '#856404', marginBottom: '0.75rem', alignItems: 'center' }}>
                                  <AlertCircle size={24} strokeWidth={3} />
-                                 <p style={{ margin: 0, fontWeight: '950', fontSize: '1rem' }}>URGENCY ALERT:</p>
+                                 <p style={{ margin: 0, fontWeight: '950', fontSize: '1rem' }}>PLANNING TIP:</p>
                              </div>
                              <p style={{ margin: 0, fontSize: '0.85rem', fontWeight: '600', color: '#666', lineHeight: '1.55' }}>
-                                 Saudi-Bahrain peak hours (Thu PM / Sat PM) are filling fast. Secure your chauffeur 4-6 hours in advance for the fastest crossing.
+                                 Saudi-Bahrain peak hours are Thursday evening and Saturday evening. Book your driver 4-6 hours in advance for the smoothest crossing.
                              </p>
                         </div>
                     </div>

@@ -1,19 +1,20 @@
 "use client";
 
-import { Shield, Star, Clock, CheckCircle } from 'lucide-react';
+import { Shield, MapPin, Clock, CheckCircle } from 'lucide-react';
 
-export default function TrustBar({ clientsServed, cityName }) {
+// Factual service points only: no client counts or ratings we cannot verify.
+export default function TrustBar() {
     return (
         <section className="trust-bar">
             <div className="container">
                 <div className="trust-bar-inner">
                     <div className="trust-item">
                         <CheckCircle size={18} />
-                        <span><strong>{clientsServed || '500+'}</strong> clients served{cityName ? ` in ${cityName}` : ''}</span>
+                        <span><strong>Door-to-door</strong> pickup &amp; drop-off</span>
                     </div>
                     <div className="trust-item">
-                        <Star size={18} />
-                        <span><strong>4.9/5</strong> average rating</span>
+                        <MapPin size={18} />
+                        <span><strong>Causeway toll</strong> included</span>
                     </div>
                     <div className="trust-item">
                         <Shield size={18} />

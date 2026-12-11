@@ -135,7 +135,7 @@ export default function FleetPageContent() {
                 cityName="Fleet"
             />
 
-            <TrustBar clientsServed="500+" />
+            <TrustBar />
 
             <SchemaMarkup
                 type="home"

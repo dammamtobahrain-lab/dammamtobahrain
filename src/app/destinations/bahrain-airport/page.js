@@ -81,14 +81,14 @@ export default function BahrainAirportPage() {
                 </div>
 
                 {/* SEO Authority Sections */}
-                <TrustBar clientsServed={data.socialProof.clientsServed} cityName="Bahrain Airport" />
+                <TrustBar />
                 <LocalMarketData data={data.marketData} cityName="Bahrain Airport" />
                 <NearbyAreas areas={data.nearbyAreas} cityName="Bahrain Airport" />
                 <LocalGuide landmarks={data.landmarks} neighborhoods={data.neighborhoods} cityName="Bahrain Airport" />
                 <CityReviews reviews={data.reviews} cityName="Bahrain Airport" />
                 <ExpertInsight text={data.expertOpinion} cityName="Bahrain Airport" />
                 <PageFAQ faqs={data.faqs} cityName="Bahrain Airport" />
-                <UrgencyBanner message={data.urgency.message} slots={data.urgency.slots} cityName="Bahrain Airport" />
+                <UrgencyBanner message={data.urgency.message} cityName="Bahrain Airport" />
                 <LastUpdated date={data.lastUpdated} />
                 <SchemaMarkup type="location" data={{ coordinates: data.coordinates, faqs: data.faqs }} />
 

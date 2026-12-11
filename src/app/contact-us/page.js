@@ -103,7 +103,7 @@ export default function ContactUs() {
             </div>
 
             {/* Trust Bar */}
-            <TrustBar clientsServed="500+" />
+            <TrustBar />
 
             {/* Last Updated */}
             <div className="container">

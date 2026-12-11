@@ -143,7 +143,7 @@ export default function CostGuide() {
                 </div>
             </div>
 
-            <TrustBar clientsServed="1,200+" />
+            <TrustBar />
 
             <LastUpdated date="February 19, 2026" />
         </>

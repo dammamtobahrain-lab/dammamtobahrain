@@ -120,7 +120,7 @@ export default function LexusPageContent() {
                 cityName="Fleet"
             />
 
-            <TrustBar clientsServed="500+" />
+            <TrustBar />
 
             <SchemaMarkup
                 type="home"

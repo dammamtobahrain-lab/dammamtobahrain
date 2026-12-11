@@ -8,10 +8,10 @@ import { OG_IMAGE } from '@/config/site';
 
 export const metadata = {
     title: "About Us | Dammam to Bahrain Taxi Service — Est. 2026",
-    description: "Established in 2026, we are the premier private taxi service connecting Saudi Arabia and Bahrain via King Fahd Causeway. 50+ vehicles, 1,200+ monthly trips.",
+    description: "Established in 2026, we are the premier private taxi service connecting Saudi Arabia and Bahrain via King Fahd Causeway.",
     openGraph: {
         images: [OG_IMAGE],
-        title: "About Dammam to Bahrain Taxi — Trusted Since 2026",
+        title: "About Dammam to Bahrain Taxi",
         description: "Reliable cross-border transport connecting Dammam, Al Khobar, Jubail, and Riyadh with Bahrain. 50+ vehicle fleet, 500+ satisfied clients.",
     }
 };
@@ -66,25 +66,13 @@ export default function AboutUs() {
                             <ul style={{ listStyle: 'none', lineHeight: '2.2', fontSize: '0.9rem', padding: 0 }}>
                                 <li style={{ borderBottom: '1px solid rgba(0,0,0,0.05)', display: 'flex', justifyContent: 'space-between' }}><span>Founded:</span> <strong>2026</strong></li>
                                 <li style={{ borderBottom: '1px solid rgba(0,0,0,0.05)', display: 'flex', justifyContent: 'space-between' }}><span>HQ:</span> <strong>Al Khobar, KSA</strong></li>
-                                <li style={{ borderBottom: '1px solid rgba(0,0,0,0.05)', display: 'flex', justifyContent: 'space-between' }}><span>Fleet Size:</span> <strong>50+ Vehicles</strong></li>
-                                <li style={{ borderBottom: '1px solid rgba(0,0,0,0.05)', display: 'flex', justifyContent: 'space-between' }}><span>Monthly Trips:</span> <strong>1,200+</strong></li>
-                                <li style={{ display: 'flex', justifyContent: 'space-between' }}><span>Safety Rating:</span> <strong>5/5 Stars</strong></li>
+                                <li style={{ display: 'flex', justifyContent: 'space-between' }}><span>Availability:</span> <strong>24/7</strong></li>
                             </ul>
-                        </div>
-
-                        <div style={{ padding: '2rem', border: '1px solid var(--color-border)', borderRadius: '16px', textAlign: 'center' }}>
-                            <h4 style={{ fontSize: '0.85rem', textTransform: 'uppercase', fontWeight: '800', marginBottom: '1rem', letterSpacing: '1px' }}>Legal Verification</h4>
-                            <p style={{ fontSize: '0.85rem', marginBottom: '1rem', color: 'var(--color-text-muted)' }}>
-                                We are a fully licensed transportation provider operating under the regulations of the Saudi Transport General Authority (TGA).
-                            </p>
-                            <div style={{ display: 'inline-block', background: 'var(--color-primary)', color: 'white', padding: '6px 16px', borderRadius: '4px', fontSize: '0.8rem', fontWeight: '700' }}>
-                                License: TGA-2026-X889
-                            </div>
                         </div>
 
                         <div style={{ background: 'var(--color-primary)', color: 'white', padding: '2.5rem', borderRadius: '16px', textAlign: 'center' }}>
                              <h4 style={{ marginBottom: '0.75rem', fontSize: '1.1rem' }}>Ready to Experience VIP Travel?</h4>
-                             <p style={{ fontSize: '0.85rem', opacity: 0.8, marginBottom: '1.5rem' }}>Join 5,000+ happy travelers this year.</p>
+                             <p style={{ fontSize: '0.85rem', opacity: 0.8, marginBottom: '1.5rem' }}>Send your trip details and get a fixed quote.</p>
                              <Link href={WHATSAPP_URL} className="btn btn-primary" style={{ background: 'var(--color-accent)', color: 'var(--color-primary)', padding: '12px 24px', width: '100%', border: 'none' }}>
                                 BOOK ON WHATSAPP
                              </Link>
@@ -107,7 +95,7 @@ export default function AboutUs() {
         </div>
 
         {/* Trust Bar */}
-        <TrustBar clientsServed="500+" />
+        <TrustBar />
 
         {/* Schema Markup */}
         <SchemaMarkup type="home" data={{

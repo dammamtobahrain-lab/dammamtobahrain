@@ -81,14 +81,14 @@ export default function AmwajPage() {
                 </div>
 
                 {/* SEO Authority Sections */}
-                <TrustBar clientsServed={data.socialProof.clientsServed} cityName="Amwaj Islands" />
+                <TrustBar />
                 <LocalMarketData data={data.marketData} cityName="Amwaj Islands" />
                 <NearbyAreas areas={data.nearbyAreas} cityName="Amwaj Islands" />
                 <LocalGuide landmarks={data.landmarks} neighborhoods={data.neighborhoods} cityName="Amwaj Islands" />
                 <CityReviews reviews={data.reviews} cityName="Amwaj Islands" />
                 <ExpertInsight text={data.expertOpinion} cityName="Amwaj Islands" />
                 <PageFAQ faqs={data.faqs} cityName="Amwaj Islands" />
-                <UrgencyBanner message={data.urgency.message} slots={data.urgency.slots} cityName="Amwaj Islands" />
+                <UrgencyBanner message={data.urgency.message} cityName="Amwaj Islands" />
                 <LastUpdated date={data.lastUpdated} />
                 <SchemaMarkup type="location" data={{ coordinates: data.coordinates, faqs: data.faqs }} />
 

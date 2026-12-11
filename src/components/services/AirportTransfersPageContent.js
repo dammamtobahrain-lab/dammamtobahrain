@@ -61,7 +61,7 @@ export default function AirportTransfersPageContent() {
                                         <li key={i}>{feature}</li>
                                     ))}
                                 </ul>
-                                <UrgencyBanner message={data.urgency.message} slots={data.urgency.slots} small={true} />
+                                <UrgencyBanner message={data.urgency.message} small={true} />
                                 <div style={{ textAlign: 'center', marginTop: '1.5rem' }}>
                                     <Link href={WHATSAPP_URL} className="btn btn-primary full-width">
                                         BOOK ON WHATSAPP
@@ -102,7 +102,7 @@ export default function AirportTransfersPageContent() {
                 </div>
             </div>
 
-            <TrustBar clientsServed={data.socialProof.clientsServed} />
+            <TrustBar />
             <LastUpdated date={data.lastUpdated} />
 
             <SchemaMarkup
