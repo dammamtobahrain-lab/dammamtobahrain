@@ -4,11 +4,13 @@ import ExpertInsight from '@/components/sections/ExpertInsight';
 import LastUpdated from '@/components/sections/LastUpdated';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import { WHATSAPP_URL } from '@/config/contact';
+import { OG_IMAGE } from '@/config/site';
 
 export const metadata = {
     title: "About Us | Dammam to Bahrain Taxi Service — Est. 2026",
     description: "Established in 2026, we are the premier private taxi service connecting Saudi Arabia and Bahrain via King Fahd Causeway. 50+ vehicles, 1,200+ monthly trips.",
     openGraph: {
+        images: [OG_IMAGE],
         title: "About Dammam to Bahrain Taxi — Trusted Since 2026",
         description: "Reliable cross-border transport connecting Dammam, Al Khobar, Jubail, and Riyadh with Bahrain. 50+ vehicle fleet, 500+ satisfied clients.",
     }

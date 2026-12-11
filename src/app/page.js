@@ -15,6 +15,7 @@ import LeadForm from "@/components/LeadForm";
 import Link from "next/link";
 import { Clock, ShieldCheck, ArrowRight } from "lucide-react";
 import { WHATSAPP_URL } from '@/config/contact';
+import { homeFaqs } from '@/data/homeFaqs';
 
 export const metadata = {
   title: "Saudi Arabia to Bahrain Taxi | Dammam, Khobar & Dhahran Transfers",
@@ -45,12 +46,7 @@ export default function Home() {
   return (
     <>
       <SchemaMarkup type="home" data={{
-        faqs: [
-          { question: 'What is the taxi fare from Riyadh to Bahrain?', answer: 'Contact us on WhatsApp for an instant fixed-price quote from Riyadh to Bahrain. The price is all-inclusive — King Fahd Causeway toll and fuel included, zero hidden extras.' },
-          { question: 'Is there an executive car from Al Khobar to Bahrain?', answer: 'Yes, we specialize in luxury private transfers from Al Khobar and Dhahran to Bahrain. Our fleet includes VIP Lexus ES and GMC Yukon XL vehicles for executive travelers.' },
-          { question: 'Do you offer airport taxi from DMM to Bahrain hotels?', answer: 'We provide door-to-door chauffeurs from King Fahd International Airport (DMM) directly to any hotel or residence in Bahrain, 24/7.' },
-          { question: 'Can I pay the driver in cash?', answer: 'Yes, we offer total payment flexibility. You can pay your chauffeur in cash (SAR, BHD) or using any major credit/debit card after reaching your destination.' },
-        ],
+        faqs: homeFaqs,
         breadcrumbs: [{ name: 'Home', href: '/' }],
       }} />
 
@@ -68,9 +64,8 @@ export default function Home() {
         <div className="container">
             <div className="urgency-inner">
                 <p className="urgency-text">
-                    <span style={{ color: '#ff3b30' }}>●</span> 14 Drivers Available Today — <strong>Peak Hours Filling Fast</strong>
+                    <span style={{ color: '#ff3b30' }}>●</span> Available 24/7 — <strong>Thursday to Saturday evenings book up first</strong>
                 </p>
-                <span className="urgency-causeway">Causeway: OPEN</span>
                 <Link href={WHATSAPP_URL} className="urgency-link">SECURE YOUR SLOT →</Link>
             </div>
         </div>
@@ -227,15 +222,9 @@ export default function Home() {
 
       {/* Verification Footer */}
       <div className="container verification-footer">
-        <div className="verification-status">
-            <div className="verification-dot"></div>
-            <p className="verification-label">
-                Real-time Causeway Status Verified 1m ago
-            </p>
-        </div>
-        <LastUpdated date="April 3, 2026" />
+        <LastUpdated />
         <p className="verification-detail">
-            <strong>Border Crossing Guarantee:</strong> We track King Fahd Causeway traffic live. If you book for a peak hour, our dispatch team will call to ensure your crossing is optimized for minimum wait time.
+            <strong>Border Crossing Guarantee:</strong> We track King Fahd Causeway traffic live. If you book for a peak hour, our team will message you on WhatsApp to ensure your crossing is optimized for minimum wait time.
         </p>
       </div>
     </>

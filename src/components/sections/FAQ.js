@@ -4,41 +4,8 @@ import Link from "next/link";
 import { Plus, Minus, MessageCircle } from "lucide-react";
 import { useState } from "react";
 import { WHATSAPP_URL } from '@/config/contact';
+import { homeFaqs as Objections } from '@/data/homeFaqs';
 
-const Objections = [
-    {
-        question: "Is the King Fahd Causeway open 24/7?",
-        answer: "Yes, the border is operational 24 hours a day, 7 days a week. Our chauffeurs are available around the clock for late-night airport transfers or early-morning business commutes."
-    },
-    {
-        question: "How long does the Saudi-Bahrain border crossing actually take?",
-        answer: "On average, it takes 45 to 60 minutes. During weekends (Thursday evening to Saturday night) or public holidays, it can take 2-3 hours. Our drivers monitor traffic and immigration queues in real-time to advise on the best departure times."
-    },
-    {
-        question: "Do you provide child car seats for families?",
-        answer: "Yes! Safety is our priority. We provide ISOFIX-compliant child seats and boosters upon request at no extra charge. Please mention this during your WhatsApp booking."
-    },
-    {
-        question: "What documents do I need to cross from Saudi to Bahrain?",
-        answer: "GCC citizens only need their National ID. Residents need a valid Saudi Iqama and an Exit/Re-entry visa. Many international travelers can get a Bahraini visa-on-arrival or eVisa at the causeway. We help guide you through the process."
-    },
-    {
-        question: "How much luggage can your vehicles carry?",
-        answer: "Our Lexus ES sedans fit up to 2 large suitcases. For families or business teams, our GMC Yukon SUVs (XL) can accommodate 6 passengers and up to 8 large pieces of luggage comfortably."
-    },
-    {
-        question: "Is there an extra charge for King Fahd Airport (DMM) pickup?",
-        answer: "No hidden fees! Our DMM Airport to Bahrain rates are all-inclusive — meet-and-greet service, 1 hour of free flight delay waiting, and all causeway tolls. Contact us for an instant fixed quote."
-    },
-    {
-        question: "Can Uber or Careem take me from Dammam to Bahrain?",
-        answer: "Uber and Careem operate as separate, nationally-licensed apps inside Saudi Arabia and inside Bahrain — neither app is set up to book a single ride that crosses the King Fahd Causeway between the two countries. For a cross-border trip you need a dedicated private transfer service licensed to carry passengers across the border, which is exactly what we provide."
-    },
-    {
-        question: "What's the alternative to a ride-hailing app for crossing the causeway?",
-        answer: "A private, pre-booked cross-border taxi. You agree your route and vehicle with us in advance on WhatsApp, one driver takes you door-to-door the entire way, and all causeway toll and border logistics are handled for you — no switching vehicles or apps at the border."
-    },
-];
 
 export default function FAQ() {
     const [openIndex, setOpenIndex] = useState(null);

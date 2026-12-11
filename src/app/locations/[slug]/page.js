@@ -14,6 +14,7 @@ import LastUpdated from '@/components/sections/LastUpdated';
 import NearbyAreas from '@/components/sections/NearbyAreas';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import { WHATSAPP_URL } from '@/config/contact';
+import { OG_IMAGE } from '@/config/site';
 
 export function generateStaticParams() {
     return Object.keys(locationData).map((slug) => ({ slug }));
@@ -45,6 +46,7 @@ export async function generateMetadata({ params }) {
             description: location.metaDescription || location.description,
             url: `https://dammamtobahrain.com/locations/${slug}/`,
             type: 'article',
+            images: [OG_IMAGE],
         },
     };
 }

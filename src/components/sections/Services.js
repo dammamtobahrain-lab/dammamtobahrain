@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Building2, Plane, Users, GraduationCap, ArrowRight, ShieldCheck, Clock, Map, CheckCircle2 } from "lucide-react";
 import { WHATSAPP_URL } from '@/config/contact';
 
-const ServiceCard = ({ icon: Icon, title, description, badge, linkText }) => (
+const ServiceCard = ({ icon: Icon, title, description, badge, linkText, href, pageLabel }) => (
     <div className="card" style={{ 
         padding: '2rem', 
         borderRadius: '20px', 
@@ -20,8 +20,11 @@ const ServiceCard = ({ icon: Icon, title, description, badge, linkText }) => (
             <div style={{ color: 'var(--color-primary)', marginBottom: '1.5rem', width: '50px', height: '50px', background: 'var(--color-background-alt)', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                 <Icon size={28} />
             </div>
-            <h3 style={{ fontSize: '1rem', marginBottom: '0.75rem', fontWeight: '700' }}>{title}</h3>
+            <h3 style={{ fontSize: '1rem', marginBottom: '0.75rem', fontWeight: '700' }}>
+                {href ? <Link href={href} style={{ color: 'inherit', textDecoration: 'none' }}>{title}</Link> : title}
+            </h3>
             <p style={{ color: '#4b5563', lineHeight: '1.6', fontSize: '0.85rem', marginBottom: '1.25rem' }}>{description}</p>
+            {href && <Link href={href} style={{ display: 'inline-block', fontSize: '0.8rem', fontWeight: '700', color: 'var(--color-primary)', textDecoration: 'underline', marginBottom: '1.25rem' }}>{pageLabel} →</Link>}
         </div>
         <Link href={WHATSAPP_URL} style={{ 
             display: 'flex', 
@@ -55,6 +58,8 @@ export default function Services() {
                         badge="DMM / BAH"
                         description="Real-time flight tracking & terminal pickup. Your chauffeur waits with a personalized nameplate, handling all luggage and border formalities from arrivals to your hotel."
                         linkText="Book Airport Transfer"
+                        href="/services/airport-transfers/"
+                        pageLabel="Airport transfer service"
                     />
 
                     <ServiceCard 
@@ -62,6 +67,8 @@ export default function Services() {
                         title="Executive & B2B" 
                         description="Professional billing, punctual site visits, and bilingual chauffeurs for executive teams moving between Manama, Dhahran, and Riyadh offices."
                         linkText="Open Corporate Account"
+                        href="/services/business-meetings/"
+                        pageLabel="Corporate taxi service"
                     />
 
                     <ServiceCard 
@@ -69,6 +76,8 @@ export default function Services() {
                         title="Family Crossings" 
                         description="Spacious GMC Yukon XL & Lexus VIP SUVs equipped with ISOFIX child seats and high-capacity space for up to 7 passengers and luggage."
                         linkText="Book Premium SUV"
+                        href="/services/family-taxi/"
+                        pageLabel="Family taxi service"
                     />
                 </div>
 

@@ -1,4 +1,5 @@
 import { TrendingUp, Clock, DollarSign, Users, MapPin } from 'lucide-react';
+import { CURRENT_YEAR } from '@/config/site';
 
 const iconMap = {
     monthlyTrips: Users,
@@ -24,7 +25,7 @@ export default function LocalMarketData({ data, cityName }) {
                     Local Market Intelligence
                 </span>
                 <h2 style={{ marginBottom: '0.5rem' }}>
-                    {cityName} Route Statistics — 2026
+                    {cityName} Route Statistics — {CURRENT_YEAR}
                 </h2>
                 <p style={{ fontSize: '0.95rem' }}>
                     Based on recent booking and operating patterns from our {cityName} team.

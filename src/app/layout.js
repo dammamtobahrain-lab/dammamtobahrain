@@ -41,9 +41,10 @@ export const metadata = {
     },
   },
   openGraph: {
-    title: 'Dammam to Bahrain Taxi | Premium Cross-Border Service',
-    description: 'Book your private ride from Dammam, Khobar, or Jubail to Bahrain. Luxury cars, professional drivers, and seamless causeway crossing.',
-    url: 'https://dammamtobahrain.com',
+    // No fixed title/description/url here: pages that don't set their own
+    // openGraph would all share them. Without them, link previews use each
+    // page's own <title> and description. The share image comes from
+    // app/opengraph-image.jpg.
     siteName: 'Dammam to Bahrain Taxi',
     locale: 'en_US',
     type: 'website',

@@ -1,18 +1,19 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
+import { CURRENT_YEAR } from '@/config/site';
 
 const guides = [
     {
-        title: "Dammam to Bahrain Taxi Cost Guide 2026",
+        title: `Dammam to Bahrain Taxi Cost Guide ${CURRENT_YEAR}`,
         description: "The complete breakdown of taxi fares, hidden costs, and vehicle types for your journey.",
-        link: "/blog/cost-guide-2026",
+        link: "/blog/cost-guide-2026/",
         badge: "Essential Reading"
     },
     {
-        title: "Bus vs. Taxi vs. Uber: The 2026 Showdown",
+        title: `Bus vs. Taxi vs. Uber: The ${CURRENT_YEAR} Showdown`,
         description: "We compare SAPTCO, Uber, and private taxis on price, speed, and comfort. Don't book until you read this.",
-        link: "/blog/dammam-to-bahrain-bus-vs-taxi",
+        link: "/blog/dammam-to-bahrain-bus-vs-taxi/",
         badge: "New Comparison"
     }
 ];

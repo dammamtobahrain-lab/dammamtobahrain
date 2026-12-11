@@ -74,7 +74,7 @@ export default function Hero() {
                         </div>
                         <div className="hero-driver-status" style={{ marginTop: '1.25rem' }}>
                             <div className="hero-pulse-dot"></div>
-                            <span>14 Drivers Available Near Causeway</span>
+                            <span>Drivers Available 24/7</span>
                         </div>
                     </div>
 

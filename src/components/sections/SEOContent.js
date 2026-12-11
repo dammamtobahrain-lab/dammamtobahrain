@@ -1,6 +1,7 @@
 import { ShieldCheck, Map, Clock, Zap, Wallet, Users, Info, ArrowRight, CheckCircle2, AlertCircle } from "lucide-react";
 import Link from "next/link";
 import { WHATSAPP_URL } from '@/config/contact';
+import { CURRENT_YEAR } from '@/config/site';
 
 const RiskRemovalBlock = () => (
      <div style={{ background: '#FFFBE6', border: '1px solid #FFE58F', padding: '2rem', borderRadius: '16px', margin: '2rem 0', position: 'relative', overflow: 'hidden' }}>
@@ -104,7 +105,7 @@ export default function SEOContent() {
                     <div>
                         <span style={{ color: 'var(--color-primary)', fontWeight: '950', fontSize: '0.9rem', letterSpacing: '3px', textTransform: 'uppercase' }}>Expert Border Logistics</span>
                         <h2 style={{ fontSize: 'clamp(1.5rem, 3vw, 2.2rem)', fontWeight: '800', marginTop: '1rem', lineHeight: '1.15', letterSpacing: '-1px' }}>
-                            Saudi Arabia to Bahrain <br /><span className="text-gradient-gold">Taxi Price Guide 2026</span>
+                            Saudi Arabia to Bahrain <br /><span className="text-gradient-gold">Taxi Price Guide {CURRENT_YEAR}</span>
                         </h2>
 
                         <p style={{ fontSize: '0.95rem', color: '#4b5563', lineHeight: '1.7', margin: '1.5rem 0', fontWeight: '500' }}>
