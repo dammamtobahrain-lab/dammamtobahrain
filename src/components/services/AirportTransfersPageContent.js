@@ -11,6 +11,7 @@ import LastUpdated from '@/components/sections/LastUpdated';
 import LocalMarketData from '@/components/sections/LocalMarketData';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import PageHero from '@/components/ui/PageHero';
+import { WHATSAPP_URL } from '@/config/contact';
 
 export default function AirportTransfersPageContent() {
     const data = serviceData['airport-transfers'];
@@ -45,7 +46,7 @@ export default function AirportTransfersPageContent() {
                             />
 
                             <div style={{ textAlign: 'center', marginTop: '3rem' }}>
-                                <Link href="https://wa.me/966575806733" className="btn btn-primary btn-large">
+                                <Link href={WHATSAPP_URL} className="btn btn-primary btn-large">
                                     BOOK ON WHATSAPP
                                 </Link>
                             </div>
@@ -62,7 +63,7 @@ export default function AirportTransfersPageContent() {
                                 </ul>
                                 <UrgencyBanner message={data.urgency.message} slots={data.urgency.slots} small={true} />
                                 <div style={{ textAlign: 'center', marginTop: '1.5rem' }}>
-                                    <Link href="https://wa.me/966575806733" className="btn btn-primary full-width">
+                                    <Link href={WHATSAPP_URL} className="btn btn-primary full-width">
                                         BOOK ON WHATSAPP
                                     </Link>
                                     <p className="secure-badge">🔒 Flight Tracking Included</p>

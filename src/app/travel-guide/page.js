@@ -4,6 +4,7 @@ import ExpertInsight from '@/components/sections/ExpertInsight';
 import LastUpdated from '@/components/sections/LastUpdated';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import PageFAQ from '@/components/sections/PageFAQ';
+import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
     title: "Comprehensive Travel Guide: Saudi Arabia to Bahrain via King Fahd Causeway | Dammam to Bahrain Taxi",
@@ -103,7 +104,7 @@ export default function TravelGuide() {
                         <div style={{ marginTop: '4rem', padding: '2.5rem', borderRadius: '16px', background: 'var(--color-primary)', color: 'white', textAlign: 'center' }}>
                             <h3 style={{ fontWeight: '800', marginBottom: '0.75rem', fontSize: '1.15rem' }}>Ready for a Stress-Free Crossing?</h3>
                             <p style={{ marginBottom: '2rem', opacity: 0.8, fontSize: '0.9rem' }}>Let our professional chauffeurs handle the logistics while you relax.</p>
-                            <Link href="https://wa.me/966575806733" className="btn btn-primary" style={{ background: 'var(--color-accent)', color: 'var(--color-primary)', border: 'none', padding: '12px 32px' }}>BOOK ON WHATSAPP</Link>
+                            <Link href={WHATSAPP_URL} className="btn btn-primary" style={{ background: 'var(--color-accent)', color: 'var(--color-primary)', border: 'none', padding: '12px 32px' }}>BOOK ON WHATSAPP</Link>
                         </div>
 
                         <ExpertInsight

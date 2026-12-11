@@ -9,6 +9,7 @@ import LastUpdated from '@/components/sections/LastUpdated';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import PageFAQ from '@/components/sections/PageFAQ';
 import ComparisonTable from '@/components/sections/ComparisonTable';
+import { WHATSAPP_URL } from '@/config/contact';
 
 export default function FleetPageContent() {
     return (
@@ -44,7 +45,7 @@ export default function FleetPageContent() {
                                         <li>🚗 <strong>Models:</strong> Toyota Camry, Lexus ES</li>
                                     </ul>
                                     <div className="card-actions">
-                                        <Link href="https://wa.me/966575806733" className="btn btn-primary">Book Sedan on WhatsApp</Link>
+                                        <Link href={WHATSAPP_URL} className="btn btn-primary">Book Sedan on WhatsApp</Link>
                                     </div>
                                 </div>
                             </div>
@@ -65,7 +66,7 @@ export default function FleetPageContent() {
                                         <li>🚙 <strong>Models:</strong> GMC Yukon XL, Chevy Tahoe</li>
                                     </ul>
                                     <div className="card-actions">
-                                        <Link href="https://wa.me/966575806733" className="btn btn-primary">Book SUV on WhatsApp</Link>
+                                        <Link href={WHATSAPP_URL} className="btn btn-primary">Book SUV on WhatsApp</Link>
                                     </div>
                                 </div>
                             </div>
@@ -86,7 +87,7 @@ export default function FleetPageContent() {
                                         <li>🚍 <strong>Models:</strong> Hyundai Staria</li>
                                     </ul>
                                     <div className="card-actions">
-                                        <Link href="https://wa.me/966575806733" className="btn btn-primary">Book Staria on WhatsApp</Link>
+                                        <Link href={WHATSAPP_URL} className="btn btn-primary">Book Staria on WhatsApp</Link>
                                     </div>
                                 </div>
                             </div>

@@ -10,6 +10,7 @@ import LocalMarketData from '@/components/sections/LocalMarketData';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import RelatedGuide from '@/components/sections/RelatedGuide';
 import LeadForm from '@/components/LeadForm';
+import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
     title: serviceData['khobar-to-bahrain'].metaTitle,
@@ -43,7 +44,7 @@ export default function KhobarToBahrainPage() {
                         />
 
                         <div style={{ textAlign: 'center', marginTop: '3rem' }}>
-                            <Link href="https://wa.me/966575806733" className="btn btn-primary btn-large">
+                            <Link href={WHATSAPP_URL} className="btn btn-primary btn-large">
                                 BOOK ON WHATSAPP
                             </Link>
                         </div>
@@ -58,7 +59,7 @@ export default function KhobarToBahrainPage() {
                                 ))}
                             </ul>
                             <div style={{ textAlign: 'center', marginTop: '2rem' }}>
-                                <Link href="https://wa.me/966575806733" className="btn btn-primary btn-full-width">
+                                <Link href={WHATSAPP_URL} className="btn btn-primary btn-full-width">
                                     BOOK ON WHATSAPP
                                 </Link>
                             </div>

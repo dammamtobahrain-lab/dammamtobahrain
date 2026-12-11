@@ -1,5 +1,6 @@
 import { ShieldCheck, Map, Clock, Zap, Wallet, Users, Info, ArrowRight, CheckCircle2, AlertCircle } from "lucide-react";
 import Link from "next/link";
+import { WHATSAPP_URL } from '@/config/contact';
 
 const RiskRemovalBlock = () => (
      <div style={{ background: '#FFFBE6', border: '1px solid #FFE58F', padding: '2rem', borderRadius: '16px', margin: '2rem 0', position: 'relative', overflow: 'hidden' }}>
@@ -140,7 +141,7 @@ export default function SEOContent() {
                                 <li style={{ display: 'flex', gap: '12px', fontSize: '1rem' }}><CheckCircle2 size={24} color="var(--color-accent)" strokeWidth={3} />Premium GMC & Lexus VIP Fleet Only</li>
                                 <li style={{ display: 'flex', gap: '12px', fontSize: '1rem' }}><CheckCircle2 size={24} color="var(--color-accent)" strokeWidth={3} />Bilingual Drivers (Arabic/English)</li>
                              </ul>
-                             <Link href="https://wa.me/966575806733" className="pulse-btn" style={{ display: 'block', padding: '14px 28px', textAlign: 'center', background: 'var(--color-accent)', color: 'var(--color-primary)', fontWeight: '700', borderRadius: '10px', fontSize: '0.9rem', textDecoration: 'none' }}>
+                             <Link href={WHATSAPP_URL} className="pulse-btn" style={{ display: 'block', padding: '14px 28px', textAlign: 'center', background: 'var(--color-accent)', color: 'var(--color-primary)', fontWeight: '700', borderRadius: '10px', fontSize: '0.9rem', textDecoration: 'none' }}>
                                  BOOK NOW — PAY AT DESTINATION →
                              </Link>
                         </div>

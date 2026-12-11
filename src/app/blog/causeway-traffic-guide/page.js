@@ -5,6 +5,7 @@ import LastUpdated from '@/components/sections/LastUpdated';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import PageFAQ from '@/components/sections/PageFAQ';
 import Image from 'next/image';
+import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
     title: "King Fahd Causeway Guide 2026 | Traffic, Fees, Requirements & Insurance",
@@ -163,7 +164,7 @@ export default function CausewayGuidePage() {
                     </div>
 
                     <div style={{ marginTop: '3rem', textAlign: 'center' }}>
-                        <Link href="https://wa.me/966575806733" className="btn btn-primary" style={{ padding: '15px 40px', fontSize: '1.2rem', background: '#25D366', borderColor: '#25D366' }}>
+                        <Link href={WHATSAPP_URL} className="btn btn-primary" style={{ padding: '15px 40px', fontSize: '1.2rem', background: '#25D366', borderColor: '#25D366' }}>
                             BOOK ON WHATSAPP
                         </Link>
                         <p style={{ marginTop: '1rem', fontSize: '0.9rem', color: '#666' }}>

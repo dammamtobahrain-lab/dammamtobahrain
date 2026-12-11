@@ -2,10 +2,10 @@
 
 import { useId, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
-import { MessageCircle, Phone, CheckCircle2, AlertTriangle } from 'lucide-react';
+import { MessageCircle, CheckCircle2, AlertTriangle } from 'lucide-react';
 import { getAttribution } from '@/utils/attribution';
+import { WHATSAPP_NUMBER } from '@/config/contact';
 
-const WHATSAPP_NUMBER = '966575806733';
 const VEHICLE_OPTIONS = ['Sedan (Camry)', 'SUV (GMC Yukon)', 'Van (Hyundai Staria)', 'No preference'];
 const LUGGAGE_OPTIONS = ['Hand luggage only', '1-2 bags', '3-4 bags', '5+ bags'];
 
@@ -147,9 +147,6 @@ export default function LeadForm({ defaultPickup = '', defaultDestination = '', 
                     <a href={waHref} target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ background: '#25D366', borderColor: '#25D366' }}>
                         <MessageCircle size={18} /> WHATSAPP US
                     </a>
-                    <a href={`tel:+${WHATSAPP_NUMBER}`} className="btn btn-outline">
-                        <Phone size={18} /> CALL NOW
-                    </a>
                 </div>
             </div>
         );
@@ -160,13 +157,10 @@ export default function LeadForm({ defaultPickup = '', defaultDestination = '', 
             <div className="lead-form-panel lead-form-error-panel">
                 <AlertTriangle size={40} color="#dc2626" strokeWidth={2.5} />
                 <h3>We couldn&apos;t submit your request right now</h3>
-                <p>Please contact us directly on WhatsApp or by phone — your trip details are below and ready to send.</p>
+                <p>Please contact us directly on WhatsApp — your trip details are below and ready to send.</p>
                 <div className="lead-form-actions-row">
                     <a href={waHref} target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ background: '#25D366', borderColor: '#25D366' }}>
                         <MessageCircle size={18} /> WHATSAPP NOW
-                    </a>
-                    <a href={`tel:+${WHATSAPP_NUMBER}`} className="btn btn-outline">
-                        <Phone size={18} /> CALL NOW
                     </a>
                 </div>
                 <button type="button" className="lead-form-retry" onClick={() => setStatus('idle')}>

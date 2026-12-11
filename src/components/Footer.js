@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { Phone, Mail, Clock } from 'lucide-react';
+import { WHATSAPP_DISPLAY, WHATSAPP_URL } from '@/config/contact';
 
 export default function Footer() {
     return (
@@ -61,7 +62,7 @@ export default function Footer() {
                         <ul style={{ listStyle: 'none', padding: 0 }}>
                             <li style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '1rem', color: '#ccc' }}>
                                 <Phone size={18} color="var(--color-accent)" />
-                                <span>+966 57 580 6733</span>
+                                <span>{WHATSAPP_DISPLAY}</span>
                             </li>
                             <li style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '1rem', color: '#ccc' }}>
                                 <Mail size={18} color="var(--color-accent)" />
@@ -72,7 +73,7 @@ export default function Footer() {
                                 <span>24/7 Operations</span>
                             </li>
                         </ul>
-                        <Link href="https://wa.me/966575806733" className="btn btn-primary" style={{ marginTop: '1rem', display: 'inline-block', border: '1px solid var(--color-accent)', color: 'white' }}>
+                        <Link href={WHATSAPP_URL} className="btn btn-primary" style={{ marginTop: '1rem', display: 'inline-block', border: '1px solid var(--color-accent)', color: 'white' }}>
                             Book via WhatsApp
                         </Link>
                     </div>

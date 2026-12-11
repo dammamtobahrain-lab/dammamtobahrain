@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { useState, useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 import { Menu, X, Car, MapPin, Phone } from 'lucide-react';
+import { WHATSAPP_URL } from '@/config/contact';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -52,8 +53,8 @@ export default function Navbar() {
             <Link href="/fare-calculator" style={{ color: 'var(--color-text-main)', textDecoration: 'none', fontWeight: 500 }}>Prices</Link>
             <Link href="/causeway-traffic" style={{ color: 'var(--color-text-main)', textDecoration: 'none', fontWeight: 500 }}>Traffic</Link>
             <Link href="/locations" style={{ color: 'var(--color-text-main)', textDecoration: 'none', fontWeight: 500 }}>Locations</Link>
-            <Link href="https://wa.me/966575806733" style={{ color: 'var(--color-text-main)', textDecoration: 'none', fontWeight: 500 }}>Contact</Link>
-            <Link href="https://wa.me/966575806733" className="btn btn-primary" style={{ padding: '0.6rem 1.25rem' }} data-track="quote_start" data-track-label="Navbar Book Now">
+            <Link href={WHATSAPP_URL} style={{ color: 'var(--color-text-main)', textDecoration: 'none', fontWeight: 500 }}>Contact</Link>
+            <Link href={WHATSAPP_URL} className="btn btn-primary" style={{ padding: '0.6rem 1.25rem' }} data-track="quote_start" data-track-label="Navbar Book Now">
               Book Now
             </Link>
           </nav>
@@ -93,8 +94,8 @@ export default function Navbar() {
             <Link href="/fleet" onClick={() => setIsOpen(false)} style={{ fontSize: '1.1rem', fontWeight: 600 }}>Fleet</Link>
             <Link href="/locations" onClick={() => setIsOpen(false)} style={{ fontSize: '1.1rem', fontWeight: 600 }}>Locations</Link>
             <Link href="/drivers" onClick={() => setIsOpen(false)} style={{ fontSize: '1.1rem', fontWeight: 600 }}>Our Drivers</Link>
-            <Link href="https://wa.me/966575806733" onClick={() => setIsOpen(false)} style={{ fontSize: '1.1rem', fontWeight: 600 }}>Contact</Link>
-            <Link href="https://wa.me/966575806733" className="btn btn-primary" onClick={() => setIsOpen(false)} style={{ textAlign: 'center' }}>
+            <Link href={WHATSAPP_URL} onClick={() => setIsOpen(false)} style={{ fontSize: '1.1rem', fontWeight: 600 }}>Contact</Link>
+            <Link href={WHATSAPP_URL} className="btn btn-primary" onClick={() => setIsOpen(false)} style={{ textAlign: 'center' }}>
               Book Now
             </Link>
           </div>

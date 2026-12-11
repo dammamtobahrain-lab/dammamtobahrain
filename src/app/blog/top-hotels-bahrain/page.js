@@ -4,6 +4,7 @@ import ExpertInsight from '@/components/sections/ExpertInsight';
 import LastUpdated from '@/components/sections/LastUpdated';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import PageFAQ from '@/components/sections/PageFAQ';
+import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
     title: "Top Hotels in Bahrain 2026 | Driver-Recommended Stays for Saudi Visitors",
@@ -213,7 +214,7 @@ export default function HotelGuidePage() {
                     {/* CTA */}
                     <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
                         <Link
-                            href="https://wa.me/966575806733?text=Hi%2C%20I%20need%20a%20hotel%20transfer%20to%20Bahrain."
+                            href={`${WHATSAPP_URL}?text=Hi%2C%20I%20need%20a%20hotel%20transfer%20to%20Bahrain.`}
                             target="_blank"
                             rel="noopener noreferrer"
                             style={{ display: 'inline-block', background: '#25D366', color: 'white', padding: '14px 36px', borderRadius: '8px', fontWeight: '800', textDecoration: 'none', fontSize: '1rem' }}

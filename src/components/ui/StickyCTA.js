@@ -3,6 +3,7 @@
 import { MessageCircle, Phone, Shield } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { WHATSAPP_URL } from '@/config/contact';
 
 export default function StickyCTA() {
     const [isVisible, setIsVisible] = useState(false);
@@ -26,11 +27,11 @@ export default function StickyCTA() {
                 <Shield size={14} /> Official Transport Partner
             </span>
 
-            <Link href="https://wa.me/966575806733" className="sticky-whatsapp">
+            <Link href={WHATSAPP_URL} className="sticky-whatsapp">
                 <MessageCircle size={16} /> <span className="desktop-only">WhatsApp Quote</span>
             </Link>
 
-            <Link href="https://wa.me/966575806733" className="sticky-book">
+            <Link href={WHATSAPP_URL} className="sticky-book">
                 <Phone size={16} /> <span className="desktop-only">Book Now</span>
             </Link>
 

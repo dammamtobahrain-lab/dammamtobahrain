@@ -3,6 +3,7 @@ import TrustBar from '@/components/sections/TrustBar';
 import LastUpdated from '@/components/sections/LastUpdated';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import Link from 'next/link';
+import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
     title: "Frequently Asked Questions | Dammam to Bahrain Taxi 2026",
@@ -43,7 +44,7 @@ export default function FAQ() {
                     <div className="section-title">
                         <span>Help Center</span>
                         <h1>Frequently Asked Questions</h1>
-                        <p>Everything you need to know about our Saudi Arabia to Bahrain taxi service. Can't find your answer? Chat with us on <a href="https://wa.me/966575806733" style={{ color: '#25D366', fontWeight: 'bold' }}>WhatsApp</a> for an instant reply.</p>
+                        <p>Everything you need to know about our Saudi Arabia to Bahrain taxi service. Can't find your answer? Chat with us on <a href={WHATSAPP_URL} style={{ color: '#25D366', fontWeight: 'bold' }}>WhatsApp</a> for an instant reply.</p>
                     </div>
 
                     <PageFAQ faqs={allFaqs} />
@@ -52,7 +53,7 @@ export default function FAQ() {
                         <p style={{ fontWeight: '600', marginBottom: '0.5rem', color: 'var(--color-primary)' }}>Still have questions?</p>
                         <p style={{ marginBottom: '1rem' }}>Contact us directly — we respond within seconds on WhatsApp.</p>
                         <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-                            <a href="https://wa.me/966575806733" className="btn btn-primary" style={{ background: '#25D366', borderColor: '#25D366' }}>Chat on WhatsApp</a>
+                            <a href={WHATSAPP_URL} className="btn btn-primary" style={{ background: '#25D366', borderColor: '#25D366' }}>Chat on WhatsApp</a>
                             <a href="mailto:booking@dammamtobahrain.com" className="btn btn-outline">Email Us</a>
                         </div>
                     </div>

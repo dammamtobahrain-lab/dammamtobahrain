@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
     title: 'Customer Reviews 2026 | Dammam to Bahrain Taxi — 500+ Verified Trips',
@@ -210,7 +211,7 @@ export default function ReviewsPage() {
                         </p>
                         <div style={{ display: 'flex', gap: '0.75rem', justifyContent: 'center', flexWrap: 'wrap' }}>
                             <Link
-                                href="https://wa.me/966575806733?text=Hi%2C%20I%20wanted%20to%20leave%20a%20review%20about%20my%20recent%20trip."
+                                href={`${WHATSAPP_URL}?text=Hi%2C%20I%20wanted%20to%20leave%20a%20review%20about%20my%20recent%20trip.`}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 style={{ background: '#25D366', color: 'white', padding: '12px 24px', borderRadius: '8px', fontWeight: '700', textDecoration: 'none', fontSize: '0.9rem' }}
@@ -218,7 +219,7 @@ export default function ReviewsPage() {
                                 Leave a Review on WhatsApp
                             </Link>
                             <Link
-                                href="https://wa.me/966575806733"
+                                href={WHATSAPP_URL}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 style={{ background: 'rgba(255,255,255,0.1)', color: 'white', padding: '12px 24px', borderRadius: '8px', fontWeight: '700', textDecoration: 'none', fontSize: '0.9rem' }}

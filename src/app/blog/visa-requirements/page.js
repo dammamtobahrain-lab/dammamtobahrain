@@ -4,6 +4,7 @@ import ExpertInsight from '@/components/sections/ExpertInsight';
 import LastUpdated from '@/components/sections/LastUpdated';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import PageFAQ from '@/components/sections/PageFAQ';
+import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
     title: "Saudi to Bahrain Visa Requirements 2026 | Iqama, E-Visa & GCC Rules | Dammam to Bahrain Taxi",
@@ -170,7 +171,7 @@ export default function VisaGuidePage() {
                         <div style={{ background: '#f0f9ff', border: '1px solid #bae6fd', borderRadius: '10px', padding: '1.25rem' }}>
                             <strong style={{ fontSize: '0.9rem' }}>The simplest solution:</strong>
                             <p style={{ color: '#444', fontSize: '0.875rem', lineHeight: 1.7, margin: '0.5rem 0 0' }}>
-                                Book a taxi. We handle 100% of the vehicle paperwork. You only need your personal travel documents. No causeway insurance, no bank letter, no vehicle permit — just your passport and Iqama. <Link href="https://wa.me/966575806733" style={{ color: 'var(--color-accent)', fontWeight: '700' }}>Book via WhatsApp →</Link>
+                                Book a taxi. We handle 100% of the vehicle paperwork. You only need your personal travel documents. No causeway insurance, no bank letter, no vehicle permit — just your passport and Iqama. <Link href={WHATSAPP_URL} style={{ color: 'var(--color-accent)', fontWeight: '700' }}>Book via WhatsApp →</Link>
                             </p>
                         </div>
                     </div>
@@ -207,7 +208,7 @@ export default function VisaGuidePage() {
                     </div>
 
                     <div style={{ marginTop: '2.5rem', textAlign: 'center' }}>
-                        <Link href="https://wa.me/966575806733?text=Hi%2C%20I%20need%20a%20taxi%20to%20Bahrain%20and%20have%20a%20visa%20question." className="btn btn-primary" style={{ padding: '15px 40px', display: 'inline-block', textDecoration: 'none' }}>
+                        <Link href={`${WHATSAPP_URL}?text=Hi%2C%20I%20need%20a%20taxi%20to%20Bahrain%20and%20have%20a%20visa%20question.`} className="btn btn-primary" style={{ padding: '15px 40px', display: 'inline-block', textDecoration: 'none' }}>
                             BOOK TAXI — SKIP THE PAPERWORK
                         </Link>
                     </div>

@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import { WHATSAPP_URL } from '@/config/contact';
 
 const origins = [
     'Al Khobar', 'Dhahran', 'Dammam City', 'Dammam Airport (DMM)', 'Dammam Sea Port',
@@ -25,8 +26,8 @@ export default function FareCalculatorTool() {
     const vehicleName = vehicles.find(v => v.key === vehicle)?.name || '';
 
     const waLink = from
-        ? `https://wa.me/966575806733?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20taxi%20from%20${encodeURIComponent(from)}%20to%20Bahrain%20(${encodeURIComponent(vehicleName)}%2C%20${passengers}%20pax${roundTrip ? '%2C%20round%20trip' : ''}).`
-        : 'https://wa.me/966575806733?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20taxi%20to%20Bahrain.';
+        ? `${WHATSAPP_URL}?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20taxi%20from%20${encodeURIComponent(from)}%20to%20Bahrain%20(${encodeURIComponent(vehicleName)}%2C%20${passengers}%20pax${roundTrip ? '%2C%20round%20trip' : ''}).`
+        : `${WHATSAPP_URL}?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20taxi%20to%20Bahrain.`;
 
     return (
         <div style={{ background: 'white', borderRadius: '16px', padding: '2.5rem', boxShadow: '0 4px 30px rgba(0,0,0,0.08)', border: '1px solid #eee' }}>

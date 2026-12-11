@@ -10,6 +10,7 @@ import LocalMarketData from '@/components/sections/LocalMarketData';
 import LocalGuide from '@/components/sections/LocalGuide';
 import NearbyAreas from '@/components/sections/NearbyAreas';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
+import { WHATSAPP_URL } from '@/config/contact';
 
 const data = destinationData['bahrain-airport'];
 
@@ -63,7 +64,7 @@ export default function BahrainAirportPage() {
                                 <li><strong>Code:</strong> BAH</li>
                                 <li><strong>Terminal:</strong> New Terminal</li>
                                 <li>
-                                    <Link href="https://wa.me/966575806733?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20taxi%20to%20Bahrain%20International%20Airport." target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block', background: '#25D366', color: 'white', padding: '5px 14px', borderRadius: '6px', fontSize: '0.8rem', fontWeight: '700', textDecoration: 'none' }}>Get Quote</Link>
+                                    <Link href={`${WHATSAPP_URL}?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20taxi%20to%20Bahrain%20International%20Airport.`} target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block', background: '#25D366', color: 'white', padding: '5px 14px', borderRadius: '6px', fontSize: '0.8rem', fontWeight: '700', textDecoration: 'none' }}>Get Quote</Link>
                                 </li>
                                 <li><strong>Duration:</strong> {data.marketData.avgDuration}</li>
                                 <li><strong>Peak:</strong> {data.marketData.peakHours}</li>

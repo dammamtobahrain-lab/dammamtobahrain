@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import LastUpdated from '@/components/sections/LastUpdated';
+import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
     title: 'Bahrain Grand Prix Travel Guide 2026 | Getting There from Saudi Arabia',
@@ -111,7 +112,7 @@ export default function GrandPrixTravelPage() {
                                     <Link href="/fare-calculator/" style={{ background: 'white', color: '#0a0a0a', padding: '11px 24px', borderRadius: '8px', fontWeight: '800', textDecoration: 'none', fontSize: '0.875rem' }}>
                                         Get a Quote
                                     </Link>
-                                    <Link href="https://wa.me/966575806733" target="_blank" rel="noopener noreferrer" style={{ background: '#25D366', color: 'white', padding: '11px 24px', borderRadius: '8px', fontWeight: '800', textDecoration: 'none', fontSize: '0.875rem' }}>
+                                    <Link href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ background: '#25D366', color: 'white', padding: '11px 24px', borderRadius: '8px', fontWeight: '800', textDecoration: 'none', fontSize: '0.875rem' }}>
                                         Book on WhatsApp
                                     </Link>
                                 </div>

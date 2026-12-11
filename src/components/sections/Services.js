@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Building2, Plane, Users, GraduationCap, ArrowRight, ShieldCheck, Clock, Map, CheckCircle2 } from "lucide-react";
+import { WHATSAPP_URL } from '@/config/contact';
 
 const ServiceCard = ({ icon: Icon, title, description, badge, linkText }) => (
     <div className="card" style={{ 
@@ -22,7 +23,7 @@ const ServiceCard = ({ icon: Icon, title, description, badge, linkText }) => (
             <h3 style={{ fontSize: '1rem', marginBottom: '0.75rem', fontWeight: '700' }}>{title}</h3>
             <p style={{ color: '#4b5563', lineHeight: '1.6', fontSize: '0.85rem', marginBottom: '1.25rem' }}>{description}</p>
         </div>
-        <Link href="https://wa.me/966575806733" style={{ 
+        <Link href={WHATSAPP_URL} style={{ 
             display: 'flex', 
             alignItems: 'center', 
             gap: '8px', 
@@ -98,7 +99,7 @@ export default function Services() {
                     </div>
                     
                     <div style={{ marginTop: '4rem', textAlign: 'center' }}>
-                        <Link href="https://wa.me/966575806733" className="btn btn-primary" style={{ background: 'var(--color-accent)', color: 'var(--color-primary)', padding: '14px 36px', fontSize: '0.9rem', fontWeight: '700', borderRadius: '10px' }}>
+                        <Link href={WHATSAPP_URL} className="btn btn-primary" style={{ background: 'var(--color-accent)', color: 'var(--color-primary)', padding: '14px 36px', fontSize: '0.9rem', fontWeight: '700', borderRadius: '10px' }}>
                              UPGRADE YOUR JOURNEY — MESSAGE US 24/7
                         </Link>
                     </div>

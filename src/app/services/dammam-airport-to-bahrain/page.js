@@ -10,6 +10,7 @@ import LocalMarketData from '@/components/sections/LocalMarketData';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import RelatedGuide from '@/components/sections/RelatedGuide';
 import LeadForm from '@/components/LeadForm';
+import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
     title: serviceData['dammam-airport-to-bahrain'].metaTitle,
@@ -45,7 +46,7 @@ export default function DammamAirportToBahrainPage() {
 
                         <div style={{ textAlign: 'center', marginTop: '3rem' }}>
                             <Link
-                                href="https://wa.me/966575806733?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20taxi%20from%20Dammam%20Airport%20(DMM)%20to%20Bahrain.%20Flight%3A%20%5BFlight%20Number%5D%2C%20Destination%3A%20%5BBahrain%20area%5D%2C%20Date%3A%20%5BDate%5D%2C%20Passengers%3A%20%5BNumber%5D"
+                                href={`${WHATSAPP_URL}?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20taxi%20from%20Dammam%20Airport%20(DMM)%20to%20Bahrain.%20Flight%3A%20%5BFlight%20Number%5D%2C%20Destination%3A%20%5BBahrain%20area%5D%2C%20Date%3A%20%5BDate%5D%2C%20Passengers%3A%20%5BNumber%5D`}
                                 className="btn btn-primary btn-large"
                                 data-track="quote_start"
                                 data-track-label="DMM to Bahrain - Main CTA"
@@ -65,7 +66,7 @@ export default function DammamAirportToBahrainPage() {
                             </ul>
                             <div style={{ textAlign: 'center', marginTop: '2rem' }}>
                                 <Link
-                                    href="https://wa.me/966575806733?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20taxi%20from%20Dammam%20Airport%20(DMM)%20to%20Bahrain."
+                                    href={`${WHATSAPP_URL}?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20taxi%20from%20Dammam%20Airport%20(DMM)%20to%20Bahrain.`}
                                     className="btn btn-primary btn-full-width"
                                     data-track="quote_start"
                                     data-track-label="DMM to Bahrain - Sidebar CTA"

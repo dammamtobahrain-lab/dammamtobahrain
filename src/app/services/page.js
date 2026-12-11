@@ -5,6 +5,7 @@ import TrustBar from '@/components/sections/TrustBar';
 import LastUpdated from '@/components/sections/LastUpdated';
 import Link from 'next/link';
 import { Car, Plane, Crown, Users, Building2, RefreshCw, FileCheck } from 'lucide-react';
+import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
     title: "Saudi to Bahrain Taxi Services | Private Transfers & Chauffeur",
@@ -120,18 +121,12 @@ export default function Services() {
                         </p>
                         <div style={{ display: 'flex', gap: '0.75rem', justifyContent: 'center', flexWrap: 'wrap' }}>
                             <Link
-                                href="https://wa.me/966575806733?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20taxi%20service."
+                                href={`${WHATSAPP_URL}?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20taxi%20service.`}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 style={{ display: 'inline-block', background: '#25D366', color: 'white', padding: '12px 28px', borderRadius: '8px', fontWeight: '800', textDecoration: 'none', fontSize: '1rem' }}
                             >
                                 GET QUOTE ON WHATSAPP
-                            </Link>
-                            <Link
-                                href="tel:+966575806733"
-                                style={{ display: 'inline-block', background: 'rgba(255,255,255,0.1)', color: 'white', padding: '12px 28px', borderRadius: '8px', fontWeight: '800', textDecoration: 'none', fontSize: '1rem', border: '1px solid rgba(255,255,255,0.3)' }}
-                            >
-                                CALL US NOW
                             </Link>
                         </div>
                     </div>

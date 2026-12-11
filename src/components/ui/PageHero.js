@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Button from "@/components/ui/Button";
+import { WHATSAPP_URL } from '@/config/contact';
 
 // Reusable Page Hero Component
 // Standardizes the "Hero" look across all inner pages to match the Home Page (2-column layout)
@@ -15,7 +16,7 @@ export default function PageHero({
     label = "PREMIUM TRANSPORT",
     image = "/images/hero.png", // Default image if none provided
     ctaText = "Book Now",
-    ctaLink = "https://wa.me/966575806733"
+    ctaLink = WHATSAPP_URL
 }) {
     return (
         <section className="section" style={{ paddingBottom: '0', background: '#fafafa' }}>

@@ -3,6 +3,7 @@ import Link from 'next/link';
 import TrustBar from '@/components/sections/TrustBar';
 import LastUpdated from '@/components/sections/LastUpdated';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
+import { WHATSAPP_URL } from '@/config/contact';
 
 export const metadata = {
     title: "Dammam to Bahrain Taxi Service | Ultimate Premier Guide 2026",
@@ -201,7 +202,7 @@ export default function GuideDammamToBahrain() {
 
                     <div style={{ marginTop: '3rem', textAlign: 'center', display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
                         <Link
-                            href="https://wa.me/966575806733?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20taxi%20from%20Dammam%20to%20Bahrain."
+                            href={`${WHATSAPP_URL}?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20taxi%20from%20Dammam%20to%20Bahrain.`}
                             className="btn btn-primary"
                             style={{ textDecoration: 'none', display: 'inline-block', color: '#fff', padding: '1rem 2rem', borderRadius: '4px' }}
                             data-track="quote_start"

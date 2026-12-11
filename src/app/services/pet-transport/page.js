@@ -9,6 +9,7 @@ import LastUpdated from '@/components/sections/LastUpdated';
 import LocalMarketData from '@/components/sections/LocalMarketData';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import RelatedGuide from '@/components/sections/RelatedGuide';
+import { WHATSAPP_URL } from '@/config/contact';
 
 const data = serviceData['pet-transport'];
 
@@ -38,7 +39,7 @@ export default function PetTransportPage() {
                         />
 
                         <div style={{ textAlign: 'center', marginTop: '3rem' }}>
-                            <Link href="https://wa.me/966575806733" className="btn btn-primary btn-large">
+                            <Link href={WHATSAPP_URL} className="btn btn-primary btn-large">
                                 BOOK ON WHATSAPP
                             </Link>
                         </div>
@@ -53,7 +54,7 @@ export default function PetTransportPage() {
                                 ))}
                             </ul>
                             <div style={{ textAlign: 'center', marginTop: '2rem' }}>
-                                <Link href="https://wa.me/966575806733" className="btn btn-primary btn-full-width">
+                                <Link href={WHATSAPP_URL} className="btn btn-primary btn-full-width">
                                     BOOK ON WHATSAPP
                                 </Link>
                             </div>

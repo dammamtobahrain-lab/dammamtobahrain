@@ -13,6 +13,7 @@ import UrgencyBanner from '@/components/sections/UrgencyBanner';
 import LastUpdated from '@/components/sections/LastUpdated';
 import NearbyAreas from '@/components/sections/NearbyAreas';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
+import { WHATSAPP_URL } from '@/config/contact';
 
 export function generateStaticParams() {
     return Object.keys(locationData).map((slug) => ({ slug }));
@@ -138,7 +139,7 @@ export default async function LocationPage({ params }) {
                                     <p style={{ fontSize: '0.85rem', color: 'var(--color-text-muted)', marginBottom: '1.5rem' }}>
                                         Private door-to-door service · No hidden fees · Free cancellation up to 24hrs
                                     </p>
-                                    <Link href="https://wa.me/966575806733" className="btn btn-primary" style={{ padding: '14px 32px', fontSize: '1rem' }}>
+                                    <Link href={WHATSAPP_URL} className="btn btn-primary" style={{ padding: '14px 32px', fontSize: '1rem' }}>
                                         BOOK ON WHATSAPP
                                     </Link>
                                 </div>
@@ -158,7 +159,7 @@ export default async function LocationPage({ params }) {
                                     <li><strong>Time:</strong> {location.sidebarStats?.time}</li>
                                     <li>
                                         <Link
-                                            href={`https://wa.me/966575806733?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20taxi%20from%20${encodeURIComponent(location.sidebarStats?.origin || displayCity)}%20to%20Bahrain.`}
+                                            href={`${WHATSAPP_URL}?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20taxi%20from%20${encodeURIComponent(location.sidebarStats?.origin || displayCity)}%20to%20Bahrain.`}
                                             target="_blank"
                                             rel="noopener noreferrer"
                                             style={{ display: 'inline-block', background: '#25D366', color: 'white', padding: '6px 16px', borderRadius: '6px', fontSize: '0.8rem', fontWeight: '700', textDecoration: 'none' }}
@@ -168,7 +169,7 @@ export default async function LocationPage({ params }) {
                                     </li>
                                 </ul>
                                 <div style={{ textAlign: 'center', marginTop: '1.5rem' }}>
-                                    <Link href="https://wa.me/966575806733" className="btn btn-primary" style={{ padding: '10px 20px', fontSize: '0.9rem', width: '100%', display: 'block' }}>
+                                    <Link href={WHATSAPP_URL} className="btn btn-primary" style={{ padding: '10px 20px', fontSize: '0.9rem', width: '100%', display: 'block' }}>
                                         BOOK ON WHATSAPP
                                     </Link>
                                 </div>
