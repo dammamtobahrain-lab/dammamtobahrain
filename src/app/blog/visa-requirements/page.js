@@ -9,8 +9,8 @@ import { CURRENT_YEAR } from '@/config/site';
 import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
-    title: `Saudi to Bahrain Visa Requirements ${CURRENT_YEAR} | Iqama & E-Visa`,
-    description: "Can you enter Bahrain with a Saudi Iqama? Visa on arrival eligibility, profession restrictions, the e-visa process and exit/re-entry rules.",
+    title: `Bahrain Visa for Saudi Iqama Holders ${CURRENT_YEAR} | Causeway Entry Rules`,
+    description: "Bahrain visa rules for Saudi Iqama holders, GCC nationals and visitors crossing the King Fahd Causeway: visa on arrival, e-visa, fees and documents.",
     alternates: { canonical: '/blog/visa-requirements/' },
 };
 
@@ -38,6 +38,26 @@ const faqs = [
     {
         question: "Can I take a taxi across the causeway without owning a car?",
         answer: "Absolutely — this is the most convenient option. Our taxi handles all vehicle documentation. You simply need your personal travel documents. No car insurance, no bank letter, no vehicle permit needed on your end."
+    },
+    {
+        question: "Can I get a Bahrain visa at the causeway border by road?",
+        answer: "Yes, if you are eligible for visa on arrival (for example many Western passports and Iqama holders with qualifying profession codes), it is issued at Bahrain immigration on the causeway. If you are not eligible, apply for a Bahrain e-visa online before you travel."
+    },
+    {
+        question: "How do I apply for a Bahrain e-visa?",
+        answer: "Apply on the official Bahrain e-visa portal (evisa.gov.bh) before you travel, upload your passport and Iqama copies, and carry the approval with you. Processing times vary, so apply a few days ahead."
+    },
+    {
+        question: "Can Pakistani, Indian or Bangladeshi Iqama holders enter Bahrain by causeway?",
+        answer: "Yes, but the rule depends on the profession written on your Iqama, not only your nationality. Qualifying professional codes can usually get a visa on arrival; other professions need an e-visa approved in advance. Check your eligibility on the official e-visa portal before booking."
+    },
+    {
+        question: "How long is a Bahrain visa valid for Saudi Iqama holders?",
+        answer: "It depends on the visa type you are issued. Visas on arrival are typically valid for about 2 to 4 weeks, while e-visa validity is shown on your approval. Your Saudi Iqama and exit/re-entry visa must also stay valid for your return."
+    },
+    {
+        question: "Do GCC nationals need a visa for Bahrain?",
+        answer: "No. Citizens of GCC countries (Saudi Arabia, Kuwait, UAE, Qatar and Oman) can enter Bahrain with their national ID card or passport without a visa."
     }
 ];
 
@@ -63,7 +83,7 @@ export default function VisaGuidePage() {
             }} />
             <PageHero
                 label="Travel Guide 2026"
-                title="Visa Requirements: Entering Bahrain from Saudi Arabia"
+                title="Bahrain Visa Requirements for Saudi Iqama Holders"
                 subtitle="What Saudi nationals, Iqama holders and visitors need at the King Fahd Causeway border."
             />
 

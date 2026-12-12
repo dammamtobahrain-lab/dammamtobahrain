@@ -8,7 +8,7 @@ import { CURRENT_YEAR } from '@/config/site';
 import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
-    title: `Dammam to Bahrain Taxi Price Guide ${CURRENT_YEAR} | Get a Quote`,
+    title: `Dammam to Bahrain Taxi Cost ${CURRENT_YEAR} | Fares & What's Included`,
     description: "How to get a fixed taxi price from Dammam, Khobar, Jubail or Riyadh to Bahrain: what's included, how the causeway toll works and how to book.",
 };
 

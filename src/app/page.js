@@ -11,7 +11,7 @@ import { homeFaqs } from '@/data/homeFaqs';
 import "@/styles/home.css";
 
 export const metadata = {
-  title: "Saudi Arabia to Bahrain Taxi | Dammam, Khobar & Dhahran Transfers",
+  title: "Dammam to Bahrain Taxi | Saudi Arabia to Bahrain Private Transfer",
   description: "Private taxi from Dammam, Al Khobar or Dhahran to Bahrain via King Fahd Causeway. Door-to-door, fixed fares, 24/7. Book on WhatsApp.",
   keywords: ["saudi arabia to bahrain taxi", "dammam to bahrain taxi", "khobar to bahrain taxi", "bahrain to dammam taxi", "dammam taxi bahrain bridge", "dammam airport to bahrain taxi", "saudi bahrain causeway taxi"],
   alternates: { canonical: '/' },

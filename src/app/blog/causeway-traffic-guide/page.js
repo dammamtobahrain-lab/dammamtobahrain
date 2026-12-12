@@ -10,11 +10,11 @@ import { CURRENT_YEAR } from '@/config/site';
 import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
-    title: `King Fahd Causeway Guide ${CURRENT_YEAR} | Traffic, Fees & Rules`,
-    description: "Complete guide to crossing the King Fahd Causeway: traffic tips, toll fees (25 SAR), insurance, visa rules and the best times to travel to Bahrain.",
+    title: `King Fahd Causeway ${CURRENT_YEAR}: Toll, Insurance, Visa & Traffic Guide`,
+    description: "Crossing the King Fahd (King Fahad) Causeway from Saudi Arabia to Bahrain: 25 SAR toll, insurance, visa rules, documents and the best times to cross.",
     keywords: ["King Fahd Causeway traffic", "Saudi Bahrain Causeway fees", "Causeway insurance 2026", "Bahrain visa on arrival", "crossing King Fahd Causeway rules"],
     alternates: {
-        canonical: 'https://dammamtobahrain.com/blog/causeway-traffic-guide',
+        canonical: '/blog/causeway-traffic-guide/',
     },
 };
 
@@ -37,7 +37,19 @@ const guideFAQs = [
     },
     {
         question: "Is there a VIP lane or Fast Track?",
-        answer: "Yes, there is a dedicated lane for diplomats and specific membership card holders. Our premium taxi service often has access to expedited processing lanes or optimized routes to minimize wait times."
+        answer: "There are dedicated lanes for diplomats and certain card holders, but regular passenger cars, including taxis, use the normal lanes. The best way to save time is to cross outside the peak hours."
+    },
+    {
+        question: "Is the King Fahd Causeway busy on Friday?",
+        answer: "Friday morning is usually fine. Traffic builds on Friday evening, mainly in the Bahrain to Saudi direction, and the heaviest days are Thursday evening (Saudi to Bahrain) and Saturday afternoon (Bahrain to Saudi)."
+    },
+    {
+        question: "Is there any fee for passengers to cross the causeway?",
+        answer: "The 25 SAR toll is charged per vehicle, not per passenger. Travellers may also pay a visa fee if they need a Bahrain visa on arrival. With our taxi the toll is included in your fixed fare."
+    },
+    {
+        question: "Are Bahrain and Saudi Arabia in the same time zone?",
+        answer: "Yes. Both Saudi Arabia and Bahrain use Arabia Standard Time (GMT+3), so there is no time difference when you cross."
     }
 ];
 
