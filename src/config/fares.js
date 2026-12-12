@@ -28,9 +28,23 @@ export const AIRPORT_ROUTES_REVERSE = [
 ];
 
 export const FARE_NOTE = 'Starting cash prices in SAR, per vehicle (not per person), one way, causeway toll included. Card payments add 15% VAT. Quotation, invoice and receipt available; your final price is confirmed on WhatsApp before you book.';
-// SAR and BHD are both pegged to the US dollar (3.75 SAR, 0.376 BHD), so 1 BHD ≈ 9.97 SAR.
-export const SAR_PER_BHD = 3.75 / 0.376;
-export const toBHD = (sar) => Math.round(sar / SAR_PER_BHD);
+// Currency conversion. SAR is pegged at 3.75 per USD; BHD, AED and QAR are also USD-pegged,
+// so those conversions never drift. EUR and KWD float: update FX_UPDATED and their rates now and then.
+const SAR_PER_USD = 3.75;
+export const FX_UPDATED = 'December 2026';
+export const CURRENCIES = [
+    { code: 'BHD', perUSD: 0.376, pegged: true },
+    { code: 'USD', perUSD: 1, pegged: true },
+    { code: 'EUR', perUSD: 0.86, pegged: false },
+    { code: 'AED', perUSD: 3.6725, pegged: true },
+    { code: 'QAR', perUSD: 3.64, pegged: true },
+    { code: 'KWD', perUSD: 0.307, pegged: false },
+];
+export function convertSAR(sar, code) {
+    const c = CURRENCIES.find((x) => x.code === code);
+    return Math.round((sar / SAR_PER_USD) * c.perUSD);
+}
+export const toBHD = (sar) => convertSAR(sar, 'BHD');
 
 // Lowest published fare for a city, or null.
 export function fromFare(slug) {

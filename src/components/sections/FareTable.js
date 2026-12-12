@@ -1,4 +1,4 @@
-import { VEHICLES, FARES, FARE_ORDER, FARE_NOTE, toBHD } from '@/config/fares';
+import { VEHICLES, FARES, FARE_ORDER, FARE_NOTE, toBHD, CURRENCIES, convertSAR, FX_UPDATED } from '@/config/fares';
 import { WHATSAPP_URL } from '@/config/contact';
 
 // Starting-fare table plus matching Offer schema.
@@ -91,6 +91,24 @@ export default function FareTable({ slugs = FARE_ORDER, routes, reverse = false,
                 </table>
             </div>
             <p className="fare-note">{FARE_NOTE}{bhd && ' BHD amounts are approximate; pay in SAR or BHD.'}</p>
+            <div className="fare-fx">
+                <strong className="fare-fx-title">Approximate starting fares in other currencies</strong>
+                <ul>
+                    {rows.map((f) => {
+                        const from = Math.min(...VEHICLES.map((v) => f[v.key]).filter((p) => typeof p === 'number'));
+                        return (
+                            <li key={f.key}>
+                                <span className="fare-fx-route">{f.label} (from {from.toLocaleString('en-US')} SAR):</span>{' '}
+                                {CURRENCIES.map((c) => `${convertSAR(from, c.code).toLocaleString('en-US')} ${c.code}`).join(' · ')}
+                            </li>
+                        );
+                    })}
+                </ul>
+                <p>
+                    Converted from SAR. BHD, USD, AED and QAR are fixed to the US dollar; EUR and KWD are approximate as of {FX_UPDATED}.
+                    Cash is accepted in SAR or BHD.
+                </p>
+            </div>
             {schema && (
                 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
             )}
