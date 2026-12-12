@@ -1,4 +1,6 @@
 import PageHero from '@/components/ui/PageHero';
+import FareTable from '@/components/sections/FareTable';
+import { AIRPORT_ROUTES, BAH_FARE } from '@/config/fares';
 import Link from 'next/link';
 import destinationData from '@/data/destinationData';
 import PageFAQ from '@/components/sections/PageFAQ';
@@ -23,7 +25,7 @@ export const metadata = {
 export default function BahrainAirportPage() {
     return (
         <>
-        <PageHero title={data.title} subtitle={data.description} label="Bahrain Destination" />
+        <PageHero title={data.title} subtitle={data.description} label="Bahrain Destination" facts={{ fare: `From ${BAH_FARE.sedan} SAR` }} />
         <div className="section">
             <div className="container">
 
@@ -31,6 +33,8 @@ export default function BahrainAirportPage() {
                 <div className="content-layout">
 
                     <div className="content-main">
+                        <FareTable routes={AIRPORT_ROUTES} title="Taxi Fares to Bahrain Airport (BAH)" />
+
                         {/* Long-form Content */}
                         <div
                             className="destination-content"

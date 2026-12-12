@@ -11,6 +11,8 @@ import LastUpdated from '@/components/sections/LastUpdated';
 import LocalMarketData from '@/components/sections/LocalMarketData';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import PageHero from '@/components/ui/PageHero';
+import FareTable from '@/components/sections/FareTable';
+import { AIRPORT_ROUTES, AIRPORT_ROUTES_REVERSE } from '@/config/fares';
 import { WHATSAPP_URL } from '@/config/contact';
 
 export default function AirportTransfersPageContent() {
@@ -37,6 +39,8 @@ export default function AirportTransfersPageContent() {
                                     {data.description}
                                 </p>
                             </div>
+
+                            <FareTable routes={[...AIRPORT_ROUTES, ...AIRPORT_ROUTES_REVERSE]} title="Bahrain Airport (BAH) Transfer Fares" />
 
                             <hr className="divider" />
 

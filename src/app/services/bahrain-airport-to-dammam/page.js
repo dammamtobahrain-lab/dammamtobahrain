@@ -12,6 +12,8 @@ import RelatedGuide from '@/components/sections/RelatedGuide';
 import LeadForm from '@/components/LeadForm';
 import { WHATSAPP_URL } from '@/config/contact';
 import PageHero from '@/components/ui/PageHero';
+import FareTable from '@/components/sections/FareTable';
+import { AIRPORT_ROUTES_REVERSE, BAH_FARE } from '@/config/fares';
 
 const data = serviceData['bahrain-airport-to-dammam'];
 
@@ -24,7 +26,7 @@ export const metadata = {
 export default function BahrainAirportToDammamPage() {
     return (
         <>
-        <PageHero title={data.title} label="Service" />
+        <PageHero title={data.title} label="Service" facts={{ origin: 'Bahrain Airport', fare: `From ${BAH_FARE.sedan} SAR` }} />
         <div className="section">
             <div className="container">
 
@@ -34,6 +36,8 @@ export default function BahrainAirportToDammamPage() {
                         <p className="lead-text">
                             {data.description}
                         </p>
+
+                        <FareTable routes={AIRPORT_ROUTES_REVERSE} title="Bahrain Airport to Dammam Taxi Fares" />
 
                         <div style={{ margin: '2rem 0' }}>
                             <LeadForm defaultPickup="Bahrain International Airport" defaultDestination="Dammam, Saudi Arabia" title="Get Your BAH to Dammam Quote" />

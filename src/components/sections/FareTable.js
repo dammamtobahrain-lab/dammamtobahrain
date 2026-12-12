@@ -5,17 +5,23 @@ import { WHATSAPP_URL } from '@/config/contact';
 // - slugs: which routes to list (defaults to all published routes)
 // - reverse: list routes as "Bahrain → City" instead of "City → Bahrain"
 // - title: heading text (h2)
-export default function FareTable({ slugs = FARE_ORDER, reverse = false, title = 'Taxi Fares', schema = true }) {
-    const rows = slugs.filter((s) => FARES[s]);
-    if (!rows.length) return null;
-    const routeName = (f) => (reverse ? `Bahrain → ${f.city}` : `${f.city} → Bahrain`);
-    const routeText = (f) => (reverse ? `Bahrain to ${f.city}` : `${f.city} to Bahrain`);
-
-    const offers = rows.flatMap((s) => {
+// - routes: optional custom rows [{ key, label, text, sedan, suv, van }] instead of city slugs
+export default function FareTable({ slugs = FARE_ORDER, routes, reverse = false, title = 'Taxi Fares', schema = true }) {
+    const rows = routes || slugs.filter((s) => FARES[s]).map((s) => {
         const f = FARES[s];
+        return {
+            ...f,
+            key: s,
+            label: reverse ? `Bahrain → ${f.city}` : `${f.city} → Bahrain`,
+            text: reverse ? `Bahrain to ${f.city}` : `${f.city} to Bahrain`,
+        };
+    });
+    if (!rows.length) return null;
+
+    const offers = rows.flatMap((f) => {
         return VEHICLES.filter((v) => typeof f[v.key] === 'number').map((v) => ({
             '@type': 'Offer',
-            name: `${routeText(f)} taxi, ${v.label} (${v.model})`,
+            name: `${f.text} taxi, ${v.label} (${v.model})`,
             price: f[v.key],
             priceCurrency: 'SAR',
             priceSpecification: {
@@ -31,7 +37,7 @@ export default function FareTable({ slugs = FARE_ORDER, reverse = false, title =
         '@context': 'https://schema.org',
         '@type': 'Service',
         serviceType: 'Private cross-border taxi',
-        name: rows.length === 1 ? `${routeText(FARES[rows[0]])} private taxi` : 'Saudi Arabia to Bahrain private taxi',
+        name: rows.length === 1 ? `${rows[0].text} private taxi` : 'Saudi Arabia to Bahrain private taxi',
         provider: { '@id': 'https://dammamtobahrain.com/#business' },
         areaServed: ['Saudi Arabia', 'Bahrain'],
         offers,
@@ -54,18 +60,17 @@ export default function FareTable({ slugs = FARE_ORDER, reverse = false, title =
                         </tr>
                     </thead>
                     <tbody>
-                        {rows.map((s) => {
-                            const f = FARES[s];
+                        {rows.map((f) => {
                             return (
-                                <tr key={s}>
-                                    <th scope="row">{routeName(f)}</th>
+                                <tr key={f.key}>
+                                    <th scope="row">{f.label}</th>
                                     {VEHICLES.map((v) => (
                                         <td key={v.key}>
                                             {typeof f[v.key] === 'number' ? (
                                                 <><span className="fare-from">from</span> <strong>{f[v.key].toLocaleString('en-US')} SAR</strong></>
                                             ) : (
                                                 <a
-                                                    href={`${WHATSAPP_URL}?text=${encodeURIComponent(`Hi, what is the ${v.label.toLowerCase()} price from ${routeText(f)}?`)}`}
+                                                    href={`${WHATSAPP_URL}?text=${encodeURIComponent(`Hi, what is the ${v.label.toLowerCase()} price from ${f.text}?`)}`}
                                                     target="_blank"
                                                     rel="noopener noreferrer"
                                                     className="fare-ask"

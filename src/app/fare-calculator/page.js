@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { WHATSAPP_URL } from '@/config/contact';
 import PageHero from '@/components/ui/PageHero';
 import FareTable from '@/components/sections/FareTable';
+import { AIRPORT_ROUTES } from '@/config/fares';
 
 export const metadata = {
     title: 'Dammam to Bahrain Taxi Prices | Fares From 350 SAR',
@@ -40,8 +41,10 @@ export default function GetQuotePage() {
 
                     <FareTable title="Starting Fares to Bahrain" />
                     <p style={{ fontSize: '0.85rem', color: '#555', margin: '-1rem 0 2rem' }}>
-                        Travelling from Bahrain? The same fares apply in the other direction. Other pickup cities and airport transfers are quoted on WhatsApp.
+                        Travelling from Bahrain? The same fares apply in the other direction. Other pickup cities and Dammam Airport (DMM) transfers are quoted on WhatsApp.
                     </p>
+
+                    <FareTable routes={AIRPORT_ROUTES} title="Bahrain Airport (BAH) Fares" />
 
                     {/* Main CTA Card */}
                     <div style={{ background: 'white', borderRadius: '16px', padding: '2.5rem', boxShadow: '0 4px 30px rgba(0,0,0,0.08)', border: '1px solid #eee', textAlign: 'center', marginBottom: '2rem' }}>

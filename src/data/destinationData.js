@@ -128,7 +128,7 @@ const destinationData = {
         slug: 'bahrain-airport',
         title: 'TAXI TO BAHRAIN AIRPORT (BAH)',
         metaTitle: 'Taxi to Bahrain Airport (BAH) | Transfers from Saudi Arabia',
-        metaDescription: 'Book a premium taxi to Bahrain International Airport (BAH). Direct transfers from Dammam, Al Khobar & Dhahran. Flight tracking, meet & greet, fixed rates.',
+        metaDescription: 'Taxi to Bahrain International Airport (BAH) from Dammam, Al Khobar or Dhahran: sedan from 400 SAR, SUV from 500 SAR, causeway toll included.',
         description: 'Bahrain International Airport (BAH) is the island kingdom\'s sole international gateway, serving millions of passengers annually with connections to Europe, Asia, Africa, and the Americas. Our airport transfer service provides stress-free, timed pickups and drop-offs coordinated with your flight schedule.',
         longText: `<h2>Reliable Taxi Transfers to Bahrain International Airport</h2>
 <p>Bahrain International Airport (IATA: BAH) is located in Muharraq, on the northeastern tip of Bahrain. Following the completion of its stunning new passenger terminal in 2021, BAH has become one of the most modern and efficient airports in the Gulf region. For the thousands of residents in Saudi Arabia's Eastern Province who prefer flying out of Bahrain, our cross-border taxi service provides the most dependable connection between your doorstep and the departure terminal.</p>
@@ -206,7 +206,7 @@ const destinationData = {
             },
             {
                 question: 'What is the fare from Al Khobar to Bahrain Airport?',
-                answer: 'Our standard sedan fare from Al Khobar or Dhahran to BAH Airport starts. From Dammam, fares start. SUV fares for families with extra luggage begin on request. All prices are fixed, include causeway tolls, and have no hidden surcharges.'
+                answer: 'A taxi from Al Khobar, Dhahran or Dammam to Bahrain Airport (BAH) starts from 400 SAR for a sedan and 500 SAR for an SUV, per vehicle, one way. All prices are fixed, include the causeway toll, and have no hidden surcharges; card payments add 15% VAT.'
             },
             {
                 question: 'What if my flight is delayed or cancelled?',

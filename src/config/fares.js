@@ -18,6 +18,15 @@ export const FARES = {
 
 export const FARE_ORDER = ['al-khobar', 'dhahran', 'dammam', 'jubail', 'riyadh'];
 
+// Bahrain International Airport (BAH), same fare from Al Khobar, Dhahran or Dammam, both directions.
+export const BAH_FARE = { sedan: 400, suv: 500, van: null };
+export const AIRPORT_ROUTES = [
+    { key: 'to-bah', label: 'Khobar / Dhahran / Dammam → Bahrain Airport (BAH)', text: 'Al Khobar, Dhahran or Dammam to Bahrain Airport', ...BAH_FARE },
+];
+export const AIRPORT_ROUTES_REVERSE = [
+    { key: 'from-bah', label: 'Bahrain Airport (BAH) → Khobar / Dhahran / Dammam', text: 'Bahrain Airport to Al Khobar, Dhahran or Dammam', ...BAH_FARE },
+];
+
 export const FARE_NOTE = 'Starting cash prices in SAR, per vehicle (not per person), one way, causeway toll included. Card payments add 15% VAT. Quotation, invoice and receipt available; your final price is confirmed on WhatsApp before you book.';
 // Lowest published fare for a city, or null.
 export function fromFare(slug) {
