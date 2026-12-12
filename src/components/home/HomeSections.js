@@ -61,7 +61,7 @@ export function HomeHero() {
 
 /* ---------------- Trust strip ---------------- */
 const TRUST = [
-    { icon: CreditCard, title: 'Pay after arrival', text: 'No prepayment. Cash or card.' },
+    { icon: CreditCard, title: 'Pay after arrival', text: 'No prepayment. Cash, or card +15% VAT.' },
     { icon: BadgeCheck, title: 'Causeway toll included', text: 'One fixed price, no extras.' },
     { icon: Plane, title: 'Flight monitoring', text: 'Free on DMM & BAH pickups.' },
     { icon: Users, title: 'Professional drivers', text: 'Experienced on the causeway.' },

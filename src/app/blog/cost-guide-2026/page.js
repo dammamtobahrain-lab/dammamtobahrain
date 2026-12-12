@@ -133,7 +133,7 @@ export default function CostGuide() {
                     <h2 style={{ fontSize: '1.8rem', marginTop: '3rem', marginBottom: '1.5rem', color: 'var(--color-primary)' }}>Frequently Asked Questions</h2>
                     <div className="faq-item">
                         <strong style={{ display: 'block', marginBottom: '0.5rem' }}>Do you accept credit cards?</strong>
-                        <p>Yes, we accept Visa, MasterCard, and Mada cards, as well as Cash (SAR/BHD).</p>
+                        <p>Yes, we accept Visa, MasterCard and Mada cards, with 15% VAT added to the fare. Cash (SAR/BHD) is charged at the listed price. We provide a quotation, invoice and receipt.</p>
                     </div>
                     <div className="faq-item">
                         <strong style={{ display: 'block', marginBottom: '0.5rem' }}>Is there a night surcharge?</strong>

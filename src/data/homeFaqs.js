@@ -14,6 +14,10 @@ export const homeFaqs = [
         answer: "A private taxi from Dammam to Bahrain starts from 400 SAR for a sedan and 500 SAR for an SUV or 7-seater van, per vehicle, one way. From Al Khobar or Dhahran it starts from 350 SAR, from Jubail 500 SAR and from Riyadh 1,250 SAR. The causeway toll is included, and the same fares apply from Bahrain back to Saudi Arabia."
     },
     {
+        question: "Can I pay by card, and do you give an invoice?",
+        answer: "Yes. You can pay in cash (SAR or BHD) at the listed price, or by card with 15% VAT added. We send a written quotation before your trip and provide an invoice and receipt, so the trip can be claimed as a company expense."
+    },
+    {
         question: "Can someone drop my family from Dammam to Bahrain by road?",
         answer: "Yes. We pick your family up from home in Dammam, Al Khobar or Dhahran and drop them at any address in Bahrain, with a spacious SUV or van and child seats on request. You can book just the family trip even if you are not travelling. Each passenger only needs their own travel documents."
     },

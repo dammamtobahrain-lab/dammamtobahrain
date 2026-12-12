@@ -18,8 +18,7 @@ export const FARES = {
 
 export const FARE_ORDER = ['al-khobar', 'dhahran', 'dammam', 'jubail', 'riyadh'];
 
-export const FARE_NOTE = 'Starting prices in SAR, per vehicle (not per person), one way. Causeway toll included. Your final price is confirmed on WhatsApp before you book.';
-
+export const FARE_NOTE = 'Starting cash prices in SAR, per vehicle (not per person), one way, causeway toll included. Card payments add 15% VAT. Quotation, invoice and receipt available; your final price is confirmed on WhatsApp before you book.';
 // Lowest published fare for a city, or null.
 export function fromFare(slug) {
     const f = FARES[slug];

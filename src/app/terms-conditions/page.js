@@ -38,7 +38,7 @@ export default function TermsConditions() {
                         <p>
                             2.1. <strong>Rates:</strong> All rates quoted are in Saudi Riyals (SAR). The rate includes the vehicle, driver, fuel, and standard waiting time (up to 15 minutes).<br />
                             2.2. <strong>Tolls:</strong> The standard quotation INCLUDES the Saudi toll gate fee (25 SAR). It does NOT include visa fees or customs duties, which are the sole responsibility of the passenger.<br />
-                            2.3. <strong>Payment Methods:</strong> We accept cash (SAR/BHD) or bank transfer. Credit card payments request must be made at the time of booking so a POS-equipped vehicle can be dispatched.
+                            2.3. <strong>Payment Methods:</strong> We accept cash (SAR/BHD) or bank transfer. Card payments must be requested at the time of booking so a POS-equipped vehicle can be dispatched, and are subject to 15% VAT on top of the quoted cash fare. A quotation, invoice and receipt are provided on request.
                         </p>
 
                         <h3 style={{ marginTop: '1.8rem', marginBottom: '0.8rem', fontFamily: 'var(--font-heading)', fontSize: '1.1rem', textTransform: 'uppercase', letterSpacing: '0.05em', color: 'var(--color-text-main)' }}>3. Cancellation & No-Show Policy</h3>

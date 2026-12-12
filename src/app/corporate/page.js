@@ -18,7 +18,7 @@ export default function CorporatePage() {
             <PageHero
                 label="Corporate"
                 title="Corporate Transport Between Saudi Arabia and Bahrain"
-                subtitle="Reliable cross-border rides for staff, clients and executives, with monthly invoicing on request."
+                subtitle="Reliable cross-border rides for staff, clients and executives, with a written quotation, invoice and receipt for every trip."
             />
 
             <div className="section">
