@@ -10,7 +10,7 @@ import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
     title: `Dammam to Bahrain Bus vs Taxi ${CURRENT_YEAR} | SAPTCO, Uber & Private Car`,
-    description: "The honest 2026 comparison of all ways to get from Dammam to Bahrain. SAPTCO bus, Uber/Careem, Blacklane, driving yourself, or private limo.",
+    description: "Dammam to Bahrain bus vs taxi: SAPTCO ticket prices (60-100 SAR), how to book the bus, travel time, and when a private taxi is the better choice.",
     keywords: ["saptco dammam to bahrain", "uber saudi to bahrain", "careem dammam to bahrain", "blacklane bahrain price", "dammam to bahrain train", "taxi vs bus bahrain"],
 };
 
@@ -39,8 +39,12 @@ export default function TransportComparisonPage() {
             answer: "SAPTCO bus tickets range from 60 to 100 SAR depending on the class (standard vs. VIP). While cheap, remember you must travel to the bus station in Dammam (adding taxi costs) and wait for all 40+ passengers to clear customs at the border."
         },
         {
+            question: "How do I book a Dammam to Bahrain bus ticket?",
+            answer: "SAPTCO tickets can be booked on the SAPTCO website or app, or bought at the Dammam bus station. Book a day or two ahead on weekends, bring your passport or ID and any visa you need, and arrive early: the bus waits at the border while every passenger clears immigration."
+        },
+        {
             question: "Is driving my own car cheaper?",
-            answer: "On paper, yes. But you must buy Bahrain insurance at the border (approx 30-50 SAR) and risky border traffic. If you scratch your car or have a minor accident in Bahrain, dealing with police and insurance as a Saudi resident can be a major headache."
+            answer: "On paper, yes. But you must buy Bahrain insurance at the border (price depends on the vehicle and number of days) and risky border traffic. If you scratch your car or have a minor accident in Bahrain, dealing with police and insurance as a Saudi resident can be a major headache."
         }
     ];
 

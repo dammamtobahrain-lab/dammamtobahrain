@@ -176,8 +176,8 @@ const locationData = {
 
     'riyadh': {
         title: 'RIYADH TO BAHRAIN TAXI',
-        metaTitle: 'Riyadh to Bahrain Taxi | Long-Distance Luxury Transfer',
-        metaDescription: 'Premium taxi from Riyadh to Bahrain. 400km luxury ride as an alternative to flying. Rest stops included.',
+        metaTitle: 'Riyadh to Bahrain by Car | Private Taxi via King Fahd Causeway',
+        metaDescription: 'Riyadh to Bahrain by car: about 400 km and 4 to 4.5 hours by private taxi via the King Fahd Causeway. Door-to-door, rest stops on request.',
         description: 'Travel from the capital to Bahrain in complete comfort. Our long-distance fleet ensures a relaxing 4-hour journey across the Kingdom\'s highways.',
         longText: `<p>The drive from Riyadh to Bahrain is a significant journey, spanning approximately 400 kilometers through the desert landscape of Saudi Arabia's Eastern Province. For those who prefer not to fly or cannot find a suitable flight, our luxury taxi service offers a viable and comfortable alternative.</p>
 <h3>The Alternative to Flying</h3>

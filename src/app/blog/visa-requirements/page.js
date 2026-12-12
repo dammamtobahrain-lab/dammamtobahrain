@@ -114,6 +114,24 @@ export default function VisaGuidePage() {
                         </ul>
                     </div>
 
+                    {/* Early booking prompt for visa readers */}
+                    <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '1rem', background: '#0b2545', color: '#fff', borderRadius: '12px', padding: '1.25rem 1.5rem', marginBottom: '2.5rem' }}>
+                        <div style={{ flex: '1 1 320px' }}>
+                            <strong style={{ display: 'block', fontSize: '1rem', marginBottom: '0.25rem' }}>Visa sorted? Let us handle the drive.</strong>
+                            <span style={{ fontSize: '0.88rem', color: 'rgba(255,255,255,0.8)' }}>Door-to-door taxi from Dammam, Khobar or Dhahran to Bahrain. Toll included, no car insurance or vehicle papers needed.</span>
+                        </div>
+                        <a
+                            href={`${WHATSAPP_URL}?text=${encodeURIComponent('Hi, I am reading your Bahrain visa guide and need a taxi from Saudi Arabia to Bahrain.')}`}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="btn btn-whatsapp"
+                            data-track="quote_start"
+                            data-track-label="Visa guide top CTA"
+                        >
+                            Get a Taxi Quote on WhatsApp
+                        </a>
+                    </div>
+
                     {/* Visa Table */}
                     <div style={{ marginBottom: '2.5rem' }}>
                         <h2 style={{ fontSize: '1.1rem', fontWeight: '800', marginBottom: '1rem', textTransform: 'uppercase' }}>Full Visa Requirements Table</h2>
