@@ -6,10 +6,11 @@ import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import { WHATSAPP_URL } from '@/config/contact';
 import { CURRENT_YEAR } from '@/config/site';
 import PageHero from '@/components/ui/PageHero';
+import FareTable from '@/components/sections/FareTable';
 
 export const metadata = {
     title: `Dammam to Bahrain Taxi Cost ${CURRENT_YEAR} | Fares & What's Included`,
-    description: "How to get a fixed taxi price from Dammam, Khobar, Jubail or Riyadh to Bahrain: what's included, how the causeway toll works and how to book.",
+    description: "Dammam to Bahrain taxi cost: sedan from 400 SAR, SUV or van from 500 SAR; Khobar from 350 SAR, Jubail from 500, Riyadh from 1,250. Toll included.",
 };
 
 const routes = [
@@ -36,16 +37,18 @@ export default function CostGuide() {
             }} />
             <PageHero
                 label="Price Guide"
-                title="How to Get a Quote for Your Dammam to Bahrain Taxi (2026 Guide)"
-                subtitle="What affects the fare and how to get a fixed price on WhatsApp in a few minutes."
+                title="Dammam to Bahrain Taxi Cost (2026 Guide)"
+                subtitle="Starting fares by city and vehicle, what is included, and how to get your fixed price on WhatsApp."
             />
 
             <div className="section">
                 <div className="container" style={{ maxWidth: '800px' }}>
                     <p className="lead" style={{ fontSize: '1.2rem', lineHeight: '1.8', color: '#555', marginBottom: '2rem' }}>
-                        Traveling between Saudi Arabia and Bahrain is seamless when you book a fixed-price private taxi.
-                        Getting an instant quote is simple — just send us your pickup city, vehicle type, and travel date on WhatsApp and we'll reply immediately with your fixed price.
+                        A private taxi from Dammam to Bahrain costs from 400 SAR for a sedan and 500 SAR for an SUV or van, per vehicle, one way.
+                        From Al Khobar or Dhahran it starts at 350 SAR. The causeway toll is included, and the same fares apply from Bahrain back to Saudi Arabia.
                     </p>
+
+                    <FareTable title="Saudi Arabia to Bahrain Taxi Fares (2026)" />
 
                     <div style={{ background: '#f0fdf4', border: '2px solid #25D366', borderRadius: '12px', padding: '1.5rem', marginBottom: '2rem', textAlign: 'center' }}>
                         <h2 style={{ color: '#166534', fontSize: '1.2rem', marginBottom: '0.5rem' }}>Get Your Price Instantly</h2>

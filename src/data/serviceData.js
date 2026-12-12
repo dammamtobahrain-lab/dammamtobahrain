@@ -140,7 +140,7 @@ const serviceData = {
             },
             {
                 question: 'What is the fare for a family taxi to Bahrain?',
-                answer: 'Family SUV rates available on request for a one-way trip from Al Khobar to Bahrain. This covers the full-size SUV, car seats, and causeway tolls. Van rates for larger families start. Prices are fixed — no surge pricing regardless of traffic.'
+                answer: 'A family SUV or 7-seater van from Al Khobar to Bahrain starts from 400 SAR one way (from Dammam, 500 SAR). This covers the vehicle, child seats on request, and the causeway toll. Prices are fixed, with no surge pricing regardless of traffic.'
             },
             {
                 question: 'Can children cross the causeway without both parents?',
@@ -558,8 +558,8 @@ const serviceData = {
     'khobar-to-bahrain': {
         slug: 'khobar-to-bahrain',
         title: 'KHOBAR TO BAHRAIN TAXI',
-        metaTitle: 'Khobar to Bahrain Taxi | Premium Causeway Transfer Service',
-        metaDescription: 'Book a premium taxi from Khobar to Bahrain, or a return trip from Bahrain to Khobar. Door-to-door service, luxury fleet (Lexus/GMC), and experienced drivers.',
+        metaTitle: 'Khobar to Bahrain Taxi Fare | Sedan 350 SAR, SUV 400 SAR',
+        metaDescription: 'Khobar to Bahrain taxi fares: sedan from 350 SAR, SUV or van from 400 SAR, causeway toll included. Door-to-door both ways, booked on WhatsApp.',
         description: 'The most convenient way to travel from Al Khobar to Bahrain. Private, door-to-door taxi service with professional drivers who navigate the King Fahd Causeway efficiently.',
         longText: `<h2>Premium Taxi Service: Al Khobar to Bahrain</h2>
 <p>For residents of Al Khobar and Dhahran, a trip to Bahrain is a regular occurrence — whether for weekend leisure, shopping, or business. Our dedicated Khobar to Bahrain taxi service transforms this routine journey into a premium experience. Forget about driving yourself, finding parking, or dealing with causeway insurance. We handle everything.</p>
@@ -594,7 +594,7 @@ const serviceData = {
         faqs: [
             {
                 question: 'How much is a taxi from Khobar to Bahrain?',
-                answer: 'Our standard sedan fare from Al Khobar to Bahrain available on request. This is a fixed rate including the causeway toll. SUV fares available on request.'
+                answer: 'A private taxi from Al Khobar to Bahrain starts from 350 SAR for a sedan and 400 SAR for an SUV or 7-seater van, per vehicle, one way. The causeway toll is included, and your final price is confirmed on WhatsApp before you book.'
             },
             {
                 question: 'How long does the trip take?',
@@ -775,7 +775,7 @@ const serviceData = {
         slug: 'bahrain-to-dammam',
         title: 'BAHRAIN TO DAMMAM TAXI',
         metaTitle: 'Bahrain to Dammam Taxi – Price, Airport & Private Transfer',
-        metaDescription: 'Book a private Bahrain to Dammam taxi with door-to-door pickup from Manama, Juffair, Seef or Bahrain Airport.',
+        metaDescription: 'Private Bahrain to Dammam taxi from 400 SAR (sedan) or 500 SAR (SUV or van); to Khobar or Dhahran from 350 SAR. Pickup from Manama, Seef or BAH airport.',
         description: "Book a private Bahrain to Dammam taxi with door-to-door pickup anywhere in Bahrain and direct drop-off in Dammam, Al Khobar, Dhahran or Dammam Airport. Your driver handles the cross-border journey via King Fahd Causeway, in a vehicle matched to your group and luggage. Request a fixed quote before booking.",
         longText: `<h2>Bahrain to Dammam Taxi Service</h2>
 <p>Heading back to the Eastern Province from Bahrain? Our Bahrain to Dammam taxi service is built specifically for the return leg of the crossing — private, door-to-door, and priced before you travel.</p>
@@ -790,7 +790,7 @@ const serviceData = {
 <p>Landing at Bahrain International Airport? We track your flight and meet you at arrivals, then drive you directly to Dammam, Khobar, Dhahran, or on to Dammam Airport (DMM) for a connecting flight. See the full <a href="/services/bahrain-airport-to-dammam/" style="color:var(--color-primary);font-weight:700;text-decoration:underline;">Bahrain Airport to Dammam transfer details →</a></p>
 
 <h2>Bahrain to Dammam Taxi Price</h2>
-<p>Fares depend on your exact pickup point in Bahrain, destination in Saudi Arabia, vehicle type, passenger count, and whether you're booking one-way or round-trip. Message us on WhatsApp with these details for a fixed quote before you travel — the causeway toll is included in every fare. For a full breakdown of what affects Saudi–Bahrain taxi pricing, see our <a href="/blog/cost-guide-2026" style="color:var(--color-primary);font-weight:700;text-decoration:underline;">2026 Cost Guide →</a></p>
+<p>Fares start from 400 SAR to Dammam and 350 SAR to Al Khobar or Dhahran (sedan, one way), and depend on your exact pickup point in Bahrain, vehicle type, passenger count, and whether you're booking one-way or round-trip. Message us on WhatsApp with these details for a fixed quote before you travel — the causeway toll is included in every fare. For a full breakdown of what affects Saudi–Bahrain taxi pricing, see our <a href="/blog/cost-guide-2026" style="color:var(--color-primary);font-weight:700;text-decoration:underline;">2026 Cost Guide →</a></p>
 
 <h2>How Long Does Bahrain to Dammam Take?</h2>
 <p>Typical journey time is approximately 45–90 minutes, depending on causeway traffic and border processing at the time you travel. Border crossings aren't fully predictable, so treat this as a guide rather than a guarantee.</p>
@@ -833,7 +833,7 @@ const serviceData = {
         faqs: [
             {
                 question: 'How much is a taxi from Bahrain to Dammam?',
-                answer: 'Fares depend on your exact pickup point in Bahrain, destination in Saudi Arabia, vehicle type, and passenger count. Message us on WhatsApp with these details for a fixed quote — the causeway toll is included.'
+                answer: 'A private taxi from Bahrain to Dammam starts from 400 SAR (sedan) and 500 SAR (SUV or 7-seater van), per vehicle, one way. To Al Khobar or Dhahran it starts from 350 SAR (sedan) and 400 SAR (SUV or van). The causeway toll is included; message us on WhatsApp to confirm the final price for your pickup address.'
             },
             {
                 question: 'How long does Bahrain to Dammam take?',
@@ -853,7 +853,7 @@ const serviceData = {
             },
             {
                 question: 'Do you also serve Khobar and Dhahran?',
-                answer: 'Yes, drop-off in Al Khobar and Dhahran is available at the same rate structure as Dammam — let us know your exact destination when requesting a quote.'
+                answer: 'Yes. Drop-off in Al Khobar or Dhahran starts from 350 SAR (sedan) and 400 SAR (SUV or van), slightly less than Dammam because the distance is shorter. Let us know your exact destination when requesting a quote.'
             },
             {
                 question: 'Is the Bahrain to Dammam taxi private?',

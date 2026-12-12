@@ -6,6 +6,7 @@ import {
 } from 'lucide-react';
 import LeadForm from '@/components/LeadForm';
 import { WHATSAPP_URL } from '@/config/contact';
+import { fromFare } from '@/config/fares';
 import heroImage from '../../../public/images/hero.png';
 
 const quoteLink = (text) => `${WHATSAPP_URL}?text=${encodeURIComponent(text)}`;
@@ -130,7 +131,10 @@ export function RoutesSection() {
                         <Link key={r.slug} href={`/locations/${r.slug}/`} className="h-city">
                             <span className="h-city-icon"><MapPin size={18} /></span>
                             <span className="h-city-name">{r.name}</span>
-                            <span className="h-city-time"><Clock size={14} /> {r.time}</span>
+                            <span className="h-city-meta">
+                                <span className="h-city-time"><Clock size={14} /> {r.time}</span>
+                                {fromFare(r.slug) && <span className="h-city-fare">from {fromFare(r.slug).toLocaleString('en-US')} SAR</span>}
+                            </span>
                         </Link>
                     ))}
                 </div>

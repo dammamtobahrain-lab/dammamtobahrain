@@ -12,6 +12,8 @@ import RelatedGuide from '@/components/sections/RelatedGuide';
 import LeadForm from '@/components/LeadForm';
 import { WHATSAPP_URL } from '@/config/contact';
 import PageHero from '@/components/ui/PageHero';
+import FareTable from '@/components/sections/FareTable';
+import { fromFare } from '@/config/fares';
 
 const data = serviceData['bahrain-to-dammam'];
 
@@ -24,7 +26,12 @@ export const metadata = {
 export default function BahrainToDammamPage() {
     return (
         <>
-        <PageHero title="Bahrain to Dammam Taxi – Private Cross-Border Transfer" label="Service" />
+        <PageHero
+            title="Bahrain to Dammam Taxi – Private Cross-Border Transfer"
+            label="Service"
+            subtitle="Door-to-door from Manama, Juffair, Seef or Bahrain Airport to Dammam, Khobar or Dhahran. Around 1.5 to 2 hours including the border, causeway toll included."
+            facts={{ origin: 'Bahrain', time: '1.5-2 hrs incl. border', fare: `From ${fromFare('al-khobar')} SAR` }}
+        />
         <div className="section">
             <div className="container">
 
@@ -34,6 +41,8 @@ export default function BahrainToDammamPage() {
                         <p className="lead-text">
                             {data.description}
                         </p>
+
+                        <FareTable slugs={['dammam', 'al-khobar', 'dhahran']} reverse title="Bahrain to Dammam Taxi Fares" />
 
                         <div style={{ margin: '2rem 0' }}>
                             <LeadForm defaultPickup="Bahrain" defaultDestination="Dammam, Saudi Arabia" title="Get Your Bahrain to Dammam Quote" />

@@ -6,8 +6,8 @@
 const locationData = {
     'al-khobar': {
         title: 'AL KHOBAR TO BAHRAIN TAXI',
-        metaTitle: 'Al Khobar to Bahrain Taxi | #1 Causeway Transfer Service',
-        metaDescription: 'Book a premium taxi from Al Khobar to Bahrain. Door-to-door private transfers via King Fahd Causeway. 24/7 service, fixed rates.',
+        metaTitle: 'Al Khobar to Bahrain Taxi | From 350 SAR, Toll Included',
+        metaDescription: 'Private taxi from Al Khobar to Bahrain from 350 SAR (sedan) or 400 SAR (SUV or van). Door-to-door via King Fahd Causeway, toll included, 24/7.',
         description: 'The preferred choice for residents and business travelers. Our Al Khobar to Bahrain taxi service offers doorstep pickup from all major districts including Rakkah, Al Ulaya, Corniche, and Dhahran.',
         longText: `<p>The journey from Al Khobar to Bahrain is one of the most frequent cross-border commutes in the Gulf region. Situated just minutes away from the King Fahd Causeway, Al Khobar serves as the primary gateway to the island nation of Bahrain. Whether you are traveling for a weekend getaway, a business meeting in Manama's financial district, or catching a flight from Bahrain International Airport (BAH), our taxi service provides the most convenient solution.</p>
 <h3>Why Choose a Private Taxi from Al Khobar?</h3>
@@ -37,7 +37,7 @@ const locationData = {
         expertOpinion: 'Having operated the Al Khobar to Bahrain route since our founding, this is our flagship service. We know every traffic pattern on the causeway — from the Thursday evening rush when half of Khobar heads to Bahrain for the weekend, to the quieter Tuesday morning crossings. Our tip: departing before 3 PM on Thursdays or after 9 PM can save you up to 90 minutes of waiting at the border.',
         faqs: [
             { question: 'How long does it take from Al Khobar to Bahrain?', answer: 'On a normal day, the journey takes 45-60 minutes including border crossing. During peak hours (Thursday evenings, Saturday afternoons), it can take 2-3 hours due to causeway traffic.' },
-            { question: 'What is the fare from Al Khobar to Bahrain?', answer: 'Our standard sedan fare available on request for a one-way trip to Manama. SUV rates start. Prices are fixed and include causeway tolls.' },
+            { question: 'What is the fare from Al Khobar to Bahrain?', answer: 'A one-way trip from Al Khobar to Manama starts from 350 SAR for a sedan and 400 SAR for an SUV or van, per vehicle. Prices are fixed and include the causeway toll.' },
             { question: 'Can you pick me up from any address in Al Khobar?', answer: 'Yes, we offer door-to-door pickup from any residential address, hotel, or office in Al Khobar, Dhahran, and surrounding areas.' },
             { question: 'Do I need a visa to cross into Bahrain?', answer: 'GCC nationals do not need a visa. Citizens of the US, UK, EU, and many other countries can obtain a Bahrain eVisa online or a visa on arrival at the causeway border. Check Bahrain\'s official visa requirements for your nationality.' },
             { question: 'What happens during the border crossing?', answer: 'You will pass through Saudi exit immigration, then drive across the causeway to Bahrain entry immigration. Our drivers handle the vehicle procedures. You may need to briefly exit the vehicle at the Bahrain passport counter depending on your nationality.' },
@@ -67,7 +67,7 @@ const locationData = {
     'dammam': {
         title: 'DAMMAM TO BAHRAIN TAXI',
         metaTitle: 'Dammam to Bahrain Taxi – Price, Travel Time & Booking',
-        metaDescription: 'Book a private Dammam to Bahrain taxi via King Fahd Causeway. Door-to-door transfers, fixed fares, sedan, SUV and 7-seater options. Get a quote on WhatsApp.',
+        metaDescription: 'Private Dammam to Bahrain taxi from 400 SAR (sedan) or 500 SAR (SUV or 7-seater van). Door-to-door via King Fahd Causeway, toll included.',
         description: 'Executive transport from the capital of the Eastern Province. We cover Dammam city, King Fahd International Airport (DMM), and all residential districts for seamless Bahrain transfers.',
         longText: `<p>Dammam, the capital of Saudi Arabia's Eastern Province, is a major hub for both business and leisure travelers heading to Bahrain. Whether you are departing from King Fahd International Airport (DMM) after an international flight or from your home in one of Dammam's vibrant neighborhoods, our taxi service provides the most reliable connection to Bahrain via the King Fahd Causeway.</p>
 <h3>Why Land in Dammam for Bahrain?</h3>
@@ -124,7 +124,7 @@ const locationData = {
     'jubail': {
         title: 'JUBAIL TO BAHRAIN TAXI',
         metaTitle: 'Jubail to Bahrain Taxi | Industrial City Executive Transfers',
-        metaDescription: 'Reliable taxi from Jubail Industrial City to Bahrain. Corporate rates for Aramco, SABIC, and Royal Commission workers. SUVs available..',
+        metaDescription: 'Private taxi from Jubail to Bahrain from 500 SAR (sedan) or 700 SAR (SUV). Door-to-door for Aramco, SABIC and Royal Commission staff, toll included.',
         description: 'Reliable executive transport from Jubail Industrial City to Bahrain. We cater to corporate clients, engineers, and families needing safe passage for the 155km journey.',
         longText: `<p>Jubail Industrial City is the industrial heartbeat of the Kingdom, home to major operations by Saudi Aramco, SABIC, and dozens of international engineering firms. But it is also a considerable distance from leisure hubs. The trip from Jubail to Bahrain is a popular route for expatriates and locals looking to spend their weekend in a more relaxed environment or needing to catch international flights from Bahrain Airport.</p>
 <h3>A Comfortable Long-Distance Ride</h3>
@@ -177,7 +177,7 @@ const locationData = {
     'riyadh': {
         title: 'RIYADH TO BAHRAIN TAXI',
         metaTitle: 'Riyadh to Bahrain by Car | Private Taxi via King Fahd Causeway',
-        metaDescription: 'Riyadh to Bahrain by car: about 400 km and 4 to 4.5 hours by private taxi via the King Fahd Causeway. Door-to-door, rest stops on request.',
+        metaDescription: 'Riyadh to Bahrain by car: about 400 km and 4 to 4.5 hours. Private taxi from 1,250 SAR (sedan) or 1,500 SAR (SUV), causeway toll included.',
         description: 'Travel from the capital to Bahrain in complete comfort. Our long-distance fleet ensures a relaxing 4-hour journey across the Kingdom\'s highways.',
         longText: `<p>The drive from Riyadh to Bahrain is a significant journey, spanning approximately 400 kilometers through the desert landscape of Saudi Arabia's Eastern Province. For those who prefer not to fly or cannot find a suitable flight, our luxury taxi service offers a viable and comfortable alternative.</p>
 <h3>The Alternative to Flying</h3>
@@ -283,7 +283,7 @@ const locationData = {
     'dhahran': {
         title: 'DHAHRAN TO BAHRAIN TAXI',
         metaTitle: 'Dhahran to Bahrain Taxi | Private Saudi–Bahrain Transfer',
-        metaDescription: 'Book a private Dhahran to Bahrain taxi for Aramco, KFUPM, business and residential pickups. Door-to-door service, multiple vehicles and fixed quotes.',
+        metaDescription: 'Private Dhahran to Bahrain taxi from 350 SAR (sedan) or 400 SAR (SUV or van). Pickups from Aramco, KFUPM and homes, causeway toll included.',
         description: 'Private Dhahran to Bahrain taxi service for Saudi Aramco employees, KFUPM students and faculty, business travelers, families and residents across Dhahran. Door-to-door transfers to destinations throughout Bahrain.',
         longText: `<p>Dhahran is home to Saudi Aramco headquarters and the King Fahd University of Petroleum and Minerals (KFUPM). It's one of the closest major Saudi urban areas to the King Fahd Causeway, making it a convenient starting point for Bahrain travel.</p>
 <h3>Saudi Aramco Pickup</h3>

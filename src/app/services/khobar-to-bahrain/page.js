@@ -12,6 +12,8 @@ import RelatedGuide from '@/components/sections/RelatedGuide';
 import LeadForm from '@/components/LeadForm';
 import { WHATSAPP_URL } from '@/config/contact';
 import PageHero from '@/components/ui/PageHero';
+import FareTable from '@/components/sections/FareTable';
+import { fromFare } from '@/config/fares';
 
 export const metadata = {
     title: serviceData['khobar-to-bahrain'].metaTitle,
@@ -23,7 +25,11 @@ export default function KhobarToBahrainPage() {
 
     return (
         <>
-        <PageHero title={data.title} label="Service" />
+        <PageHero
+            title={data.title}
+            label="Service"
+            facts={{ origin: 'Al Khobar', time: '45-60 min', fare: `From ${fromFare('al-khobar')} SAR` }}
+        />
         <div className="section">
             <div className="container">
 
@@ -33,6 +39,8 @@ export default function KhobarToBahrainPage() {
                         <p className="lead-text">
                             {data.description}
                         </p>
+
+                        <FareTable slugs={['al-khobar', 'dhahran']} title="Khobar to Bahrain Taxi Fares" />
 
                         <div style={{ margin: '2rem 0' }}>
                             <LeadForm defaultPickup="Al Khobar, Saudi Arabia" defaultDestination="Bahrain" title="Get Your Khobar to Bahrain Quote" />

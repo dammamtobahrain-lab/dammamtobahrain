@@ -1,10 +1,11 @@
 import Link from 'next/link';
 import { WHATSAPP_URL } from '@/config/contact';
 import PageHero from '@/components/ui/PageHero';
+import FareTable from '@/components/sections/FareTable';
 
 export const metadata = {
-    title: 'Get a Quote | Dammam to Bahrain Taxi Price',
-    description: 'Get a personalised quote for your Saudi Arabia to Bahrain transfer. Al Khobar, Dammam, Jubail, Riyadh and 40+ cities. No hidden fees, causeway toll included.',
+    title: 'Dammam to Bahrain Taxi Prices | Fares From 350 SAR',
+    description: 'Saudi Arabia to Bahrain taxi prices: Khobar from 350 SAR, Dammam from 400 SAR, Jubail from 500 SAR, Riyadh from 1,250 SAR. Causeway toll included.',
     alternates: { canonical: '/fare-calculator/' },
 };
 
@@ -29,13 +30,18 @@ export default function GetQuotePage() {
     return (
         <>
             <PageHero
-                label="INSTANT PRICING"
-                title="Get a Quote"
-                subtitle="Tell us your pickup city, vehicle type, and travel date — we'll send you a fixed price instantly on WhatsApp."
+                label="Prices"
+                title="Saudi Arabia to Bahrain Taxi Prices"
+                subtitle="Starting fares per vehicle, one way, with the causeway toll included. Tell us your pickup address and date for your fixed price on WhatsApp."
             />
 
             <div className="section" style={{ background: '#f9f9f9' }}>
                 <div className="container" style={{ maxWidth: '800px' }}>
+
+                    <FareTable title="Starting Fares to Bahrain" />
+                    <p style={{ fontSize: '0.85rem', color: '#555', margin: '-1rem 0 2rem' }}>
+                        Travelling from Bahrain? The same fares apply in the other direction. Other pickup cities and airport transfers are quoted on WhatsApp.
+                    </p>
 
                     {/* Main CTA Card */}
                     <div style={{ background: 'white', borderRadius: '16px', padding: '2.5rem', boxShadow: '0 4px 30px rgba(0,0,0,0.08)', border: '1px solid #eee', textAlign: 'center', marginBottom: '2rem' }}>
@@ -75,7 +81,7 @@ export default function GetQuotePage() {
                             ))}
                         </div>
                         <p style={{ marginTop: '1rem', marginBottom: 0, fontSize: '0.85rem', color: '#555' }}>
-                            We don't publish blanket rates because these factors change the fare — tell us your details on WhatsApp and we'll reply with a single fixed price, all-inclusive.
+                            The table above shows starting fares; these factors decide your final price. Tell us your details on WhatsApp and we'll reply with a single fixed price, all-inclusive.
                         </p>
                     </div>
 

@@ -85,7 +85,7 @@ const destinationData = {
             },
             {
                 question: 'What is the fare from Saudi Arabia to Juffair?',
-                answer: 'Our standard sedan fare to Juffair available on request from Al Khobar/Dhahran, and on request from Dammam. SUV rates start. All fares are fixed and include causeway tolls. No hidden charges or surge pricing.'
+                answer: 'A sedan to Juffair starts from 350 SAR from Al Khobar or Dhahran and 400 SAR from Dammam; an SUV or van starts from 400 SAR and 500 SAR. All fares are per vehicle, fixed, and include the causeway toll, with no surge pricing.'
             },
             {
                 question: 'Do you offer late-night pickups from Juffair back to Saudi Arabia?',
@@ -439,7 +439,7 @@ const destinationData = {
             },
             {
                 question: 'What is the fare to Amwaj Islands from Saudi Arabia?',
-                answer: 'Sedan fares to Amwaj Islands available on request from Al Khobar/Dhahran, and on request from Dammam. SUV service starts. Round-trip bookings receive a discounted return rate. All fares include causeway tolls with no hidden charges.'
+                answer: 'A sedan to Amwaj Islands starts from 350 SAR from Al Khobar or Dhahran and 400 SAR from Dammam; an SUV or van starts from 400 SAR and 500 SAR. Round-trip bookings receive a discounted return rate. All fares include causeway tolls with no hidden charges.'
             },
             {
                 question: 'Can I book a taxi just for dinner at The Lagoon and back?',

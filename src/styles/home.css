@@ -153,6 +153,8 @@
   display: inline-flex; align-items: center; gap: 0.25rem;
   font-size: 0.8rem; color: var(--color-text-muted); white-space: nowrap;
 }
+.h-city-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
+.h-city-fare { font-size: 0.78rem; font-weight: 700; color: var(--color-accent); white-space: nowrap; }
 @media (max-width: 960px) {
   .h-direction-grid, .h-city-grid { grid-template-columns: 1fr 1fr; }
 }

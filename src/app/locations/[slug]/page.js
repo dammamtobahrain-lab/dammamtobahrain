@@ -15,6 +15,8 @@ import NearbyAreas from '@/components/sections/NearbyAreas';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import { WHATSAPP_URL } from '@/config/contact';
 import { OG_IMAGE } from '@/config/site';
+import FareTable from '@/components/sections/FareTable';
+import { FARES, fromFare, fareSentence } from '@/config/fares';
 
 export function generateStaticParams() {
     return Object.keys(locationData).map((slug) => ({ slug }));
@@ -61,6 +63,19 @@ export default async function LocationPage({ params }) {
 
     const cityName = location.title.replace(/ TO BAHRAIN.*| TO SAUDI.*| SERVICE AREA.*/, '').replace('GUIDE: ', '').replace('DESTINATION: ', '');
     const displayCity = cityName.toLowerCase().replace(/\b\w/g, c => c.toUpperCase());
+    const hasFare = Boolean(FARES[slug]);
+    const startFare = fromFare(slug);
+    // Price FAQ answers were made generic when prices were hidden; restore a real answer where a fare is published.
+    const priceAnswer = hasFare ? `${fareSentence(slug)} Message us on WhatsApp to confirm the final price for your pickup address and travel time.` : null;
+    const faqs = (location.faqs || []).map((q) => (
+        hasFare && /customized, all-inclusive rates|Contact via WhatsApp for a quote|fare available on request|rates start\./.test(q.answer)
+            ? { ...q, answer: priceAnswer }
+            : q
+    ));
+    // Make sure every priced route answers the price question first.
+    if (hasFare && !faqs.some((q) => /\bSAR\b/.test(q.answer) && /price|fare|cost|much/i.test(q.question))) {
+        faqs.unshift({ question: `How much is a taxi from ${displayCity} to Bahrain?`, answer: priceAnswer });
+    }
 
     return (
         <>
@@ -69,7 +84,7 @@ export default async function LocationPage({ params }) {
                 type="location"
                 data={{
                     coordinates: location.coordinates,
-                    faqs: location.faqs,
+                    faqs,
                     breadcrumbs: [
                         { name: 'Home', href: '/' },
                         { name: 'Locations', href: '/locations/' },
@@ -89,7 +104,7 @@ export default async function LocationPage({ params }) {
                 label="SERVICE AREA"
                 ctaText="Get a Quote on WhatsApp"
                 ctaLink={`${WHATSAPP_URL}?text=${encodeURIComponent(`Hi, I'd like a quote for a taxi from ${location.sidebarStats?.origin || displayCity} to Bahrain.`)}`}
-                facts={location.sidebarStats}
+                facts={{ ...location.sidebarStats, fare: startFare ? `From ${startFare} SAR` : undefined }}
             />
 
             {/* Trust Bar */}
@@ -106,6 +121,10 @@ export default async function LocationPage({ params }) {
                                 <p style={{ fontSize: '0.95rem', marginBottom: '2rem', borderBottom: '1px solid var(--color-border)', paddingBottom: '1.5rem', color: 'var(--color-primary)', lineHeight: '1.6' }}>
                                     {location.description}
                                 </p>
+
+                                {hasFare && (
+                                    <FareTable slugs={[slug]} title={`${displayCity} to Bahrain Taxi Fares`} />
+                                )}
 
                                 {/* Long Form Content */}
                                 <div
@@ -159,6 +178,7 @@ export default async function LocationPage({ params }) {
                                     <li><strong>Dest:</strong> {location.sidebarStats?.destination || 'Bahrain'}</li>
                                     <li><strong>Distance:</strong> {location.sidebarStats?.distance}</li>
                                     <li><strong>Time:</strong> {location.sidebarStats?.time}</li>
+                                    {startFare && <li><strong>Price:</strong> from {startFare} SAR</li>}
                                     <li>
                                         <Link
                                             href={`${WHATSAPP_URL}?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20taxi%20from%20${encodeURIComponent(location.sidebarStats?.origin || displayCity)}%20to%20Bahrain.`}
@@ -227,10 +247,10 @@ export default async function LocationPage({ params }) {
             )}
 
             {/* FAQ Section */}
-            {location.faqs && location.faqs.length > 0 && (
+            {faqs.length > 0 && (
                 <div className="section" style={{ background: '#fafafa', padding: '4rem 0' }}>
                     <div className="container" style={{ maxWidth: '800px' }}>
-                        <PageFAQ faqs={location.faqs} cityName={displayCity} />
+                        <PageFAQ faqs={faqs} cityName={displayCity} />
                     </div>
                 </div>
             )}

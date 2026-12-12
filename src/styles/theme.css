@@ -411,3 +411,28 @@ footer p { color: #b8c4d6 !important; }
   background: var(--color-background-alt);
   top: 96px;
 }
+
+/* ---------- Fare table ---------- */
+.fare-block { margin: 2rem 0; }
+.fare-title { font-size: 1.25rem; font-weight: 800; color: var(--color-primary); margin: 0 0 0.85rem; }
+.fare-scroll { overflow-x: auto; border: 1px solid var(--color-border, #e3e8ef); border-radius: 12px; background: #fff; }
+.fare-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; min-width: 480px; }
+.fare-table th, .fare-table td { padding: 0.8rem 1rem; text-align: left; border-bottom: 1px solid var(--color-border, #e3e8ef); }
+.fare-table thead th { background: var(--color-primary, #0b2545); color: #fff; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.02em; }
+.fare-table thead th small { display: block; font-weight: 500; opacity: 0.75; font-size: 0.72rem; letter-spacing: 0; }
+.fare-table tbody th { font-weight: 700; color: var(--color-primary, #0b2545); white-space: nowrap; }
+.fare-table tbody tr:last-child th, .fare-table tbody tr:last-child td { border-bottom: 0; }
+.fare-table tbody tr:nth-child(even) { background: #f8fafc; }
+.fare-table strong { color: var(--color-primary, #0b2545); white-space: nowrap; }
+.fare-from { font-size: 0.75rem; color: #64748b; }
+.fare-ask { color: #16a34a; font-weight: 700; text-decoration: underline; }
+.fare-note { font-size: 0.8rem; color: #64748b; margin: 0.6rem 0 0; }
+/* Let grid columns shrink so wide tables scroll inside .fare-scroll instead of stretching the page */
+.content-main-col, .content-sidebar-col, .content-layout > *, .content-main { min-width: 0; }
+@media (max-width: 600px) {
+  .fare-table { min-width: 0 !important; font-size: 0.85rem; }
+  .fare-table th, .fare-table td { padding: 0.65rem 0.5rem; }
+  .fare-table thead th small { display: none; }
+  .fare-table tbody th { white-space: normal; }
+  .fare-from { display: none; }
+}

@@ -12,7 +12,7 @@ export default function SchemaMarkup({ type, data }) {
             description: 'Premium executive taxi and private car service connecting Saudi Arabia and Bahrain via the King Fahd Causeway. Fixed rates, professional chauffeurs, and 24/7 availability.',
             url: 'https://dammamtobahrain.com',
             telephone: `+${WHATSAPP_NUMBER}`,
-            priceRange: 'SAR 250 - SAR 1500',
+            priceRange: 'SAR 350 - SAR 1500',
             image: 'https://dammamtobahrain.com/images/hero.png',
             address: {
                 '@type': 'PostalAddress',

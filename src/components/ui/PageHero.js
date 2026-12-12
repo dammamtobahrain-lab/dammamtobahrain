@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { MessageCircle, MapPin, Clock, Route } from "lucide-react";
+import { MessageCircle, MapPin, Clock, Route, Tag } from "lucide-react";
 import { WHATSAPP_URL } from '@/config/contact';
 import heroImage from '../../../public/images/hero.png';
 
@@ -24,6 +24,7 @@ export default function PageHero({
         facts.origin && { icon: MapPin, text: `From ${facts.origin}` },
         facts.distance && { icon: Route, text: facts.distance.replace(/KM$/i, 'km') },
         facts.time && { icon: Clock, text: facts.time },
+        facts.fare && { icon: Tag, text: facts.fare },
     ].filter(Boolean) : [];
 
     return (
