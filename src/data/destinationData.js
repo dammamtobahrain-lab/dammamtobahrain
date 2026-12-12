@@ -127,7 +127,7 @@ const destinationData = {
     'bahrain-airport': {
         slug: 'bahrain-airport',
         title: 'TAXI TO BAHRAIN AIRPORT (BAH)',
-        metaTitle: 'Taxi to Bahrain Airport (BAH) | Transfers from Saudi Arabia',
+        metaTitle: 'Taxi to Bahrain Airport (BAH) from Khobar & Dammam | From 400 SAR',
         metaDescription: 'Taxi to Bahrain International Airport (BAH) from Dammam, Al Khobar or Dhahran: sedan from 400 SAR, SUV from 500 SAR, causeway toll included.',
         description: 'Bahrain International Airport (BAH) is the island kingdom\'s sole international gateway, serving millions of passengers annually with connections to Europe, Asia, Africa, and the Americas. Our airport transfer service provides stress-free, timed pickups and drop-offs coordinated with your flight schedule.',
         longText: `<h2>Reliable Taxi Transfers to Bahrain International Airport</h2>

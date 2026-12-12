@@ -436,3 +436,5 @@ footer p { color: #b8c4d6 !important; }
   .fare-table tbody th { white-space: normal; }
   .fare-from { display: none; }
 }
+.fare-bhd { display: block; font-size: 0.72rem; color: #64748b; font-weight: 500; }
+@media (max-width: 600px) { .fare-table strong { font-size: 0.8rem; } .fare-table th, .fare-table td { padding: 0.6rem 0.4rem; } .fare-bhd { font-size: 0.68rem; } }

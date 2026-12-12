@@ -774,7 +774,7 @@ const serviceData = {
     'bahrain-to-dammam': {
         slug: 'bahrain-to-dammam',
         title: 'BAHRAIN TO DAMMAM TAXI',
-        metaTitle: 'Bahrain to Dammam Taxi – Price, Airport & Private Transfer',
+        metaTitle: 'Bahrain to Dammam Taxi | From 400 SAR (40 BHD), Toll Included',
         metaDescription: 'Private Bahrain to Dammam taxi from 400 SAR (sedan) or 500 SAR (SUV or van); to Khobar or Dhahran from 350 SAR. Pickup from Manama, Seef or BAH airport.',
         description: "Book a private Bahrain to Dammam taxi with door-to-door pickup anywhere in Bahrain and direct drop-off in Dammam, Al Khobar, Dhahran or Dammam Airport. Your driver handles the cross-border journey via King Fahd Causeway, in a vehicle matched to your group and luggage. Request a fixed quote before booking.",
         longText: `<h2>Bahrain to Dammam Taxi Service</h2>
@@ -833,7 +833,7 @@ const serviceData = {
         faqs: [
             {
                 question: 'How much is a taxi from Bahrain to Dammam?',
-                answer: 'A private taxi from Bahrain to Dammam starts from 400 SAR (sedan) and 500 SAR (SUV or 7-seater van), per vehicle, one way. To Al Khobar or Dhahran it starts from 350 SAR (sedan) and 400 SAR (SUV or van). The causeway toll is included; message us on WhatsApp to confirm the final price for your pickup address.'
+                answer: 'A private taxi from Bahrain to Dammam starts from 400 SAR (about 40 BHD) for a sedan and 500 SAR (about 50 BHD) for an SUV or 7-seater van, per vehicle, one way. To Al Khobar or Dhahran it starts from 350 SAR (sedan) and 400 SAR (SUV or van). The causeway toll is included; message us on WhatsApp to confirm the final price for your pickup address.'
             },
             {
                 question: 'How long does Bahrain to Dammam take?',
@@ -915,7 +915,7 @@ const serviceData = {
     'bahrain-airport-to-dammam': {
         slug: 'bahrain-airport-to-dammam',
         title: 'BAHRAIN AIRPORT (BAH) TO DAMMAM',
-        metaTitle: 'Bahrain Airport to Dammam Taxi | BAH to DMM Transfer',
+        metaTitle: 'Bahrain Airport to Dammam Taxi | From 400 SAR (40 BHD)',
         metaDescription: 'Taxi from Bahrain Airport (BAH) to Dammam, Khobar or Dhahran: sedan from 400 SAR, SUV from 500 SAR, toll included. Flight tracking and meet & greet.',
         description: 'Landing at Bahrain International Airport (BAH)? Book a direct, private transfer to Dammam, Al Khobar, Dhahran, or onward to King Fahd International Airport (DMM). Flight tracking and meet-and-greet included.',
         longText: `<h2>Direct Transfer: Bahrain Airport (BAH) to Dammam</h2>

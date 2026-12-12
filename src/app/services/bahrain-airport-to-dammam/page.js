@@ -37,7 +37,7 @@ export default function BahrainAirportToDammamPage() {
                             {data.description}
                         </p>
 
-                        <FareTable routes={AIRPORT_ROUTES_REVERSE} title="Bahrain Airport to Dammam Taxi Fares" />
+                        <FareTable routes={AIRPORT_ROUTES_REVERSE} bhd title="Bahrain Airport to Dammam Taxi Fares" />
 
                         <div style={{ margin: '2rem 0' }}>
                             <LeadForm defaultPickup="Bahrain International Airport" defaultDestination="Dammam, Saudi Arabia" title="Get Your BAH to Dammam Quote" />

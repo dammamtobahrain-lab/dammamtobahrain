@@ -1,4 +1,4 @@
-import { VEHICLES, FARES, FARE_ORDER, FARE_NOTE } from '@/config/fares';
+import { VEHICLES, FARES, FARE_ORDER, FARE_NOTE, toBHD } from '@/config/fares';
 import { WHATSAPP_URL } from '@/config/contact';
 
 // Starting-fare table plus matching Offer schema.
@@ -6,7 +6,8 @@ import { WHATSAPP_URL } from '@/config/contact';
 // - reverse: list routes as "Bahrain → City" instead of "City → Bahrain"
 // - title: heading text (h2)
 // - routes: optional custom rows [{ key, label, text, sedan, suv, van }] instead of city slugs
-export default function FareTable({ slugs = FARE_ORDER, routes, reverse = false, title = 'Taxi Fares', schema = true }) {
+// - bhd: also show the approximate Bahraini dinar amount under each SAR price
+export default function FareTable({ slugs = FARE_ORDER, routes, reverse = false, bhd = false, title = 'Taxi Fares', schema = true }) {
     const rows = routes || slugs.filter((s) => FARES[s]).map((s) => {
         const f = FARES[s];
         return {
@@ -67,7 +68,10 @@ export default function FareTable({ slugs = FARE_ORDER, routes, reverse = false,
                                     {VEHICLES.map((v) => (
                                         <td key={v.key}>
                                             {typeof f[v.key] === 'number' ? (
-                                                <><span className="fare-from">from</span> <strong>{f[v.key].toLocaleString('en-US')} SAR</strong></>
+                                                <>
+                                                    <span className="fare-from">from</span> <strong>{f[v.key].toLocaleString('en-US')} SAR</strong>
+                                                    {bhd && <small className="fare-bhd">≈ {toBHD(f[v.key])} BHD</small>}
+                                                </>
                                             ) : (
                                                 <a
                                                     href={`${WHATSAPP_URL}?text=${encodeURIComponent(`Hi, what is the ${v.label.toLowerCase()} price from ${f.text}?`)}`}
@@ -86,7 +90,7 @@ export default function FareTable({ slugs = FARE_ORDER, routes, reverse = false,
                     </tbody>
                 </table>
             </div>
-            <p className="fare-note">{FARE_NOTE}</p>
+            <p className="fare-note">{FARE_NOTE}{bhd && ' BHD amounts are approximate; pay in SAR or BHD.'}</p>
             {schema && (
                 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
             )}

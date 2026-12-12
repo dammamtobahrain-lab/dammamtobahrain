@@ -66,7 +66,7 @@ const locationData = {
 
     'dammam': {
         title: 'DAMMAM TO BAHRAIN TAXI',
-        metaTitle: 'Dammam to Bahrain Taxi – Price, Travel Time & Booking',
+        metaTitle: 'Dammam to Bahrain Taxi | From 400 SAR, Toll Included',
         metaDescription: 'Private Dammam to Bahrain taxi from 400 SAR (sedan) or 500 SAR (SUV or 7-seater van). Door-to-door via King Fahd Causeway, toll included.',
         description: 'Executive transport from the capital of the Eastern Province. We cover Dammam city, King Fahd International Airport (DMM), and all residential districts for seamless Bahrain transfers.',
         longText: `<p>Dammam, the capital of Saudi Arabia's Eastern Province, is a major hub for both business and leisure travelers heading to Bahrain. Whether you are departing from King Fahd International Airport (DMM) after an international flight or from your home in one of Dammam's vibrant neighborhoods, our taxi service provides the most reliable connection to Bahrain via the King Fahd Causeway.</p>
@@ -123,7 +123,7 @@ const locationData = {
 
     'jubail': {
         title: 'JUBAIL TO BAHRAIN TAXI',
-        metaTitle: 'Jubail to Bahrain Taxi | Industrial City Executive Transfers',
+        metaTitle: 'Jubail to Bahrain Taxi | From 500 SAR, Toll Included',
         metaDescription: 'Private taxi from Jubail to Bahrain from 500 SAR (sedan) or 700 SAR (SUV). Door-to-door for Aramco, SABIC and Royal Commission staff, toll included.',
         description: 'Reliable executive transport from Jubail Industrial City to Bahrain. We cater to corporate clients, engineers, and families needing safe passage for the 155km journey.',
         longText: `<p>Jubail Industrial City is the industrial heartbeat of the Kingdom, home to major operations by Saudi Aramco, SABIC, and dozens of international engineering firms. But it is also a considerable distance from leisure hubs. The trip from Jubail to Bahrain is a popular route for expatriates and locals looking to spend their weekend in a more relaxed environment or needing to catch international flights from Bahrain Airport.</p>
@@ -282,7 +282,7 @@ const locationData = {
 
     'dhahran': {
         title: 'DHAHRAN TO BAHRAIN TAXI',
-        metaTitle: 'Dhahran to Bahrain Taxi | Private Saudi–Bahrain Transfer',
+        metaTitle: 'Dhahran to Bahrain Taxi | From 350 SAR, Toll Included',
         metaDescription: 'Private Dhahran to Bahrain taxi from 350 SAR (sedan) or 400 SAR (SUV or van). Pickups from Aramco, KFUPM and homes, causeway toll included.',
         description: 'Private Dhahran to Bahrain taxi service for Saudi Aramco employees, KFUPM students and faculty, business travelers, families and residents across Dhahran. Door-to-door transfers to destinations throughout Bahrain.',
         longText: `<p>Dhahran is home to Saudi Aramco headquarters and the King Fahd University of Petroleum and Minerals (KFUPM). It's one of the closest major Saudi urban areas to the King Fahd Causeway, making it a convenient starting point for Bahrain travel.</p>

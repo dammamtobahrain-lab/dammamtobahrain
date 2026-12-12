@@ -28,6 +28,10 @@ export const AIRPORT_ROUTES_REVERSE = [
 ];
 
 export const FARE_NOTE = 'Starting cash prices in SAR, per vehicle (not per person), one way, causeway toll included. Card payments add 15% VAT. Quotation, invoice and receipt available; your final price is confirmed on WhatsApp before you book.';
+// SAR and BHD are both pegged to the US dollar (3.75 SAR, 0.376 BHD), so 1 BHD ≈ 9.97 SAR.
+export const SAR_PER_BHD = 3.75 / 0.376;
+export const toBHD = (sar) => Math.round(sar / SAR_PER_BHD);
+
 // Lowest published fare for a city, or null.
 export function fromFare(slug) {
     const f = FARES[slug];
