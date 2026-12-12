@@ -56,6 +56,14 @@ const faqs = [
         answer: "It depends on the visa type you are issued. Visas on arrival are typically valid for about 2 to 4 weeks, while e-visa validity is shown on your approval. Your Saudi Iqama and exit/re-entry visa must also stay valid for your return."
     },
     {
+        question: "Can I travel from Dammam to Bahrain by road with a Bahrain e-visa?",
+        answer: "Yes. A Bahrain e-visa can be used at the King Fahd Causeway. Keep a printed or digital copy of the approval and show it with your passport and Iqama at Bahrain immigration."
+    },
+    {
+        question: "Can I leave Saudi Arabia for Bahrain on a single-entry visit visa?",
+        answer: "You can exit through the causeway, but a single-entry Saudi visa ends when you leave, so you will need a new Saudi visa to come back. Multiple-entry visa holders can return on the same visa while it is valid."
+    },
+    {
         question: "Do GCC nationals need a visa for Bahrain?",
         answer: "No. Citizens of GCC countries (Saudi Arabia, Kuwait, UAE, Qatar and Oman) can enter Bahrain with their national ID card or passport without a visa."
     }

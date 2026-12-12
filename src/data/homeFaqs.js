@@ -10,6 +10,10 @@ export const homeFaqs = [
         answer: "On average, it takes 45 to 60 minutes. During weekends (Thursday evening to Saturday night) or public holidays, it can take 2-3 hours. Our drivers monitor traffic and immigration queues in real-time to advise on the best departure times."
     },
     {
+        question: "Can someone drop my family from Dammam to Bahrain by road?",
+        answer: "Yes. We pick your family up from home in Dammam, Al Khobar or Dhahran and drop them at any address in Bahrain, with a spacious SUV or van and child seats on request. You can book just the family trip even if you are not travelling. Each passenger only needs their own travel documents."
+    },
+    {
         question: "Do you provide child car seats for families?",
         answer: "Yes! Safety is our priority. We provide ISOFIX-compliant child seats and boosters upon request at no extra charge. Please mention this during your WhatsApp booking."
     },

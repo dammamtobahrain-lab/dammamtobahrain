@@ -48,6 +48,18 @@ const guideFAQs = [
         answer: "The 25 SAR toll is charged per vehicle, not per passenger. Travellers may also pay a visa fee if they need a Bahrain visa on arrival. With our taxi the toll is included in your fixed fare."
     },
     {
+        question: "How long is the King Fahd Causeway and how long does the drive take?",
+        answer: "The King Fahd Causeway is the 25 km bridge between Al Khobar in Saudi Arabia and Bahrain. Driving across takes about 20 to 30 minutes; the total time depends on the queues at the Saudi and Bahrain border posts."
+    },
+    {
+        question: "Who are the causeway fees paid to?",
+        answer: "The 25 SAR toll is paid to the King Fahd Causeway Authority at the toll plaza on the side you are leaving from. Bahrain visa fees (if any) are paid at Bahrain immigration, and car insurance is bought from the insurance cabins at the causeway."
+    },
+    {
+        question: "How much is causeway car insurance in each direction?",
+        answer: "Saudi-registered cars need Bahrain insurance (from about 15 SAR for short visits), and Bahrain-registered cars need Saudi insurance when driving into Saudi Arabia. The price depends on the vehicle and the number of days. If you travel by taxi, you do not need to buy any insurance."
+    },
+    {
         question: "Are Bahrain and Saudi Arabia in the same time zone?",
         answer: "Yes. Both Saudi Arabia and Bahrain use Arabia Standard Time (GMT+3), so there is no time difference when you cross."
     }
