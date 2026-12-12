@@ -23,7 +23,7 @@ export const homeFaqs = [
     },
     {
         question: "How far is Dammam from Bahrain?",
-        answer: "Dammam is in Saudi Arabia, about 65 km from Bahrain by road via the King Fahd Causeway. The drive takes around 1 hour, plus the time spent at the Saudi and Bahrain border posts."
+        answer: "Dammam is in Saudi Arabia, about 70 km from Bahrain (Manama) by road via the King Fahd Causeway. The drive takes around 1 hour, plus the time spent at the Saudi and Bahrain border posts."
     },
     {
         question: "Can you pick me up from Dammam railway station or the airport?",

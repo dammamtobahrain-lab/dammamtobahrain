@@ -100,7 +100,7 @@ const CITY_ROUTES = [
     { name: 'Jubail to Bahrain', slug: 'jubail', time: '1.5 hrs' },
     { name: 'Qatif to Bahrain', slug: 'qatif', time: '60 min' },
     { name: 'Hofuf to Bahrain', slug: 'hofuf', time: '2 hrs' },
-    { name: 'Riyadh to Bahrain', slug: 'riyadh', time: '4 hrs' },
+    { name: 'Riyadh to Bahrain', slug: 'riyadh', time: '4.5-5 hrs' },
     { name: 'DMM Airport Transfer', slug: 'dammam-airport', time: '75 min' },
 ];
 

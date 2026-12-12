@@ -59,7 +59,7 @@ const popularCombos = [
     { from: 'Al Khobar', to: 'BAH Airport', time: '45 min' },
     { from: 'Dammam', to: 'BAH Airport', time: '55 min' },
     { from: 'Jubail', to: 'City Centre Mall', time: '1.5 hrs' },
-    { from: 'Riyadh', to: 'Juffair', time: '3.5-4 hrs' },
+    { from: 'Riyadh', to: 'Juffair', time: '4.5-5 hrs' },
     { from: 'Dhahran', to: 'Amwaj Islands', time: '50 min' },
     { from: 'Qatif', to: 'BAH Airport', time: '55 min' },
 ];
