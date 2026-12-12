@@ -56,6 +56,10 @@ const faqs = [
         answer: "It depends on the visa type you are issued. Visas on arrival are typically valid for about 2 to 4 weeks, while e-visa validity is shown on your approval. Your Saudi Iqama and exit/re-entry visa must also stay valid for your return."
     },
     {
+        question: "Can I apply for a Bahrain e-visa on a Friday?",
+        answer: "Yes. The e-visa portal is online every day, so you can submit your application on a Friday or weekend. Processing may take longer over the weekend, so apply a few days before your trip."
+    },
+    {
         question: "Can I travel from Dammam to Bahrain by road with a Bahrain e-visa?",
         answer: "Yes. A Bahrain e-visa can be used at the King Fahd Causeway. Keep a printed or digital copy of the approval and show it with your passport and Iqama at Bahrain immigration."
     },

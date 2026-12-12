@@ -14,6 +14,14 @@ export const homeFaqs = [
         answer: "Yes. We pick your family up from home in Dammam, Al Khobar or Dhahran and drop them at any address in Bahrain, with a spacious SUV or van and child seats on request. You can book just the family trip even if you are not travelling. Each passenger only needs their own travel documents."
     },
     {
+        question: "How far is Dammam from Bahrain?",
+        answer: "Dammam is in Saudi Arabia, about 65 km from Bahrain by road via the King Fahd Causeway. The drive takes around 1 hour, plus the time spent at the Saudi and Bahrain border posts."
+    },
+    {
+        question: "Can you pick me up from Dammam railway station or the airport?",
+        answer: "Yes. We pick up from any address in Dammam, including the Dammam railway station and King Fahd International Airport (DMM), and drive you straight to your hotel, home or Bahrain International Airport."
+    },
+    {
         question: "Do you provide child car seats for families?",
         answer: "Yes! Safety is our priority. We provide ISOFIX-compliant child seats and boosters upon request at no extra charge. Please mention this during your WhatsApp booking."
     },

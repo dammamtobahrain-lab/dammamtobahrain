@@ -509,6 +509,10 @@ const serviceData = {
                 answer: 'Yes. We provide transfers from Bahrain International Airport (BAH) to Al Khobar (on request), Dammam (on request), Dhahran (on request), and Jubail (on request). The same flight tracking and meet-and-greet service applies at BAH.'
             },
             {
+                question: 'Do I need a Bahrain visa just to catch a flight from Bahrain Airport?',
+                answer: 'Yes. There is no transit zone on the causeway: to reach Bahrain International Airport by road you pass Bahrain immigration and enter the country, so you need to be eligible for entry (GCC ID, visa on arrival or an approved e-visa). Saudi residents also need a valid exit/re-entry visa to come back by road.'
+            },
+            {
                 question: 'What if my flight arrives very late at night?',
                 answer: 'We operate 24/7 with no late-night surcharges. Whether your flight lands at 2 PM or 2 AM, the fare remains the same. Late-night arrivals actually benefit from lighter causeway traffic, meaning faster crossing times.'
             },
