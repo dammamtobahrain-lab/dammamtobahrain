@@ -2,6 +2,7 @@ import Link from 'next/link';
 import TrustBar from '@/components/sections/TrustBar';
 import LastUpdated from '@/components/sections/LastUpdated';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
+import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
     title: 'Bahrain Travel Blog | Causeway, Visa & Traffic Tips',
@@ -17,12 +18,14 @@ export default function BlogHub() {
                     { name: 'Blog', url: '/blog' }
                 ]
             }} />
+            <PageHero
+                label="Blog"
+                title="Travel Insights & News"
+                subtitle="Practical guides for crossing between Saudi Arabia and Bahrain: traffic, visas, costs and where to stay."
+            />
+
             <div className="section">
                 <div className="container">
-                    <h1 className="section-title">TRAVEL INSIGHTS & NEWS</h1>
-                    <p style={{ textAlign: 'center', marginBottom: '3rem' }}>
-                        Essential guides for the smart traveler. Avoid the traffic, save money, and travel safe.
-                    </p>
 
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '2rem' }}>
 

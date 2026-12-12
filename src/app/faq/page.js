@@ -4,6 +4,7 @@ import LastUpdated from '@/components/sections/LastUpdated';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import Link from 'next/link';
 import { WHATSAPP_URL } from '@/config/contact';
+import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
     title: 'Dammam to Bahrain Taxi FAQ | Prices, Visa & Causeway',
@@ -39,14 +40,14 @@ export default function FAQ() {
                 ],
             }} />
 
+            <PageHero
+                label="Help Center"
+                title="Frequently Asked Questions"
+                subtitle="Everything you need to know about our Saudi Arabia to Bahrain taxi service. Can't find your answer? Ask us on WhatsApp."
+            />
+
             <div className="section">
                 <div className="container" style={{ maxWidth: '800px' }}>
-                    <div className="section-title">
-                        <span>Help Center</span>
-                        <h1>Frequently Asked Questions</h1>
-                        <p>Everything you need to know about our Saudi Arabia to Bahrain taxi service. Can't find your answer? Chat with us on <a href={WHATSAPP_URL} style={{ color: '#25D366', fontWeight: 'bold' }}>WhatsApp</a> for an instant reply.</p>
-                    </div>
-
                     <PageFAQ faqs={allFaqs} />
 
                     <div style={{ border: '1px solid var(--color-primary)', padding: '2rem', marginTop: '2rem', textAlign: 'center', borderRadius: '8px' }}>

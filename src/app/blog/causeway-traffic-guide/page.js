@@ -7,6 +7,7 @@ import PageFAQ from '@/components/sections/PageFAQ';
 import Image from 'next/image';
 import { WHATSAPP_URL } from '@/config/contact';
 import { CURRENT_YEAR } from '@/config/site';
+import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
     title: `King Fahd Causeway Guide ${CURRENT_YEAR} | Traffic, Fees & Rules`,
@@ -56,13 +57,14 @@ export default function CausewayGuidePage() {
                 ]
             }} />
 
+            <PageHero
+                label="Travel Guide"
+                title="The Ultimate Guide to King Fahd Causeway (2026 Edition)"
+                subtitle="Traffic tips, fees, insurance rules, and everything you need to know before driving from Saudi Arabia to Bahrain."
+            />
+
             <div className="section">
                 <div className="container" style={{ maxWidth: '800px' }}>
-                    <div className="blog-header" style={{ textAlign: 'center', marginBottom: '3rem' }}>
-                        <span style={{ color: 'var(--color-accent)', fontWeight: 'bold', textTransform: 'uppercase', fontSize: '0.9rem' }}>Travel Guide</span>
-                        <h1 className="section-title" style={{ marginTop: '0.5rem', marginBottom: '1rem' }}>The Ultimate Guide to King Fahd Causeway (2026 Edition)</h1>
-                        <p style={{ color: '#666', fontSize: '1.1rem' }}>Traffic hacks, hidden fees, insurance rules, and everything you need to know before driving from Saudi Arabia to Bahrain.</p>
-                    </div>
 
                     <div className="blog-content" style={{ fontFamily: 'Georgia, serif', fontSize: '1.15rem', lineHeight: '1.8', color: '#333' }}>
                         <p>

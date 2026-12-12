@@ -3,6 +3,7 @@ import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import LastUpdated from '@/components/sections/LastUpdated';
 import { WHATSAPP_URL } from '@/config/contact';
 import { CURRENT_YEAR } from '@/config/site';
+import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
     title: `Expat Guide ${CURRENT_YEAR}: Eastern Province & Travel to Bahrain`,
@@ -21,17 +22,11 @@ export default function ExpatGuidePage() {
                 ],
             }} />
 
-            <div style={{ background: '#0b2545', color: 'white', padding: '4rem 0 3rem' }}>
-                <div className="container" style={{ maxWidth: '800px' }}>
-                    <span style={{ color: 'var(--color-accent)', fontSize: '0.7rem', fontWeight: '800', letterSpacing: '2px', textTransform: 'uppercase' }}>EXPAT RESOURCE</span>
-                    <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.6rem)', fontWeight: '800', margin: '0.75rem 0 1rem', color: 'white', lineHeight: 1.2 }}>
-                        Eastern Province Expat Guide: Traveling to Bahrain 2026
-                    </h1>
-                    <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '0.95rem', lineHeight: 1.7 }}>
-                        For Aramco, SABIC, and international company employees living in Dhahran, Khobar, and Jubail — your complete guide to weekend trips and regular Bahrain travel.
-                    </p>
-                </div>
-            </div>
+            <PageHero
+                label="EXPAT RESOURCE"
+                title="Eastern Province Expat Guide: Traveling to Bahrain 2026"
+                subtitle="For Aramco, SABIC, and international company employees living in Dhahran, Khobar, and Jubail — your complete guide to weekend trips and regular Bahrain travel."
+            />
 
             <div className="section">
                 <div className="container" style={{ maxWidth: '800px' }}>

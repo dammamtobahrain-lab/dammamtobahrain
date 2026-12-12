@@ -5,6 +5,7 @@ import LastUpdated from '@/components/sections/LastUpdated';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import { WHATSAPP_URL } from '@/config/contact';
 import { OG_IMAGE } from '@/config/site';
+import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
     title: "About Us | Dammam to Bahrain Taxi Service — Est. 2026",
@@ -19,15 +20,15 @@ export const metadata = {
 export default function AboutUs() {
     return (
     <>
+        <PageHero
+            label="About Us"
+            title="About Dammam to Bahrain Taxi"
+            subtitle="Private cross-border transfers between Saudi Arabia and Bahrain, door to door, with the causeway toll included."
+        />
+
         <div className="section">
             <div className="container">
-                <div className="section-title">
-                    <span style={{ color: 'var(--color-accent)', fontWeight: '700', letterSpacing: '1.5px', textTransform: 'uppercase', fontSize: '0.7rem' }}>Our Background</span>
-                    <h1 style={{ fontSize: 'clamp(1.5rem, 4vw, 2.4rem)', fontWeight: '800', marginTop: '0.5rem', letterSpacing: '-1px' }}>ABOUT OUR SERVICE</h1>
-                    <p style={{ maxWidth: '600px', margin: '0.75rem auto 0 auto', fontSize: '0.9rem' }}>Reliable cross-border transport connecting the Kingdom of Saudi Arabia and Bahrain since 2026.</p>
-                </div>
-
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '3.5rem', marginTop: '3rem' }}>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '3.5rem' }}>
 
                     <div style={{ fontSize: '0.95rem', lineHeight: '1.7' }}>
                         <p style={{ marginBottom: '1.5rem', position: 'relative' }}>

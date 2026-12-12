@@ -5,6 +5,7 @@ import LastUpdated from '@/components/sections/LastUpdated';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import { WHATSAPP_URL } from '@/config/contact';
 import { CURRENT_YEAR } from '@/config/site';
+import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
     title: `Dammam to Bahrain Taxi Price Guide ${CURRENT_YEAR} | Get a Quote`,
@@ -33,9 +34,14 @@ export default function CostGuide() {
                     { name: 'Taxi Fare Guide', url: '/blog/cost-guide-2026' }
                 ]
             }} />
+            <PageHero
+                label="Price Guide"
+                title="How to Get a Quote for Your Dammam to Bahrain Taxi (2026 Guide)"
+                subtitle="What affects the fare and how to get a fixed price on WhatsApp in a few minutes."
+            />
+
             <div className="section">
                 <div className="container" style={{ maxWidth: '800px' }}>
-                    <h1 className="section-title">How to Get a Quote for Your Dammam to Bahrain Taxi (2026 Guide)</h1>
                     <p className="lead" style={{ fontSize: '1.2rem', lineHeight: '1.8', color: '#555', marginBottom: '2rem' }}>
                         Traveling between Saudi Arabia and Bahrain is seamless when you book a fixed-price private taxi.
                         Getting an instant quote is simple — just send us your pickup city, vehicle type, and travel date on WhatsApp and we'll reply immediately with your fixed price.

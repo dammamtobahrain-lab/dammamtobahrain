@@ -6,6 +6,7 @@ import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import ComparisonTable from '@/components/sections/ComparisonTable';
 import PageFAQ from '@/components/sections/PageFAQ';
 import { CURRENT_YEAR } from '@/config/site';
+import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
     title: `Dammam to Bahrain ${CURRENT_YEAR}: Bus vs Taxi vs Uber vs Train`,
@@ -57,16 +58,14 @@ export default function TransportComparisonPage() {
                 ]
             }} />
 
+            <PageHero
+                label="The 2026 Travel Guide"
+                title="Dammam to Bahrain: Bus vs. Taxi vs. Uber, Which Is Right for You?"
+                subtitle="A side-by-side look at cost, time and comfort for each way of crossing the causeway."
+            />
+
             <div className="section">
                 <div className="container" style={{ maxWidth: '900px' }}>
-
-                    <span className="animate-fade-up" style={{ display: 'block', color: 'var(--color-text-muted)', fontWeight: 'bold', marginBottom: '0.5rem', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
-                        The 2026 Travel Guide
-                    </span>
-                    <h1 className="section-title text-left" style={{ marginBottom: '2rem' }}>
-                        Dammam to Bahrain: <span className="text-gradient-gold">Bus vs. Taxi vs. Uber</span> <br />
-                        Which is Right for You?
-                    </h1>
 
                     <div style={{ background: '#fff', padding: '2rem', borderRadius: '12px', boxShadow: '0 4px 20px rgba(0,0,0,0.05)', marginBottom: '3rem', borderLeft: '5px solid var(--color-primary)' }}>
                         <p className="lead" style={{ fontSize: '1.2rem', marginBottom: '1rem', color: '#333' }}>

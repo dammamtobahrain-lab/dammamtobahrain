@@ -2,6 +2,7 @@ import Link from 'next/link';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import LastUpdated from '@/components/sections/LastUpdated';
 import { WHATSAPP_URL } from '@/config/contact';
+import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
     title: 'Bahrain Grand Prix Travel Guide | Getting There from Saudi',
@@ -20,17 +21,11 @@ export default function GrandPrixTravelPage() {
                 ],
             }} />
 
-            <div style={{ background: '#0b2545', color: 'white', padding: '4rem 0 3rem' }}>
-                <div className="container" style={{ maxWidth: '800px' }}>
-                    <span style={{ color: 'var(--color-accent)', fontSize: '0.7rem', fontWeight: '800', letterSpacing: '2px', textTransform: 'uppercase' }}>F1 TRAVEL GUIDE</span>
-                    <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.6rem)', fontWeight: '800', margin: '0.75rem 0 1rem', color: 'white', lineHeight: 1.2 }}>
-                        Bahrain Grand Prix 2026: Getting There from Saudi Arabia
-                    </h1>
-                    <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '0.95rem', lineHeight: 1.7 }}>
-                        The complete guide for Saudi residents attending the Formula 1 Bahrain Grand Prix — causeway timing, taxis from Al Khobar and Dammam, and everything you need for race weekend.
-                    </p>
-                </div>
-            </div>
+            <PageHero
+                label="F1 TRAVEL GUIDE"
+                title="Bahrain Grand Prix 2026: Getting There from Saudi Arabia"
+                subtitle="The complete guide for Saudi residents attending the Formula 1 Bahrain Grand Prix — causeway timing, taxis from Al Khobar and Dammam, and everything you need for race weekend."
+            />
 
             <div className="section">
                 <div className="container" style={{ maxWidth: '800px' }}>

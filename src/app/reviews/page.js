@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { WHATSAPP_URL } from '@/config/contact';
+import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
     title: 'Customer Reviews | Dammam to Bahrain Taxi',
@@ -152,18 +153,11 @@ function StarRating({ rating }) {
 export default function ReviewsPage() {
     return (
         <>
-            {/* Hero */}
-            <div style={{ background: '#0b2545', color: 'white', padding: '4rem 0 3rem' }}>
-                <div className="container" style={{ maxWidth: '900px' }}>
-                    <span style={{ color: 'var(--color-accent)', fontSize: '0.7rem', fontWeight: '800', letterSpacing: '2px', textTransform: 'uppercase' }}>PASSENGER REVIEWS</span>
-                    <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.8rem)', fontWeight: '800', margin: '0.5rem 0 1rem', color: 'white' }}>
-                        What Our Passengers Say
-                    </h1>
-                    <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '1rem', maxWidth: '600px', lineHeight: 1.6, marginBottom: '2rem' }}>
-                        Real reviews from real passengers. No fake five-stars — just honest feedback from the people who have trusted us with their causeway crossing.
-                    </p>
-                </div>
-            </div>
+            <PageHero
+                label="PASSENGER REVIEWS"
+                title="What Our Passengers Say"
+                subtitle="Feedback from passengers who have travelled with us between Saudi Arabia and Bahrain."
+            />
 
             <div className="section" style={{ background: '#f9f9f9' }}>
                 <div className="container" style={{ maxWidth: '900px' }}>

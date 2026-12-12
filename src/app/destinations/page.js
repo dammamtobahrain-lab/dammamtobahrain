@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { WHATSAPP_URL } from '@/config/contact';
+import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
     title: 'Bahrain Destinations | Where We Drop You Off',
@@ -66,18 +67,11 @@ const popularCombos = [
 export default function DestinationsPage() {
     return (
         <>
-            {/* Hero */}
-            <div style={{ background: '#0b2545', color: 'white', padding: '4rem 0 3rem' }}>
-                <div className="container" style={{ maxWidth: '900px' }}>
-                    <span style={{ color: 'var(--color-accent)', fontSize: '0.7rem', fontWeight: '800', letterSpacing: '2px', textTransform: 'uppercase' }}>BAHRAIN DESTINATIONS</span>
-                    <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.8rem)', fontWeight: '800', margin: '0.5rem 0 1rem', color: 'white' }}>
-                        Where Would You Like to Go in Bahrain?
-                    </h1>
-                    <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '1rem', maxWidth: '600px', lineHeight: 1.6 }}>
-                        We drop you at the right spot — airport, mall, hotel, or beach. Fixed prices from Saudi Arabia, no detours, no hidden fees.
-                    </p>
-                </div>
-            </div>
+            <PageHero
+                label="BAHRAIN DESTINATIONS"
+                title="Where Would You Like to Go in Bahrain?"
+                subtitle="We drop you at the right spot — airport, mall, hotel, or beach. Fixed prices from Saudi Arabia, no detours, no hidden fees."
+            />
 
             {/* Destination Cards */}
             <div className="section" style={{ background: '#f9f9f9' }}>

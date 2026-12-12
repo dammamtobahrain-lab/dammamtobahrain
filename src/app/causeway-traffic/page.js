@@ -2,6 +2,7 @@ import Link from 'next/link';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import { WHATSAPP_URL } from '@/config/contact';
 import { CURRENT_YEAR } from '@/config/site';
+import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
     title: `Best Time to Cross King Fahd Causeway | Traffic Guide ${CURRENT_YEAR}`,
@@ -56,23 +57,11 @@ export default function CausewayTrafficPage() {
                 ],
             }} />
 
-            {/* Hero */}
-            <div style={{ background: '#0b2545', color: 'white', padding: '4rem 0 3rem' }}>
-                <div className="container" style={{ maxWidth: '900px' }}>
-                    <span style={{ color: 'var(--color-accent)', fontSize: '0.7rem', fontWeight: '800', letterSpacing: '2px', textTransform: 'uppercase' }}>TRAFFIC INTELLIGENCE</span>
-                    <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.8rem)', fontWeight: '800', margin: '0.5rem 0 1rem', color: 'white', lineHeight: 1.2 }}>
-                        King Fahd Causeway<br />Best Time to Cross
-                    </h1>
-                    <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '1rem', maxWidth: '600px', lineHeight: 1.7 }}>
-                        Data-backed traffic patterns for the King Fahd Causeway. Know exactly when to cross — and when to avoid — based on day, hour, and season.
-                    </p>
-                    <div style={{ display: 'flex', gap: '1rem', marginTop: '1.5rem', flexWrap: 'wrap' }}>
-                        {[['🟢', 'Best: Sun–Wed morning'], ['🔴', 'Worst: Thu–Sat afternoon'], ['⚡', 'Updated 2026']].map(([icon, text]) => (
-                            <span key={text} style={{ background: 'rgba(255,255,255,0.1)', borderRadius: '20px', padding: '6px 14px', fontSize: '0.8rem' }}>{icon} {text}</span>
-                        ))}
-                    </div>
-                </div>
-            </div>
+            <PageHero
+                label="TRAFFIC INTELLIGENCE"
+                title="King Fahd Causeway: Best Time to Cross"
+                subtitle="Data-backed traffic patterns for the King Fahd Causeway. Know exactly when to cross — and when to avoid — based on day, hour, and season."
+            />
 
             <div className="section">
                 <div className="container" style={{ maxWidth: '900px' }}>

@@ -5,6 +5,7 @@ import LastUpdated from '@/components/sections/LastUpdated';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import { WHATSAPP_URL } from '@/config/contact';
 import { CURRENT_YEAR } from '@/config/site';
+import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
     title: `Dammam to Bahrain Taxi Guide ${CURRENT_YEAR} | Prices & Booking`,
@@ -27,13 +28,14 @@ export default function GuideDammamToBahrain() {
                 ]
             }} />
 
+            <PageHero
+                label="Travel Guide"
+                title="Dammam to Bahrain Taxi: Private Car & Chauffeur Guide for a Smooth Ride to Manama"
+                subtitle="Booking, border steps, timing and costs for a private transfer from Dammam to Bahrain."
+            />
+
             <div className="section">
                 <div className="container" style={{ maxWidth: '900px' }}>
-
-                    {/* H1 - Catchy, using H1TERMS */}
-                    <h1 className="section-title" style={{ textAlign: 'left', lineHeight: '1.3' }}>
-                        Reliable <span className="text-gradient-gold">Dammam to Bahrain Taxi</span>: Premium Private Car & Chauffeur Guide for a Smooth Ride to Manama
-                    </h1>
 
                     {/* Summary */}
                     <div style={{ background: '#f8f9fa', padding: '2rem', borderRadius: '8px', marginBottom: '3rem', borderLeft: '4px solid var(--color-accent)' }}>

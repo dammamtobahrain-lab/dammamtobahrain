@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { WHATSAPP_URL } from '@/config/contact';
+import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
     title: 'Get a Quote | Dammam to Bahrain Taxi Price',
@@ -27,15 +28,11 @@ const routes = [
 export default function GetQuotePage() {
     return (
         <>
-            <div style={{ background: '#0b2545', color: 'white', padding: '4rem 0 3rem' }}>
-                <div className="container" style={{ maxWidth: '800px' }}>
-                    <span style={{ color: 'var(--color-accent)', fontSize: '0.7rem', fontWeight: '800', letterSpacing: '2px', textTransform: 'uppercase' }}>INSTANT PRICING</span>
-                    <h1 style={{ fontSize: 'clamp(1.8rem, 4vw, 2.8rem)', fontWeight: '800', margin: '0.5rem 0 1rem', color: 'white' }}>Get a Quote</h1>
-                    <p style={{ color: 'rgba(255,255,255,0.7)', fontSize: '1rem', maxWidth: '550px' }}>
-                        Tell us your pickup city, vehicle type, and travel date — we'll send you a fixed price instantly on WhatsApp.
-                    </p>
-                </div>
-            </div>
+            <PageHero
+                label="INSTANT PRICING"
+                title="Get a Quote"
+                subtitle="Tell us your pickup city, vehicle type, and travel date — we'll send you a fixed price instantly on WhatsApp."
+            />
 
             <div className="section" style={{ background: '#f9f9f9' }}>
                 <div className="container" style={{ maxWidth: '800px' }}>

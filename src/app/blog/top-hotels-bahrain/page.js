@@ -6,6 +6,7 @@ import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import PageFAQ from '@/components/sections/PageFAQ';
 import { WHATSAPP_URL } from '@/config/contact';
 import { CURRENT_YEAR } from '@/config/site';
+import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
     title: `Top Hotels in Bahrain ${CURRENT_YEAR} | Driver-Recommended Stays`,
@@ -131,19 +132,14 @@ export default function HotelGuidePage() {
                 ],
                 faqs: faqs
             }} />
+            <PageHero
+                label="Bahrain Hotel Guide 2026"
+                title="Best Hotels in Bahrain for Saudi Visitors: Driver Picks"
+                subtitle="Hotels our drivers recommend for an easy drop-off, by area, budget and type of trip."
+            />
+
             <div className="section">
                 <div className="container" style={{ maxWidth: '800px' }}>
-
-                    {/* Header */}
-                    <div style={{ marginBottom: '2.5rem' }}>
-                        <span style={{ color: 'var(--color-accent)', fontSize: '0.7rem', fontWeight: '800', letterSpacing: '2px', textTransform: 'uppercase' }}>BAHRAIN HOTEL GUIDE 2026</span>
-                        <h1 style={{ fontSize: 'clamp(1.6rem, 4vw, 2.4rem)', fontWeight: '800', margin: '0.5rem 0 1rem' }}>
-                            Best Hotels in Bahrain for Saudi Visitors — Driver Picks
-                        </h1>
-                        <p style={{ fontSize: '1rem', color: '#555', lineHeight: 1.7 }}>
-                            Our drivers have completed thousands of hotel drop-offs across every district in Bahrain. These are the honest recommendations — ranked by how often clients return, how smooth the drop-off is, and how happy passengers sound when we pick them up for the return trip.
-                        </p>
-                    </div>
 
                     {/* Hotel Cards */}
                     <div style={{ display: 'grid', gap: '1.75rem', marginBottom: '3rem' }}>

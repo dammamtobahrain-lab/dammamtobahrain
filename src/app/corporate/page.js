@@ -5,6 +5,7 @@ import ExpertInsight from '@/components/sections/ExpertInsight';
 import LastUpdated from '@/components/sections/LastUpdated';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import { WHATSAPP_URL } from '@/config/contact';
+import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
     title: 'Corporate Taxi Accounts | Saudi-Bahrain Business Transport',
@@ -14,15 +15,15 @@ export const metadata = {
 export default function CorporatePage() {
     return (
         <>
+            <PageHero
+                label="Corporate"
+                title="Corporate Transport Between Saudi Arabia and Bahrain"
+                subtitle="Reliable cross-border rides for staff, clients and executives, with monthly invoicing on request."
+            />
+
             <div className="section">
                 <div className="container">
-                    <div className="section-title">
-                        <span style={{ color: 'var(--color-accent)', fontWeight: '700', letterSpacing: '1.5px', textTransform: 'uppercase', fontSize: '0.7rem' }}>B2B Logistics</span>
-                        <h1 style={{ fontSize: 'clamp(1.5rem, 4vw, 2.4rem)', fontWeight: '800', marginTop: '0.5rem', letterSpacing: '-1px' }}>CORPORATE SOLUTIONS</h1>
-                        <p style={{ maxWidth: '650px', margin: '0.75rem auto 0 auto', fontSize: '0.9rem' }}>Tailored cross-border mobility for the Gulf's leading enterprises.</p>
-                    </div>
-
-                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '4rem', marginTop: '3rem' }}>
+                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '4rem' }}>
 
                         <div style={{ fontSize: '0.95rem', lineHeight: '1.7' }}>
                             <p style={{ marginBottom: '1.5rem' }}>

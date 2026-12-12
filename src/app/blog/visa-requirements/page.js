@@ -6,6 +6,7 @@ import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import PageFAQ from '@/components/sections/PageFAQ';
 import { WHATSAPP_URL } from '@/config/contact';
 import { CURRENT_YEAR } from '@/config/site';
+import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
     title: `Saudi to Bahrain Visa Requirements ${CURRENT_YEAR} | Iqama & E-Visa`,
@@ -60,19 +61,14 @@ export default function VisaGuidePage() {
                 ],
                 faqs: faqs
             }} />
+            <PageHero
+                label="Travel Guide 2026"
+                title="Visa Requirements: Entering Bahrain from Saudi Arabia"
+                subtitle="What Saudi nationals, Iqama holders and visitors need at the King Fahd Causeway border."
+            />
+
             <div className="section">
                 <div className="container" style={{ maxWidth: '800px' }}>
-
-                    {/* Header */}
-                    <div style={{ marginBottom: '2.5rem' }}>
-                        <span style={{ color: 'var(--color-accent)', fontSize: '0.7rem', fontWeight: '800', letterSpacing: '2px', textTransform: 'uppercase' }}>TRAVEL GUIDE 2026</span>
-                        <h1 style={{ fontSize: 'clamp(1.6rem, 4vw, 2.4rem)', fontWeight: '800', margin: '0.5rem 0 1rem' }}>
-                            Visa Requirements: Entering Bahrain from Saudi Arabia
-                        </h1>
-                        <p style={{ fontSize: '1rem', color: '#555', lineHeight: 1.7 }}>
-                            We turn back passengers at the border every week due to paperwork issues. This guide covers every scenario — Saudi nationals, Iqama holders, and Western expats — so your crossing goes smoothly.
-                        </p>
-                    </div>
 
                     {/* Quick Summary Box */}
                     <div style={{ background: '#f0fdf4', border: '1px solid #bbf7d0', borderRadius: '12px', padding: '1.5rem', marginBottom: '2rem' }}>

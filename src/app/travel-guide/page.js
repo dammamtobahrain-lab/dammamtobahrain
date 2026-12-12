@@ -5,6 +5,7 @@ import LastUpdated from '@/components/sections/LastUpdated';
 import SchemaMarkup from '@/components/sections/SchemaMarkup';
 import PageFAQ from '@/components/sections/PageFAQ';
 import { WHATSAPP_URL } from '@/config/contact';
+import PageHero from '@/components/ui/PageHero';
 
 export const metadata = {
     title: 'Saudi to Bahrain Travel Guide: King Fahd Causeway Tips',
@@ -47,15 +48,15 @@ export default function TravelGuide() {
         <>
             <SchemaMarkup type="home" data={schemaData} />
 
+            <PageHero
+                label="Travel Guide"
+                title="Travel Guide: Crossing the King Fahd Causeway"
+                subtitle="Documents, border steps, tolls and timing: everything to know before you cross from Saudi Arabia to Bahrain."
+            />
+
             <div className="section">
                 <div className="container">
-                    <div className="section-title">
-                        <span style={{ color: 'var(--color-accent)', fontWeight: '700', letterSpacing: '1.5px', textTransform: 'uppercase', fontSize: '0.7rem' }}>Knowledge Base</span>
-                        <h1 style={{ fontSize: 'clamp(1.5rem, 4vw, 2.4rem)', fontWeight: '800', marginTop: '0.5rem', letterSpacing: '-1px' }}>TRAVEL GUIDE: CROSSING THE CAUSEWAY</h1>
-                        <p style={{ maxWidth: '650px', margin: '0.75rem auto 0 auto', fontSize: '0.9rem' }}>The ultimate 2026 guide to navigating the King Fahd Causeway like a pro.</p>
-                    </div>
-
-                    <div style={{ maxWidth: '800px', margin: '3rem auto 0 auto', fontSize: '1rem', lineHeight: '1.75' }}>
+                    <div style={{ maxWidth: '800px', margin: '0 auto', fontSize: '1rem', lineHeight: '1.75' }}>
                         <p style={{ marginBottom: '1.5rem', position: 'relative' }}>
                             <span style={{ float: 'left', fontSize: '3rem', fontWeight: '900', color: 'var(--color-accent)', lineHeight: '0.8', marginRight: '12px', marginTop: '4px' }}>T</span>
                             he King Fahd Causeway is more than a bridge; it is a vital economic and social artery connecting the Kingdom of Saudi Arabia and the Kingdom of Bahrain. Opened in 1986, this 25-kilometer engineering marvel changed the relationship between the two nations, turning a short flight or long ferry ride into a convenient drive. Today, it serves millions of travelers annually. However, crossing the border requires preparation and knowledge to ensure a smooth journey. This comprehensive guide covers everything you need to know about the trip.
