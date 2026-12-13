@@ -650,8 +650,8 @@ const serviceData = {
     'dammam-airport-to-bahrain': {
         slug: 'dammam-airport-to-bahrain',
         title: 'DAMMAM AIRPORT (DMM) TO BAHRAIN',
-        metaTitle: 'Dammam Airport to Bahrain Taxi – Price & Private Transfer',
-        metaDescription: 'Book a private taxi from Dammam Airport (DMM) to Bahrain. Door-to-door airport transfers, flight coordination, private vehicles and fixed quotes.',
+        metaTitle: 'KFIA Dammam Airport (DMM) to Bahrain Taxi | Private Transfer',
+        metaDescription: 'Taxi from King Fahd International Airport (KFIA / DMM), Dammam, to Bahrain. Meet at arrivals, flight tracking, door-to-door via the causeway.',
         description: "Book a private taxi from King Fahd International Airport (DMM) to Bahrain with door-to-door service. Provide your flight number when booking and we'll coordinate your pickup at the airport before driving you across the King Fahd Causeway to your Bahrain destination.",
         longText: `<h2>Dammam Airport to Bahrain Taxi Price</h2>
 <p>Fares depend on your destination in Bahrain, vehicle type, passenger count and luggage. Message us on WhatsApp with your flight and trip details for a fixed quote before pickup — the causeway toll is included. Fares are quoted per private vehicle, not per passenger. Want to compare vehicle and route prices first? Use our <a href="/fare-calculator/" style="color:var(--color-primary);font-weight:700;text-decoration:underline;">Taxi Fare Calculator →</a></p>
@@ -702,6 +702,10 @@ const serviceData = {
             avgDuration: '75-90 min'
         },
         faqs: [
+            {
+                question: 'What is KFIA Dammam?',
+                answer: 'KFIA is King Fahd International Airport (airport code DMM), the main international airport for Dammam, Al Khobar and the Eastern Province of Saudi Arabia, about 30 km north-west of Dammam city. If you fly into KFIA, we meet you at arrivals and drive you straight to Bahrain across the King Fahd Causeway.'
+            },
             {
                 question: 'How much is a taxi from Dammam Airport to Bahrain?',
                 answer: 'Fares depend on your destination in Bahrain, vehicle type, passenger count and luggage. Message us on WhatsApp with your flight details for a fixed quote — the causeway toll is included.'

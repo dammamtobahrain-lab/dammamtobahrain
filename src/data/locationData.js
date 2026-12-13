@@ -94,6 +94,8 @@ const locationData = {
         seasonalDemand: 'Airport transfer demand peaks during Hajj and Umrah seasons, Eid holidays, and summer vacation months. Thursday evening city pickups are busiest for weekend Bahrain trips. Ramadan sees reduced but steady demand for iftar gatherings in Bahrain.',
         expertOpinion: 'The Dammam to Bahrain route is our second most popular after Al Khobar. What many travelers don\'t realize is that flying into DMM instead of Bahrain Airport can save hundreds of riyals on airfare. We\'ve optimized our airport pickup process to get you from the arrivals hall to the causeway in under 20 minutes. Our drivers monitor flights in real-time — even if your plane is 2 hours late, we\'ll be there.',
         faqs: [
+            { question: 'Where is Dammam?', answer: 'Dammam is the capital of the Eastern Province of Saudi Arabia, on the Arabian Gulf coast next to Al Khobar and Dhahran. It is about 70 km from Manama, Bahrain, by road via the King Fahd Causeway, around one hour of driving plus border time.' },
+            { question: 'Is Dammam the same time as Bahrain?', answer: 'Yes. Dammam (Saudi Arabia) and Bahrain both use Arabia Standard Time (GMT+3), so there is no time difference when you cross the causeway.' },
             { question: 'How far is Dammam Airport from Bahrain?', answer: 'King Fahd International Airport (DMM) is approximately 100 km from central Manama, Bahrain. The drive takes about 75-90 minutes including the causeway crossing.' },
             { question: 'Is it cheaper to fly into Dammam instead of Bahrain?', answer: 'Often yes. Flights to DMM can be 40-60% cheaper than direct flights to Bahrain (BAH), especially on Saudia and flynas routes. The taxi transfer cost is offset by the flight savings.' },
             { question: 'Do you track my flight at Dammam Airport?', answer: 'Yes. Provide your flight number when booking and our team monitors your actual landing time. If your flight is delayed, your driver adjusts automatically — no extra charge.' },
@@ -588,7 +590,7 @@ const locationData = {
 
     'dammam-airport': {
         title: 'DAMMAM AIRPORT (DMM) SERVICE AREA',
-        metaTitle: 'Dammam Airport Taxi (DMM) | Bahrain & Eastern Province',
+        metaTitle: 'KFIA Dammam Airport (DMM) Taxi | Bahrain & Eastern Province',
         metaDescription: 'Dammam Airport (DMM) taxi and private transfer service for Bahrain, Dammam, Al Khobar and Dhahran. Learn about airport pickup, luggage and routes.',
         description: "Private airport transfers to Bahrain and destinations across Saudi Arabia's Eastern Province.",
         longText: `<p>King Fahd International Airport (IATA: DMM) is the main international airport serving Dammam and the Eastern Province of Saudi Arabia. Many international travelers fly into DMM and take a ground transfer to Bahrain, often saving on airfare compared to a direct flight to BAH.</p>

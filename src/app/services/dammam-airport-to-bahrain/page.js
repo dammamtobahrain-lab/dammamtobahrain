@@ -24,7 +24,12 @@ export default function DammamAirportToBahrainPage() {
 
     return (
         <>
-        <PageHero title="Dammam Airport to Bahrain Taxi – Private Airport Transfer" label="Service" />
+        <PageHero
+            title="Dammam Airport (KFIA / DMM) to Bahrain Taxi"
+            label="Service"
+            subtitle="Flying into King Fahd International Airport? We meet you at arrivals and drive you door-to-door to anywhere in Bahrain via the King Fahd Causeway."
+            facts={{ origin: 'KFIA (DMM)', time: '75-90 min' }}
+        />
         <div className="section">
             <div className="container">
 
